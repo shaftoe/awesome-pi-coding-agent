@@ -1,0 +1,31 @@
+{
+  "id": "didier-durand-pi-fleet-kit",
+  "name": "didier-durand-pi-fleet-kit",
+  "url": "https://github.com/didier-durand/pi-fleet-kit",
+  "source": "github-search",
+  "description": "Pi Fleet Kit: scalable and observable fleet of Pi agents, fully isolated in Docker containers.",
+  "metadata": {
+    "github_url": "https://github.com/didier-durand/pi-fleet-kit",
+    "repo_full_name": "didier-durand/pi-fleet-kit",
+    "description": "Pi Fleet Kit: scalable and observable fleet of Pi agents, fully isolated in Docker containers.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "agent-fleet",
+      "docker",
+      "isolation",
+      "pi-agent",
+      "pi-harness"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-22T06:41:52Z",
+    "pushed_at": "2026-11-29T10:52:18Z",
+    "updated_at": "2026-11-25T06:48:24Z",
+    "size": 11913,
+    "license": "MIT",
+    "discovery_hint": "github:add-url"
+  },
+  "category": "misc"
+}
