@@ -1,0 +1,14 @@
+{
+  "id": "orbi-best-pi-extensions",
+  "name": "Best Pi extensions for unattended runs",
+  "url": "https://orbi.build/blog/best-pi-extensions/?ref=dir-awesome-pi-coding-agent",
+  "source": "manual",
+  "description": "20 Pi extensions tested with no terminal or desktop session (MCP, web search, subagents, task and command guards): which work, which change your config for the next session, and which need a UI. By the Orbi team, updated as packages change.",
+  "metadata": {
+    "title": "Best Pi extensions for unattended runs",
+    "name": "Best Pi extensions for unattended runs",
+    "description": "20 Pi extensions tested with no terminal or desktop session: which MCP, web-search and subagent packages work, which change your config, and which need a UI. Article by the Orbi team, updated 2026-11-22.",
+    "discovery_hint": "manual:orbi-build"
+  },
+  "category": "article"
+}
