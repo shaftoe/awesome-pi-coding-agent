@@ -10,7 +10,7 @@
     "description": "🏗️ AGRO — Agent Governance Runtime Orchestrator. A portable home for autonomous coding agents.",
     "stars": 43,
     "forks": 5,
-    "open_issues": 53,
+    "open_issues": 55,
     "topics": [
       "agent-sandbox",
       "ai-agents",
@@ -36,9 +36,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-03-27T04:26:44Z",
-    "pushed_at": "2026-11-28T01:39:18Z",
+    "pushed_at": "2026-11-30T03:43:14Z",
     "updated_at": "2026-11-11T19:31:32Z",
-    "size": 27853,
+    "size": 28198,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

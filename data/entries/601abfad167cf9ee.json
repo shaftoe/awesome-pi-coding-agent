@@ -1,0 +1,32 @@
+{
+  "id": "xz-dev-pi-audit-todo",
+  "name": "xz-dev-pi-audit-todo",
+  "url": "https://github.com/xz-dev/pi-audit-todo",
+  "source": "github-search",
+  "description": "A persistent TODO board for Pi with private background reviews and verified writeback.",
+  "metadata": {
+    "github_url": "https://github.com/xz-dev/pi-audit-todo",
+    "repo_full_name": "xz-dev/pi-audit-todo",
+    "description": "A persistent TODO board for Pi with private background reviews and verified writeback.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "agent-workflow",
+      "coding-agent",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "todo"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-24T17:44:23Z",
+    "pushed_at": "2026-11-30T02:58:43Z",
+    "updated_at": "2026-11-29T16:01:46Z",
+    "size": 52808,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "misc"
+}

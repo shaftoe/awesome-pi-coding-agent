@@ -1,0 +1,25 @@
+{
+  "id": "@srobroek/pi-agent-researcher",
+  "name": "@srobroek/pi-agent-researcher",
+  "url": "https://www.npmjs.com/package/@srobroek/pi-agent-researcher",
+  "source": "npm-search",
+  "description": "The researcher subagent: answers one scoped question from code, docs and the web with cited observations and inferences, and records it on a bead when given one.",
+  "metadata": {
+    "github_url": "https://github.com/srobroek/harness-plugins",
+    "npm_name": "@srobroek/pi-agent-researcher",
+    "description": "The researcher subagent: answers one scoped question from code, docs and the web with cited observations and inferences, and records it on a bead when given one.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.13.0",
+    "published_at": "2026-11-29T15:31:24.387Z",
+    "npm_downloads_monthly": 1178,
+    "npm_downloads_weekly": 1178,
+    "npm_score_final": 20.172787,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

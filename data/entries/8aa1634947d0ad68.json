@@ -8,7 +8,7 @@
     "github_url": "https://github.com/leohenon/pi-config-palette",
     "repo_full_name": "leohenon/pi-config-palette",
     "description": "Toggle skills, extensions, tools, and native MCP servers in one place.",
-    "stars": 4,
+    "stars": 6,
     "forks": 0,
     "open_issues": 0,
     "topics": [
@@ -20,7 +20,7 @@
     "archived": false,
     "created_at": "2026-11-18T13:32:02Z",
     "pushed_at": "2026-11-25T15:55:11Z",
-    "updated_at": "2026-11-25T15:30:04Z",
+    "updated_at": "2026-11-29T17:47:28Z",
     "size": 225,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"

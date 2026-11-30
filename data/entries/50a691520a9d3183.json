@@ -1,0 +1,32 @@
+{
+  "id": "Nulluminati-pi-extensions",
+  "name": "Nulluminati-pi-extensions",
+  "url": "https://github.com/Nulluminati/pi-extensions",
+  "source": "github-search",
+  "description": "A personal collection of extensions for Pi, the AI coding agent",
+  "metadata": {
+    "github_url": "https://github.com/Nulluminati/pi-extensions",
+    "repo_full_name": "Nulluminati/pi-extensions",
+    "description": "A personal collection of extensions for Pi, the AI coding agent",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 1,
+    "topics": [
+      "ai",
+      "coding-agent",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-06-16T17:26:17Z",
+    "pushed_at": "2026-11-28T17:50:22Z",
+    "updated_at": "2026-11-29T16:01:37Z",
+    "size": 3545,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

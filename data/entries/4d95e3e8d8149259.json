@@ -1,0 +1,32 @@
+{
+  "id": "vincent178-pi-scheduler",
+  "name": "vincent178-pi-scheduler",
+  "url": "https://github.com/vincent178/pi-scheduler",
+  "source": "github-search",
+  "description": "Reminders and scheduled tasks for pi, in plain language.",
+  "metadata": {
+    "github_url": "https://github.com/vincent178/pi-scheduler",
+    "repo_full_name": "vincent178/pi-scheduler",
+    "description": "Reminders and scheduled tasks for pi, in plain language.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "cron",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "scheduler",
+      "task"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-10-12T03:21:21Z",
+    "pushed_at": "2026-11-21T02:43:19Z",
+    "updated_at": "2026-11-29T16:53:56Z",
+    "size": 124,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "misc"
+}
