@@ -1,0 +1,30 @@
+{
+  "id": "pi-ko-sanitizer",
+  "name": "pi-ko-sanitizer",
+  "url": "https://www.npmjs.com/package/pi-ko-sanitizer",
+  "source": "npm-search",
+  "description": "Replace leaked Chinese and Japanese in Korean replies with natural Korean. Deterministic dictionary by default, optional model rewrite.",
+  "metadata": {
+    "github_url": "https://github.com/stellarsailor/pi-ko-sanitizer",
+    "npm_name": "pi-ko-sanitizer",
+    "description": "Replace leaked Chinese and Japanese in Korean replies with natural Korean. Deterministic dictionary by default, optional model rewrite.",
+    "keywords": [
+      "pi-package",
+      "korean",
+      "chinese",
+      "sanitizer",
+      "code-switching",
+      "local-llm"
+    ],
+    "version": "0.1.4",
+    "published_at": "2026-11-21T19:28:39.005Z",
+    "npm_downloads_monthly": 833,
+    "npm_downloads_weekly": 833,
+    "npm_score_final": 19.406477,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

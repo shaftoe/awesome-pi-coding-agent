@@ -1,0 +1,28 @@
+{
+  "id": "TryLoveMe-openadvisor",
+  "name": "TryLoveMe-openadvisor",
+  "url": "https://github.com/TryLoveMe/openadvisor",
+  "source": "github-search",
+  "description": "An open advisor for coding agents: a second model reviews key decisions — for Pi and DeepSeek Harness (dsh)",
+  "metadata": {
+    "github_url": "https://github.com/TryLoveMe/openadvisor",
+    "repo_full_name": "TryLoveMe/openadvisor",
+    "description": "An open advisor for coding agents: a second model reviews key decisions — for Pi and DeepSeek Harness (dsh)",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "dsh-plugin",
+      "pi-package"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-23T06:37:21Z",
+    "pushed_at": "2026-11-23T09:49:29Z",
+    "updated_at": "2026-11-29T18:02:00Z",
+    "size": 77,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "misc"
+}

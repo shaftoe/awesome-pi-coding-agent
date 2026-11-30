@@ -1,0 +1,31 @@
+{
+  "id": "pi-agentbar",
+  "name": "pi-agentbar",
+  "url": "https://www.npmjs.com/package/pi-agentbar",
+  "source": "npm-search",
+  "description": "Status bar for Pi: model, real cost today across sessions, context use, working time, and running shells and subagents",
+  "metadata": {
+    "github_url": "https://github.com/Mikasathebest/pi-agentbar",
+    "npm_name": "pi-agentbar",
+    "description": "Status bar for Pi: model, real cost today across sessions, context use, working time, and running shells and subagents",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "extension",
+      "status",
+      "cost",
+      "widget"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-11-30T02:17:25.821Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

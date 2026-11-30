@@ -8,7 +8,7 @@
     "github_url": "https://github.com/getpipher/pi-package-index",
     "repo_full_name": "getpipher/pi-package-index",
     "description": "Unofficial community index of Pi coding-agent packages — ranked by downloads + stars + maintenance, with a public API. Not affiliated with earendil-works.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "open_issues": 0,
     "topics": [
@@ -30,9 +30,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-06-23T10:32:56Z",
-    "pushed_at": "2026-11-27T15:16:04Z",
-    "updated_at": "2026-11-12T15:00:31Z",
-    "size": 68969,
+    "pushed_at": "2026-11-29T14:43:52Z",
+    "updated_at": "2026-11-29T15:54:57Z",
+    "size": 69454,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

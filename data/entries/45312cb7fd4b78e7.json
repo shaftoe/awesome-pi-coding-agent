@@ -1,0 +1,29 @@
+{
+  "id": "Kyiro-pi-vibe",
+  "name": "Kyiro-pi-vibe",
+  "url": "https://github.com/Kyiro/pi-vibe",
+  "source": "github-search",
+  "description": "Mistral Vibe provider for pi that acts just like the Vibe CLI",
+  "metadata": {
+    "github_url": "https://github.com/Kyiro/pi-vibe",
+    "repo_full_name": "Kyiro/pi-vibe",
+    "description": "Mistral Vibe provider for pi that acts just like the Vibe CLI",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "mistral-vibe",
+      "pi-coding-agent",
+      "pi-package"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-28T20:41:37Z",
+    "pushed_at": "2026-11-29T16:19:38Z",
+    "updated_at": "2026-11-29T00:50:00Z",
+    "size": 63,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

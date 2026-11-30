@@ -1,0 +1,25 @@
+{
+  "id": "@naivezip/pi-swarm",
+  "name": "@naivezip/pi-swarm",
+  "url": "https://www.npmjs.com/package/@naivezip/pi-swarm",
+  "source": "npm-search",
+  "description": "Native-style multi-agent swarm orchestration package for Pi",
+  "metadata": {
+    "github_url": "https://github.com/naivezip/pi-swarm",
+    "npm_name": "@naivezip/pi-swarm",
+    "description": "Native-style multi-agent swarm orchestration package for Pi",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-11-29T08:34:56.255Z",
+    "npm_downloads_monthly": 363,
+    "npm_downloads_weekly": 363,
+    "npm_score_final": 16.637638,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "@srobroek/pi-user-journeys",
+  "name": "@srobroek/pi-user-journeys",
+  "url": "https://www.npmjs.com/package/@srobroek/pi-user-journeys",
+  "source": "npm-search",
+  "description": "Author, validate and maintain user journeys: seven skills, the journeys.py helper, and the journey-scribe and journey-validator subagents.",
+  "metadata": {
+    "github_url": "https://github.com/srobroek/harness-plugins",
+    "npm_name": "@srobroek/pi-user-journeys",
+    "description": "Author, validate and maintain user journeys: seven skills, the journeys.py helper, and the journey-scribe and journey-validator subagents.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.6.4",
+    "published_at": "2026-11-29T17:15:41.390Z",
+    "npm_downloads_monthly": 816,
+    "npm_downloads_weekly": 816,
+    "npm_score_final": 19.340324,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

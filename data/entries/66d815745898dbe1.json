@@ -3,12 +3,12 @@
   "name": "nijaru-pi-search",
   "url": "https://github.com/nijaru/pi-search",
   "source": "github-search",
-  "description": "Provider-neutral web search and fetching extension for Pi",
+  "description": "Pi extension for provider-neutral web search, fetching, and research.",
   "metadata": {
     "github_url": "https://github.com/nijaru/pi-search",
     "repo_full_name": "nijaru/pi-search",
-    "description": "Provider-neutral web search and fetching extension for Pi",
-    "stars": 0,
+    "description": "Pi extension for provider-neutral web search, fetching, and research.",
+    "stars": 1,
     "forks": 0,
     "open_issues": 0,
     "topics": [
@@ -20,9 +20,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-08-01T13:04:47Z",
-    "pushed_at": "2026-08-25T04:07:23Z",
-    "updated_at": "2026-08-25T04:07:26Z",
-    "size": 899,
+    "pushed_at": "2026-11-28T04:27:18Z",
+    "updated_at": "2026-11-29T16:05:55Z",
+    "size": 1619,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

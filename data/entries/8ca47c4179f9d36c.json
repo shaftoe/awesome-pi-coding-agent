@@ -9,7 +9,7 @@
     "repo_full_name": "freibergergarcia/phone-a-friend",
     "description": "CLI relay for AI coding agents. Connect Claude Code, Codex, Gemini, Antigravity, OpenCode, pi, Grok, and Ollama with streaming, persistent sessions, reviews, and multi-model teams.",
     "stars": 10,
-    "forks": 4,
+    "forks": 3,
     "open_issues": 0,
     "topics": [
       "agent-orchestration",
