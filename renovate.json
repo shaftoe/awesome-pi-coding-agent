@@ -13,8 +13,12 @@
     },
     {
       "description": "Group semantic-release tooling",
-      "matchPackagePatterns": ["^@semantic-release/", "^conventional-changelog-", "semantic-release"],
-      "groupName": "semantic-release"
+      "groupName": "semantic-release",
+      "matchPackageNames": [
+        "/^@semantic-release//",
+        "/^conventional-changelog-/",
+        "/semantic-release/"
+      ]
     }
   ]
 }
