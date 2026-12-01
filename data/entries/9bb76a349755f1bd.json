@@ -1,0 +1,29 @@
+{
+  "id": "@appitlabs/repo-runbook",
+  "name": "@appitlabs/repo-runbook",
+  "url": "https://www.npmjs.com/package/@appitlabs/repo-runbook",
+  "source": "npm-search",
+  "description": "Generate and maintain a short verified runbook (install/run/test/lint/migrate/ports) inside AGENTS.md so later sessions stop re-discovering it.",
+  "metadata": {
+    "github_url": "https://github.com/Appit-labs/repo-runbook",
+    "npm_name": "@appitlabs/repo-runbook",
+    "description": "Generate and maintain a short verified runbook (install/run/test/lint/migrate/ports) inside AGENTS.md so later sessions stop re-discovering it.",
+    "keywords": [
+      "agent-skill",
+      "pi-package",
+      "claude-code-plugin",
+      "codex-skill"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-11-23T12:39:39.242Z",
+    "npm_downloads_monthly": 358,
+    "npm_downloads_weekly": 358,
+    "npm_score_final": 16.831448,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

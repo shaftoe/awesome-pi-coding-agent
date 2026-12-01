@@ -1,0 +1,25 @@
+{
+  "id": "pi-clean-chat",
+  "name": "pi-clean-chat",
+  "url": "https://www.npmjs.com/package/pi-clean-chat",
+  "source": "npm-search",
+  "description": "Manually toggle clean chat mode (alt+h or /clean-chat) to hide thinking, intermediate assistant replies, and all non user/assistant messages. Saved per session.",
+  "metadata": {
+    "github_url": "https://github.com/tianrendong/pi-clean-chat",
+    "npm_name": "pi-clean-chat",
+    "description": "Manually toggle clean chat mode (alt+h or /clean-chat) to hide thinking, intermediate assistant replies, and all non user/assistant messages. Saved per session.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-23T06:16:59.090Z",
+    "npm_downloads_monthly": 344,
+    "npm_downloads_weekly": 344,
+    "npm_score_final": 16.397219,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

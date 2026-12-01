@@ -1,0 +1,25 @@
+{
+  "id": "@suemi994/pi-migration",
+  "name": "@suemi994/pi-migration",
+  "url": "https://www.npmjs.com/package/@suemi994/pi-migration",
+  "source": "npm-search",
+  "description": "Resume Pi and Codex sessions across workspaces",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@suemi994/pi-migration",
+    "description": "Resume Pi and Codex sessions across workspaces",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-23T14:43:13.236Z",
+    "npm_downloads_monthly": 323,
+    "npm_downloads_weekly": 323,
+    "npm_score_final": 17.336134,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

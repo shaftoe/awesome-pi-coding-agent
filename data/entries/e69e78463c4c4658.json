@@ -1,0 +1,28 @@
+{
+  "id": "pi-uncertainty-guard",
+  "name": "pi-uncertainty-guard",
+  "url": "https://www.npmjs.com/package/pi-uncertainty-guard",
+  "source": "npm-search",
+  "description": "RUPA trajectory uncertainty auditing and tool-call gating for pi.",
+  "metadata": {
+    "github_url": "https://github.com/mazhengzhao/uncertainty-guard-pi",
+    "npm_name": "pi-uncertainty-guard",
+    "description": "RUPA trajectory uncertainty auditing and tool-call gating for pi.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "uncertainty",
+      "rupa"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-23T08:00:29.836Z",
+    "npm_downloads_monthly": 324,
+    "npm_downloads_weekly": 324,
+    "npm_score_final": 17.346596,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

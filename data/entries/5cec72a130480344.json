@@ -9,7 +9,7 @@
     "repo_full_name": "AizenvoltPrime/damocles",
     "description": "An agentic development environment (ADE) for Windows, macOS and Linux, and a VS Code extension. Chat with Claude, GPT and other models, approve diffs, rewind checkpoints, plan and design before you build, work over SSH, WSL and dev containers, and use persistent memory, subagents, teams and MCP, powered by the Pi agent runtime.",
     "stars": 84,
-    "forks": 8,
+    "forks": 9,
     "open_issues": 54,
     "topics": [],
     "language": "TypeScript",
