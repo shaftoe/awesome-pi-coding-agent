@@ -13,7 +13,7 @@
 		"@astrojs/starlight": "^0.43.2",
 		"astro": "^7.4.13",
 		"minisearch": "^7.2.0",
-		"sharp": "^0.35.5",
+		"sharp": "^0.35.6",
 		"temporal-polyfill": "^1.0.8"
 	},
 	"overrides": {
