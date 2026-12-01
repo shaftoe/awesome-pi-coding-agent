@@ -1,0 +1,25 @@
+{
+  "id": "@celljs/ta-office",
+  "name": "@celljs/ta-office",
+  "url": "https://www.npmjs.com/package/@celljs/ta-office",
+  "source": "npm-search",
+  "description": "A pi package for Ta: documents, slides and sheets of replies, Word, PowerPoint and Excel files opened, edited in place and exported",
+  "metadata": {
+    "github_url": "https://github.com/cellbang/cell",
+    "npm_name": "@celljs/ta-office",
+    "description": "A pi package for Ta: documents, slides and sheets of replies, Word, PowerPoint and Excel files opened, edited in place and exported",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "4.45.1",
+    "published_at": "2026-12-01T06:28:14.505Z",
+    "npm_downloads_monthly": 618,
+    "npm_downloads_weekly": 618,
+    "npm_score_final": 17.844374,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

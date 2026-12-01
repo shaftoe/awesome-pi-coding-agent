@@ -1,0 +1,36 @@
+{
+  "id": "verin-lang",
+  "name": "verin-lang",
+  "url": "https://www.npmjs.com/package/verin-lang",
+  "source": "npm-search",
+  "description": "Verin — durable statechart, capability-sandboxed, formally verified language compiling to WebAssembly & LLVM native binaries",
+  "metadata": {
+    "github_url": "https://github.com/visionik/verin",
+    "npm_name": "verin-lang",
+    "description": "Verin — durable statechart, capability-sandboxed, formally verified language compiling to WebAssembly & LLVM native binaries",
+    "keywords": [
+      "verin",
+      "statechart",
+      "webassembly",
+      "wasm",
+      "llvm",
+      "durable-execution",
+      "capability-security",
+      "ai-agents",
+      "formal-verification",
+      "mcp",
+      "pi-package"
+    ],
+    "version": "0.7.0",
+    "published_at": "2026-12-01T07:49:07.416Z",
+    "npm_downloads_monthly": 840,
+    "npm_downloads_weekly": 840,
+    "npm_score_final": 18.796387,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

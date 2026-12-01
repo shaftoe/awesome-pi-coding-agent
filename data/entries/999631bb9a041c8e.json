@@ -1,0 +1,28 @@
+{
+  "id": "@aoshizuku/pi-subagent",
+  "name": "@aoshizuku/pi-subagent",
+  "url": "https://www.npmjs.com/package/@aoshizuku/pi-subagent",
+  "source": "npm-search",
+  "description": "Subagents for pi: delegate a bounded task to a fresh in-process session with its own context window",
+  "metadata": {
+    "github_url": "https://github.com/AoShizuku/pi-subagent",
+    "npm_name": "@aoshizuku/pi-subagent",
+    "description": "Subagents for pi: delegate a bounded task to a fresh in-process session with its own context window",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "subagent",
+      "agent"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-11-28T16:23:56.508Z",
+    "npm_downloads_monthly": 250,
+    "npm_downloads_weekly": 250,
+    "npm_score_final": 16.408043,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

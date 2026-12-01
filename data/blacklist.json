@@ -73803,5 +73803,211 @@
 			"sourceName": "github",
 			"query": "github-repo:pi-package language:TypeScript"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=CMZH2xIXG34",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-01T11:45:36.82Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=8V6dS8O3y7w",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-01T11:45:36.847Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@duanz/pi-goal-guard",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-01T11:45:36.858Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=4kA_balUh3g",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:36.915Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=_eNw6k_i29s",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-01T11:45:36.955Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/ClawCall-Dev/ClawCall",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.027Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/officehum/officehum",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.088Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/Mouseww/Bambao",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-01T11:45:37.119Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ZTyZTHU6ziM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.137Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=r6jIFWgn_Xg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.151Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-ai-meeting-visualizer",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-01T11:45:37.177Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-agents-md-guard",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-01T11:45:37.204Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=z0OwoPw-gZM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.229Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=pgDz0khIkZs",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.256Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/jvortmann/pi-anthropic-console-login",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.274Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=2FWBvLjmcDY",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.294Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=PSfLb3ShN5k",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.313Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=i4B-88yRlaM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.371Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://github.com/MatsJoh50/ThemePicker",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.39Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=OmnbkhhXZnM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-01T11:45:37.402Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@hypsunk/katip",
+		"reason": "Non-English (Turkish) description",
+		"blacklisted_at": "2026-12-01T11:48:43.861Z",
+		"source": "manual"
 	}
 ]

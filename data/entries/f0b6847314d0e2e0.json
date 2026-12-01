@@ -10,7 +10,7 @@
     "description": "A non-intrusive VS Code extension that offers GUI wrapper for the Pi Coding Agent. Along with a desktop app for Windows.",
     "stars": 42,
     "forks": 4,
-    "open_issues": 21,
+    "open_issues": 19,
     "topics": [
       "gui",
       "harness",
@@ -26,9 +26,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-07-16T12:50:27Z",
-    "pushed_at": "2026-11-29T19:19:11Z",
+    "pushed_at": "2026-12-01T09:35:04Z",
     "updated_at": "2026-11-25T13:38:05Z",
-    "size": 5409,
+    "size": 5503,
     "license": "AGPL-3.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

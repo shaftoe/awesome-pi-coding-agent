@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "Lean fork of billion-context-pi for Pi: long-session context compression with an optional cheap summary model, and a much shorter always-on prompt.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/kunkun9527/billion-context-pi-lean",
     "npm_name": "billion-context-pi-lean",
     "description": "Lean fork of billion-context-pi for Pi: long-session context compression with an optional cheap summary model, and a much shorter always-on prompt.",
@@ -20,14 +19,15 @@
       "pi-extension",
       "token-efficient"
     ],
-    "version": "0.5.0",
-    "published_at": "2026-11-26T15:54:43.952Z",
-    "npm_downloads_monthly": 2303,
-    "npm_downloads_weekly": 550,
-    "npm_score_final": 22.526546,
+    "version": "0.5.1",
+    "published_at": "2026-11-30T11:20:28.943Z",
+    "npm_downloads_monthly": 2555,
+    "npm_downloads_weekly": 639,
+    "npm_score_final": 22.761435,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
