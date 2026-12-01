@@ -1,0 +1,29 @@
+{
+  "id": "pi-step-labels",
+  "name": "pi-step-labels",
+  "url": "https://www.npmjs.com/package/pi-step-labels",
+  "source": "npm-search",
+  "description": "shows the `[step] description` comment an agent writes on the first line of a script as a header above the tool call in pi.",
+  "metadata": {
+    "github_url": "https://github.com/cairodavila/pi-step-labels",
+    "npm_name": "pi-step-labels",
+    "description": "shows the `[step] description` comment an agent writes on the first line of a script as a header above the tool call in pi.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "tool-rendering",
+      "codemode",
+      "mcp"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-11-28T18:40:32.561Z",
+    "npm_downloads_monthly": 424,
+    "npm_downloads_weekly": 424,
+    "npm_score_final": 17.058985,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

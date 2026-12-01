@@ -1,0 +1,27 @@
+{
+  "id": "pi-team-mode",
+  "name": "pi-team-mode",
+  "url": "https://www.npmjs.com/package/pi-team-mode",
+  "source": "npm-search",
+  "description": "Efficiency-first teams for Pi with background workers and a foreground Team Lead",
+  "metadata": {
+    "github_url": "https://github.com/flaminigo/pi-team-mode",
+    "npm_name": "pi-team-mode",
+    "description": "Efficiency-first teams for Pi with background workers and a foreground Team Lead",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "team"
+    ],
+    "version": "0.1.9",
+    "published_at": "2026-11-29T23:13:41.192Z",
+    "npm_downloads_monthly": 430,
+    "npm_downloads_weekly": 430,
+    "npm_score_final": 16.850662,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

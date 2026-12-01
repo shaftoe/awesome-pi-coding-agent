@@ -1,0 +1,29 @@
+{
+  "id": "@gfgghgftgffg/amox-high-level",
+  "name": "@gfgghgftgffg/amox-high-level",
+  "url": "https://www.npmjs.com/package/@gfgghgftgffg/amox-high-level",
+  "source": "npm-search",
+  "description": "High-level summary cards for Pi with summary modes, thinking levels, history, and a pi-starline menu.",
+  "metadata": {
+    "github_url": "https://github.com/gfgghgftgffg/amox_pi_extensions_lean",
+    "npm_name": "@gfgghgftgffg/amox-high-level",
+    "description": "High-level summary cards for Pi with summary modes, thinking levels, history, and a pi-starline menu.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "summary",
+      "pi-starline"
+    ],
+    "version": "0.1.4",
+    "published_at": "2026-11-28T15:08:25.805Z",
+    "npm_downloads_monthly": 611,
+    "npm_downloads_weekly": 611,
+    "npm_score_final": 17.906582,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

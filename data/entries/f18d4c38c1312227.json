@@ -1,0 +1,28 @@
+{
+  "id": "pi-remote-call",
+  "name": "pi-remote-call",
+  "url": "https://www.npmjs.com/package/pi-remote-call",
+  "source": "npm-search",
+  "description": "Call shell and file tools on SSH hosts from one local Pi, with zero remote installation.",
+  "metadata": {
+    "github_url": "https://github.com/therainisme/pi-remote-call",
+    "npm_name": "pi-remote-call",
+    "description": "Call shell and file tools on SSH hosts from one local Pi, with zero remote installation.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "ssh",
+      "remote"
+    ],
+    "version": "0.3.4",
+    "published_at": "2026-11-29T08:01:41.117Z",
+    "npm_downloads_monthly": 738,
+    "npm_downloads_weekly": 738,
+    "npm_score_final": 18.537888,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
