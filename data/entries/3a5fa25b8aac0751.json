@@ -1,0 +1,25 @@
+{
+  "id": "EliasofIX-pi-kuromi-black",
+  "name": "EliasofIX-pi-kuromi-black",
+  "url": "https://github.com/EliasofIX/pi-kuromi-black",
+  "source": "github-search",
+  "description": "Kuromi theme for Pi Harness with True Black Elements for OLED/Mini-LED Screens",
+  "metadata": {
+    "github_url": "https://github.com/EliasofIX/pi-kuromi-black",
+    "repo_full_name": "EliasofIX/pi-kuromi-black",
+    "description": "Kuromi theme for Pi Harness with True Black Elements for OLED/Mini-LED Screens",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-29T14:25:12Z",
+    "pushed_at": "2026-11-29T14:28:33Z",
+    "updated_at": "2026-11-29T14:28:37Z",
+    "size": 10,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

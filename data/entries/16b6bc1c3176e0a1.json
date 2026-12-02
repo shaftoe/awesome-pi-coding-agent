@@ -1,0 +1,30 @@
+{
+  "id": "trusted-user-agent",
+  "name": "trusted-user-agent",
+  "url": "https://www.npmjs.com/package/trusted-user-agent",
+  "source": "npm-search",
+  "description": "Trusted user agents for AI agents: Firefox and Thunderbird tools for any MCP client (Claude Code, Codex, Cursor, Gemini CLI, VS Code, pi), with per-app approval. Native Messaging host com.matbee.agent + ACP adapter for pi.",
+  "metadata": {
+    "github_url": "https://github.com/matbeedotcom/pi-agent-firefox",
+    "npm_name": "trusted-user-agent",
+    "description": "Trusted user agents for AI agents: Firefox and Thunderbird tools for any MCP client (Claude Code, Codex, Cursor, Gemini CLI, VS Code, pi), with per-app approval. Native Messaging host com.matbee.agent + ACP adapter for pi.",
+    "keywords": [
+      "pi-package",
+      "mcp",
+      "firefox",
+      "thunderbird",
+      "native-messaging",
+      "acp"
+    ],
+    "version": "0.5.0",
+    "published_at": "2026-11-21T05:07:17.760Z",
+    "npm_downloads_monthly": 612,
+    "npm_downloads_weekly": 612,
+    "npm_score_final": 18.222214,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "@srobroek/pi-aws-guidance",
+  "name": "@srobroek/pi-aws-guidance",
+  "url": "https://www.npmjs.com/package/@srobroek/pi-aws-guidance",
+  "source": "npm-search",
+  "description": "AWS working guidance: route AWS tasks through the AWS MCP Server's guided skills, verify against AWS documentation, and price with the AWS Pricing MCP server.",
+  "metadata": {
+    "github_url": "https://github.com/srobroek/harness-plugins",
+    "npm_name": "@srobroek/pi-aws-guidance",
+    "description": "AWS working guidance: route AWS tasks through the AWS MCP Server's guided skills, verify against AWS documentation, and price with the AWS Pricing MCP server.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.10.1",
+    "published_at": "2026-11-24T08:33:37.471Z",
+    "npm_downloads_monthly": 470,
+    "npm_downloads_weekly": 470,
+    "npm_score_final": 17.385324,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

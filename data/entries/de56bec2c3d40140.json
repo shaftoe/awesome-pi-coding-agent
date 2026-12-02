@@ -10,7 +10,7 @@
     "description": "Pi extension that keeps supported provider prompt caches warm during long idle gaps",
     "stars": 2,
     "forks": 1,
-    "open_issues": 7,
+    "open_issues": 8,
     "topics": [
       "pi-extension",
       "pi-package",
@@ -20,9 +20,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-08-02T03:11:06Z",
-    "pushed_at": "2026-11-01T09:15:41Z",
+    "pushed_at": "2026-12-01T08:33:21Z",
     "updated_at": "2026-10-15T10:22:43Z",
-    "size": 582,
+    "size": 585,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

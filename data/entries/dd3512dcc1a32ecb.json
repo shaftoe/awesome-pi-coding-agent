@@ -1,0 +1,32 @@
+{
+  "id": "trackq-pi-extensions",
+  "name": "trackq-pi-extensions",
+  "url": "https://github.com/trackq/pi-extensions",
+  "source": "github-search",
+  "description": "Pi extensions: one drill-down tree per turn (pi-tool-tree) and folded reasoning (pi-thinking-fold-deepseek)",
+  "metadata": {
+    "github_url": "https://github.com/trackq/pi-extensions",
+    "repo_full_name": "trackq/pi-extensions",
+    "description": "Pi extensions: one drill-down tree per turn (pi-tool-tree) and folded reasoning (pi-thinking-fold-deepseek)",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-agent",
+      "coding-agent",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "tui"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-26T06:48:18Z",
+    "pushed_at": "2026-11-29T00:49:03Z",
+    "updated_at": "2026-11-29T16:00:35Z",
+    "size": 104,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

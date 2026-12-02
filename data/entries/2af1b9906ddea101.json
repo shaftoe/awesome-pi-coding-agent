@@ -1,0 +1,25 @@
+{
+  "id": "@srobroek/pi-agent-mechanic",
+  "name": "@srobroek/pi-agent-mechanic",
+  "url": "https://www.npmjs.com/package/@srobroek/pi-agent-mechanic",
+  "source": "npm-search",
+  "description": "mechanic subagent: cheap, exact mechanical edits (renames, bulk edits, formatting, moving code) that run the given check.",
+  "metadata": {
+    "github_url": "https://github.com/srobroek/harness-plugins",
+    "npm_name": "@srobroek/pi-agent-mechanic",
+    "description": "mechanic subagent: cheap, exact mechanical edits (renames, bulk edits, formatting, moving code) that run the given check.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.10.0",
+    "published_at": "2026-11-29T15:31:09.238Z",
+    "npm_downloads_monthly": 818,
+    "npm_downloads_weekly": 818,
+    "npm_score_final": 20.411003,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

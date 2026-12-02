@@ -1,0 +1,25 @@
+{
+  "id": "@patrick-lindemann/pi-usage-footer",
+  "name": "@patrick-lindemann/pi-usage-footer",
+  "url": "https://www.npmjs.com/package/@patrick-lindemann/pi-usage-footer",
+  "source": "npm-search",
+  "description": "Subscription usage (5-hour, weekly, monthly windows) in the pi footer for Codex, Claude Code, OpenCode, GLM Coding Plan, Kimi Code and GitHub Copilot",
+  "metadata": {
+    "github_url": "https://github.com/patrick-lindemann/pi-usage-footer",
+    "npm_name": "@patrick-lindemann/pi-usage-footer",
+    "description": "Subscription usage (5-hour, weekly, monthly windows) in the pi footer for Codex, Claude Code, OpenCode, GLM Coding Plan, Kimi Code and GitHub Copilot",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-11-23T19:52:32.641Z",
+    "npm_downloads_monthly": 471,
+    "npm_downloads_weekly": 471,
+    "npm_score_final": 17.28318,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

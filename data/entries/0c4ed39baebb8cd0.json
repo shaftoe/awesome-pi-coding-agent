@@ -1,0 +1,30 @@
+{
+  "id": "shardrunner-pi-slim-subagent",
+  "name": "shardrunner-pi-slim-subagent",
+  "url": "https://github.com/shardrunner/pi-slim-subagent",
+  "source": "github-search",
+  "description": "Opinionated in-process subagents for Pi with bounded handoffs and explicit continuations",
+  "metadata": {
+    "github_url": "https://github.com/shardrunner/pi-slim-subagent",
+    "repo_full_name": "shardrunner/pi-slim-subagent",
+    "description": "Opinionated in-process subagents for Pi with bounded handoffs and explicit continuations",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-09-28T08:44:42Z",
+    "pushed_at": "2026-11-23T14:25:41Z",
+    "updated_at": "2026-11-29T16:48:52Z",
+    "size": 271,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "misc"
+}

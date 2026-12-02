@@ -1,0 +1,32 @@
+{
+  "id": "Yivas-pi-work-guard",
+  "name": "Yivas-pi-work-guard",
+  "url": "https://github.com/Yivas/pi-work-guard",
+  "source": "github-search",
+  "description": "Pi extension that keeps the agent's task list current across long sessions and refuses silent stops.",
+  "metadata": {
+    "github_url": "https://github.com/Yivas/pi-work-guard",
+    "repo_full_name": "Yivas/pi-work-guard",
+    "description": "Pi extension that keeps the agent's task list current across long sessions and refuses silent stops.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 1,
+    "topics": [
+      "agent-discipline",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "task-tracking",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-09-18T18:59:26Z",
+    "pushed_at": "2026-11-27T06:34:41Z",
+    "updated_at": "2026-11-29T16:42:53Z",
+    "size": 219,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

@@ -10,7 +10,7 @@
     "description": "Second opinions in Pi via OpenRouter Fusion — without switching your main model.",
     "stars": 2,
     "forks": 0,
-    "open_issues": 1,
+    "open_issues": 2,
     "topics": [
       "coding-agent",
       "fusion",
@@ -21,7 +21,7 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-06-15T15:22:46Z",
-    "pushed_at": "2026-09-29T19:30:56Z",
+    "pushed_at": "2026-12-01T11:12:02Z",
     "updated_at": "2026-09-14T08:52:12Z",
     "size": 85,
     "license": "MIT",

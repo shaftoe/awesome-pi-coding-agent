@@ -8,7 +8,7 @@
     "github_url": "https://github.com/zenyui/picrophone",
     "repo_full_name": "zenyui/picrophone",
     "description": "Talk to the pi coding agent with local voice models",
-    "stars": 6,
+    "stars": 7,
     "forks": 3,
     "open_issues": 10,
     "topics": [
@@ -25,7 +25,7 @@
     "archived": false,
     "created_at": "2026-07-04T15:01:50Z",
     "pushed_at": "2026-11-12T04:15:16Z",
-    "updated_at": "2026-11-12T05:08:03Z",
+    "updated_at": "2026-11-28T13:34:37Z",
     "size": 18047,
     "license": null,
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

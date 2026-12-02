@@ -8,7 +8,7 @@
     "github_url": "https://github.com/robhowley/pi-structured-return",
     "repo_full_name": "robhowley/pi-structured-return",
     "description": "Pi extension that turns noisy CLI output into compact structured results - fewer tokens, full logs preserved.",
-    "stars": 6,
+    "stars": 7,
     "forks": 1,
     "open_issues": 0,
     "topics": [
@@ -22,7 +22,7 @@
     "archived": true,
     "created_at": "2026-03-15T23:29:10Z",
     "pushed_at": "2026-05-01T15:48:24Z",
-    "updated_at": "2026-05-01T15:48:44Z",
+    "updated_at": "2026-12-01T05:02:03Z",
     "size": 310,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"

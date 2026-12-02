@@ -8,7 +8,7 @@
     "github_url": "https://github.com/vieko/pi-prose",
     "repo_full_name": "vieko/pi-prose",
     "description": "Make every model write the way you want, with consistent prose rules and styles you can switch instantly without restarting Pi.",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "open_issues": 0,
     "topics": [
@@ -22,7 +22,7 @@
     "archived": false,
     "created_at": "2026-08-07T21:24:20Z",
     "pushed_at": "2026-11-20T12:48:34Z",
-    "updated_at": "2026-11-11T18:59:25Z",
+    "updated_at": "2026-11-29T16:54:32Z",
     "size": 195,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"

@@ -1,0 +1,29 @@
+{
+  "id": "OscarCookeAbbott-pi-tasks",
+  "name": "OscarCookeAbbott-pi-tasks",
+  "url": "https://github.com/OscarCookeAbbott/pi-tasks",
+  "source": "github-search",
+  "description": "Forward-only task trees, progress UI, and session-aware reminders for Pi.",
+  "metadata": {
+    "github_url": "https://github.com/OscarCookeAbbott/pi-tasks",
+    "repo_full_name": "OscarCookeAbbott/pi-tasks",
+    "description": "Forward-only task trees, progress UI, and session-aware reminders for Pi.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "pi-extension",
+      "pi-package",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-10-15T00:52:32Z",
+    "pushed_at": "2026-11-24T03:13:31Z",
+    "updated_at": "2026-11-29T16:46:25Z",
+    "size": 224,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "misc"
+}

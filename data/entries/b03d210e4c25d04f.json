@@ -1,0 +1,30 @@
+{
+  "id": "@nobadwords/pi-openai-fast",
+  "name": "@nobadwords/pi-openai-fast",
+  "url": "https://www.npmjs.com/package/@nobadwords/pi-openai-fast",
+  "source": "npm-search",
+  "description": "Session-scoped Fast and Ultrafast requests for Pi's native OpenAI provider, gated by the ChatGPT account's advertised model tiers.",
+  "metadata": {
+    "github_url": "https://github.com/nobadwordss/pi-openai-speed",
+    "npm_name": "@nobadwords/pi-openai-fast",
+    "description": "Session-scoped Fast and Ultrafast requests for Pi's native OpenAI provider, gated by the ChatGPT account's advertised model tiers.",
+    "keywords": [
+      "pi-package",
+      "pi-coding-agent",
+      "extension",
+      "openai",
+      "fast-mode",
+      "service-tier"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-01T05:08:43.463Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

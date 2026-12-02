@@ -17,9 +17,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-01-26T19:37:15Z",
-    "pushed_at": "2026-04-20T16:13:51Z",
+    "pushed_at": "2026-11-29T16:28:32Z",
     "updated_at": "2026-06-21T23:36:52Z",
-    "size": 51,
+    "size": 105,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

@@ -1,0 +1,25 @@
+{
+  "id": "pi-suite",
+  "name": "pi-suite",
+  "url": "https://www.npmjs.com/package/pi-suite",
+  "source": "npm-search",
+  "description": "Custom modular Pi extension suite",
+  "metadata": {
+    "github_url": "https://github.com/xzhao4545/pi-suite",
+    "npm_name": "pi-suite",
+    "description": "Custom modular Pi extension suite",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.3.7",
+    "published_at": "2026-12-01T06:47:10.259Z",
+    "npm_downloads_monthly": 712,
+    "npm_downloads_weekly": 712,
+    "npm_score_final": 19.941381,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

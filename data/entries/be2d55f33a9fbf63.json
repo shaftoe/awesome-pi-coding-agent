@@ -1,0 +1,25 @@
+{
+  "id": "@celljs/ta-memory",
+  "name": "@celljs/ta-memory",
+  "url": "https://www.npmjs.com/package/@celljs/ta-memory",
+  "source": "npm-search",
+  "description": "A pi package for Ta: the user's memory across conversations, agents and computers, a copy on each computer carried between them end to end encrypted",
+  "metadata": {
+    "github_url": "https://github.com/cellbang/cell",
+    "npm_name": "@celljs/ta-memory",
+    "description": "A pi package for Ta: the user's memory across conversations, agents and computers, a copy on each computer carried between them end to end encrypted",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "4.45.1",
+    "published_at": "2026-12-01T06:27:11.816Z",
+    "npm_downloads_monthly": 613,
+    "npm_downloads_weekly": 613,
+    "npm_score_final": 18.227392,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

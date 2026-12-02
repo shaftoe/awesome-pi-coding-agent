@@ -1,0 +1,29 @@
+{
+  "id": "@mkmasterg/pi-session-color",
+  "name": "@mkmasterg/pi-session-color",
+  "url": "https://www.npmjs.com/package/@mkmasterg/pi-session-color",
+  "source": "npm-search",
+  "description": "/color for pi: give every session its own color profile that survives close and resume",
+  "metadata": {
+    "github_url": "https://github.com/MKmasterg/pi-session-color",
+    "npm_name": "@mkmasterg/pi-session-color",
+    "description": "/color for pi: give every session its own color profile that survives close and resume",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "color",
+      "theme",
+      "session"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-23T11:32:47.364Z",
+    "npm_downloads_monthly": 533,
+    "npm_downloads_weekly": 533,
+    "npm_score_final": 17.783978,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

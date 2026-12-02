@@ -1,0 +1,28 @@
+{
+  "id": "@aoshizuku/pi-hud",
+  "name": "@aoshizuku/pi-hud",
+  "url": "https://www.npmjs.com/package/@aoshizuku/pi-hud",
+  "source": "npm-search",
+  "description": "Claude HUD-style three-line statusline for pi: model, context, tokens, tools",
+  "metadata": {
+    "github_url": "https://github.com/AoShizuku/pi-hud",
+    "npm_name": "@aoshizuku/pi-hud",
+    "description": "Claude HUD-style three-line statusline for pi: model, context, tokens, tools",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "statusline",
+      "hud"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-11-28T16:22:05.283Z",
+    "npm_downloads_monthly": 291,
+    "npm_downloads_weekly": 291,
+    "npm_score_final": 15.935531,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

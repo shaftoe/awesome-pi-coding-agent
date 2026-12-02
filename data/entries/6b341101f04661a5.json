@@ -3,11 +3,11 @@
   "name": "Package Catalog · Pi",
   "url": "https://pi.dev/packages?type=theme",
   "source": "brave-web-search",
-  "description": "An OMP-inspired visual theme and TUI presentation extension for Pi. ... A UI-only Ember theme and animated terminal interface for Pi, with no extra LLM calls or prompt injection.",
+  "description": "A polished TUI for Pi coding agent: Starship-style footer, rounded editor with model metadata, and prompt-box user messages. ... Theme pack for pi with file-based theme switching.",
   "metadata": {
     "title": "Package Catalog · Pi",
     "name": "Package Catalog · Pi",
-    "description": "An OMP-inspired visual theme and TUI presentation extension for Pi. ... A UI-only Ember theme and animated terminal interface for Pi, with no extra LLM calls or prompt injection.",
+    "description": "A polished TUI for Pi coding agent: Starship-style footer, rounded editor with model metadata, and prompt-box user messages. ... Theme pack for pi with file-based theme switching.",
     "published_at": null,
     "source_site": "Pi",
     "source_url": "https://pi.dev/packages?type=theme",

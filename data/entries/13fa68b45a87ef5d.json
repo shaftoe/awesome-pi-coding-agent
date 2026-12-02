@@ -1,0 +1,30 @@
+{
+  "id": "Gang-of-Beads-pi-bob-code",
+  "name": "Gang-of-Beads-pi-bob-code",
+  "url": "https://github.com/Gang-of-Beads/pi-bob-code",
+  "source": "github-search",
+  "description": "A pi extension that gates every code change behind a five-step review pipeline: scout, adversarial verification, fix, gate, report.",
+  "metadata": {
+    "github_url": "https://github.com/Gang-of-Beads/pi-bob-code",
+    "repo_full_name": "Gang-of-Beads/pi-bob-code",
+    "description": "A pi extension that gates every code change behind a five-step review pipeline: scout, adversarial verification, fix, gate, report.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "code-review",
+      "pi-extension",
+      "pi-package",
+      "quality-gate"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-09-10T15:56:21Z",
+    "pushed_at": "2026-11-20T10:23:14Z",
+    "updated_at": "2026-11-29T16:55:26Z",
+    "size": 32,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}
