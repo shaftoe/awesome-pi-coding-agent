@@ -74009,5 +74009,135 @@
 		"reason": "Non-English (Turkish) description",
 		"blacklisted_at": "2026-12-01T11:48:43.861Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=3bYL2arczzA",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-02T18:21:10.339Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=8PwwbJ87KBM",
+		"reason": "pop culture pi signal: \"magnum p.i\"",
+		"blacklisted_at": "2026-12-02T18:21:10.373Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=iCxcufeE1zQ",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-02T18:21:10.407Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@liziy/toolkit",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-02T18:21:10.427Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/trozzelle/omp-antigravity-bridge",
+		"reason": "non-compatible fork signal: \"oh-my-pi\"",
+		"blacklisted_at": "2026-12-02T18:21:10.451Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@korioinc/pi-project-instructions",
+		"reason": "industrial pi signal: \"pi system\"",
+		"blacklisted_at": "2026-12-02T18:21:10.613Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=XA23NUYa7UQ",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-02T18:21:10.663Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=zzFt2Aegh4g",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-02T18:21:10.713Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/leohenon/ppm",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-02T18:21:10.729Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@yefengr/pi-deck",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-02T18:21:10.768Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=6wPyVivdOR0",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-02T18:21:10.842Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/aha-duoduoduo/OrZen",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-02T18:21:10.868Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/rwhaling/fuchikoma",
+		"reason": "covered by dedicated source: github.com",
+		"blacklisted_at": "2026-12-02T18:21:10.884Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "hackernews",
+			"query": "hackernews:pi-agent"
+		}
 	}
 ]

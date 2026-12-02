@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_piagent.fyi_core-concepts",
+  "name": "Core Concepts — Guides | Piagent",
+  "url": "https://piagent.fyi/guides/core-concepts/",
+  "source": "brave-web-search",
+  "description": "How Pi actually works: the agent loop, built-in tools, context files (AGENTS.md), model providers, sessions, and the TUI — plus answers to the most common questions about what the Pi coding agent includes and leaves to extensions.",
+  "metadata": {
+    "title": "Core Concepts — Guides | Piagent",
+    "name": "Core Concepts — Guides | Piagent",
+    "description": "How Pi actually works: the agent loop, built-in tools, context files (AGENTS.md), model providers, sessions, and the TUI — plus answers to the most common questions about what the Pi coding agent includes and leaves to extensions.",
+    "published_at": "2026-11-30T16:18:55",
+    "source_site": "Piagent",
+    "source_url": "https://piagent.fyi/guides/core-concepts/",
+    "discovery_hint": "brave:pi-agent"
+  },
+  "category": "article"
+}

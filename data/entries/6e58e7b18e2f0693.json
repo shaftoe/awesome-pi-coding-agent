@@ -1,0 +1,27 @@
+{
+  "id": "@suemi994/pi-nutstore",
+  "name": "@suemi994/pi-nutstore",
+  "url": "https://www.npmjs.com/package/@suemi994/pi-nutstore",
+  "source": "npm-search",
+  "description": "Pi Sync for Nutstore WebDAV with read-back-verified publication",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@suemi994/pi-nutstore",
+    "description": "Pi Sync for Nutstore WebDAV with read-back-verified publication",
+    "keywords": [
+      "pi-package",
+      "nutstore",
+      "webdav"
+    ],
+    "version": "0.2.2",
+    "published_at": "2026-11-23T14:46:12.570Z",
+    "npm_downloads_monthly": 301,
+    "npm_downloads_weekly": 301,
+    "npm_score_final": 16.876316,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

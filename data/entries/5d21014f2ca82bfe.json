@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_npm.io_pi-ppm",
+  "name": "pi-ppm | npm.io",
+  "url": "https://npm.io/package/pi-ppm",
+  "source": "brave-web-search",
+  "description": "A minimal package manager for Pi: browse, install, update, and uninstall packages without leaving your session.",
+  "metadata": {
+    "title": "pi-ppm | npm.io",
+    "name": "pi-ppm | npm.io",
+    "description": "A minimal package manager for Pi: browse, install, update, and uninstall packages without leaving your session.",
+    "published_at": "2026-12-01T15:03:40",
+    "source_site": "npm",
+    "source_url": "https://npm.io/package/pi-ppm",
+    "discovery_hint": "brave:pi-package"
+  },
+  "category": "article"
+}

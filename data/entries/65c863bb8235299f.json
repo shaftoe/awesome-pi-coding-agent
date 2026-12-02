@@ -1,0 +1,30 @@
+{
+  "id": "pi-darkroom",
+  "name": "pi-darkroom",
+  "url": "https://www.npmjs.com/package/pi-darkroom",
+  "source": "npm-search",
+  "description": "Transparent chat, readable diff and code cards, and IDE-style syntax colors for Pi.",
+  "metadata": {
+    "github_url": "https://github.com/VKniaz/pi-darkroom",
+    "npm_name": "pi-darkroom",
+    "description": "Transparent chat, readable diff and code cards, and IDE-style syntax colors for Pi.",
+    "keywords": [
+      "pi-package",
+      "theme",
+      "syntax-highlighting",
+      "diff",
+      "code-cards",
+      "darkroom"
+    ],
+    "version": "0.3.3",
+    "published_at": "2026-11-24T21:49:08.020Z",
+    "npm_downloads_monthly": 849,
+    "npm_downloads_weekly": 849,
+    "npm_score_final": 19.71075,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

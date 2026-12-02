@@ -1,0 +1,32 @@
+{
+  "id": "@abhishek944/pi-review",
+  "name": "@abhishek944/pi-review",
+  "url": "https://www.npmjs.com/package/@abhishek944/pi-review",
+  "source": "npm-search",
+  "description": "Skill-only Pi package for change review, module design, security auditing, UI/UX auditing, logging standards and scope policies.",
+  "metadata": {
+    "github_url": "https://github.com/abhishek944/astack",
+    "npm_name": "@abhishek944/pi-review",
+    "description": "Skill-only Pi package for change review, module design, security auditing, UI/UX auditing, logging standards and scope policies.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-skills",
+      "review",
+      "code-review",
+      "security-audit",
+      "design",
+      "policy"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-01T18:14:06.376Z",
+    "npm_downloads_monthly": 333,
+    "npm_downloads_weekly": 333,
+    "npm_score_final": 17.57849,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

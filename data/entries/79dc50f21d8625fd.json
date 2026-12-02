@@ -1,0 +1,32 @@
+{
+  "id": "VarunGaikwad-honeycomb",
+  "name": "VarunGaikwad-honeycomb",
+  "url": "https://github.com/VarunGaikwad/honeycomb",
+  "source": "github-search",
+  "description": "Pi coding agent extension with permission-aware tools, workflow commands, and customizable terminal themes.",
+  "metadata": {
+    "github_url": "https://github.com/VarunGaikwad/honeycomb",
+    "repo_full_name": "VarunGaikwad/honeycomb",
+    "description": "Pi coding agent extension with permission-aware tools, workflow commands, and customizable terminal themes.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-agent",
+      "coding-agent",
+      "pi-extension",
+      "pi-package",
+      "terminal",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-16T13:21:36Z",
+    "pushed_at": "2026-12-02T12:44:54Z",
+    "updated_at": "2026-12-02T12:18:46Z",
+    "size": 937,
+    "license": "ISC",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "extension"
+}

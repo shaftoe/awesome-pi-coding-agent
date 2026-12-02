@@ -1,0 +1,26 @@
+{
+  "id": "@e4779/shell-gate",
+  "name": "@e4779/shell-gate",
+  "url": "https://www.npmjs.com/package/@e4779/shell-gate",
+  "source": "npm-search",
+  "description": "pi extension: shell command valve — bash parse check + ShellCheck + the gate's own rules before bash runs",
+  "metadata": {
+    "github_url": "https://github.com/e4779/pi-etc",
+    "npm_name": "@e4779/shell-gate",
+    "description": "pi extension: shell command valve — bash parse check + ShellCheck + the gate's own rules before bash runs",
+    "keywords": [
+      "pi-package",
+      "pi-extension"
+    ],
+    "version": "0.3.0",
+    "published_at": "2026-12-02T04:04:08.789Z",
+    "npm_downloads_monthly": 452,
+    "npm_downloads_weekly": 234,
+    "npm_score_final": 17.278238,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

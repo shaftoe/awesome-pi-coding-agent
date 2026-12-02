@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Blockout → shade → light → render → export for Blender via MCP, with eight specialist playbooks behind one router.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/Appit-labs/blender-pipeline",
     "npm_name": "@appitlabs/blender-pipeline",
     "description": "Blockout → shade → light → render → export for Blender via MCP, with eight specialist playbooks behind one router.",
@@ -18,11 +19,10 @@
     "published_at": "2026-11-23T12:41:02.440Z",
     "npm_downloads_monthly": 365,
     "npm_downloads_weekly": 365,
-    "npm_score_final": 16.584707,
+    "npm_score_final": 17.520462,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
