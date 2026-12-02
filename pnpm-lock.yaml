@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       temporal-polyfill:
-        specifier: ^1.0.8
-        version: 1.0.8
+        specifier: ^1.0.9
+        version: 1.0.9
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -3508,7 +3508,7 @@ snapshots:
       get-stream: 9.0.1
       into-stream: 9.1.0
       semantic-release: 25.0.9(supports-color@7.2.0)(typescript@7.0.2)
-      temporal-polyfill: 1.0.8
+      temporal-polyfill: 1.0.9
 
   '@astrojs/compiler-binding-android-arm64@0.5.3':
     optional: true
