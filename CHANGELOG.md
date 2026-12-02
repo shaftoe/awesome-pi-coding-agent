@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.13.1] - 2026-12-02
+
+### Changed
+
+- **deps**: bump dependencies
+- **deps-site**: Update astro monorepo (#373)
+- **deps-ci**: update dependency @alexanderfortin/semantic-release-keep-a-changelog to ^0.6.3 (#425)
+- **deps-ci**: update dependency @alexanderfortin/semantic-release-keep-a-changelog to ^0.6.4 (#447)
+- **deps-site**: Update dependency @astrojs/starlight to ^0.43.2 (#397)
+- **deps-site**: Update dependency sharp to ^0.35.6 (#443)
+- **deps-site**: Update dependency temporal-polyfill to ^1.0.9 (#446)
+- **deps-dev**: update dependency vitest to ^5.1.1 (#427)
+- **deps-dev**: update dependency vitest to ^5.1.2 (#437)
+- **deps**: update pnpm to v12.23.0 (#439)
+
+### Fixed
+
+- **deps**: update dependency temporal-polyfill to ^1.0.9 (#448)
+
 ## [2.13.0] - 2026-11-22
 
 ### Added
@@ -375,6 +394,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - remove skills category
 - replace @types/bun with pinned bun-types to fix typecheck (#6)
 
+[2.13.1]: https://github.com/shaftoe/awesome-pi-coding-agent/compare/v2.13.0...v2.13.1
 [2.13.0]: https://github.com/shaftoe/awesome-pi-coding-agent/compare/v2.12.0...v2.13.0
 [2.12.0]: https://github.com/shaftoe/awesome-pi-coding-agent/compare/v2.11.0...v2.12.0
 [2.11.0]: https://github.com/shaftoe/awesome-pi-coding-agent/compare/v2.10.0...v2.11.0
