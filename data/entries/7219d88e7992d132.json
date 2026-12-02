@@ -10,7 +10,7 @@
     "description": "Sandbox for Claude Code, Codex, and Pi: run AI coding agents with permission prompts off, in Docker, with an egress allowlist and service tokens the agent never holds.",
     "stars": 4,
     "forks": 1,
-    "open_issues": 24,
+    "open_issues": 25,
     "topics": [
       "ai-agents",
       "ai-security",

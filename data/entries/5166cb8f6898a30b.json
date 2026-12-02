@@ -1,0 +1,29 @@
+{
+  "id": "MattFlower-tempest-ts",
+  "name": "MattFlower-tempest-ts",
+  "url": "https://github.com/MattFlower/tempest-ts",
+  "source": "github-search",
+  "description": "Tempest is a macOS Desktop Application for Claude, Codex, and Pi that helps maintain your focus",
+  "metadata": {
+    "github_url": "https://github.com/MattFlower/tempest-ts",
+    "repo_full_name": "MattFlower/tempest-ts",
+    "description": "Tempest is a macOS Desktop Application for Claude, Codex, and Pi that helps maintain your focus",
+    "stars": 7,
+    "forks": 0,
+    "open_issues": 2,
+    "topics": [
+      "claude-code",
+      "codex-cli",
+      "pi-coding-agent"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-03-31T12:39:25Z",
+    "pushed_at": "2026-12-02T01:35:42Z",
+    "updated_at": "2026-12-02T00:54:35Z",
+    "size": 5683,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "misc"
+}

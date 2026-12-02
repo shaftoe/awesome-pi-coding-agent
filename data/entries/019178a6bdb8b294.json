@@ -1,0 +1,33 @@
+{
+  "id": "Zhuocheng-Lang-pi-goal-delegate",
+  "name": "Zhuocheng-Lang-pi-goal-delegate",
+  "url": "https://github.com/Zhuocheng-Lang/pi-goal-delegate",
+  "source": "github-search",
+  "description": "Bounded delegation for Pi: one self-contained goal, a fresh child agent, and a contract that says when it is done and what proves it.",
+  "metadata": {
+    "github_url": "https://github.com/Zhuocheng-Lang/pi-goal-delegate",
+    "repo_full_name": "Zhuocheng-Lang/pi-goal-delegate",
+    "description": "Bounded delegation for Pi: one self-contained goal, a fresh child agent, and a contract that says when it is done and what proves it.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-agent",
+      "delegation",
+      "orchestration",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "subagent"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-01T03:46:00Z",
+    "pushed_at": "2026-12-02T07:40:08Z",
+    "updated_at": "2026-12-01T11:33:52Z",
+    "size": 461,
+    "license": "MPL-2.0",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "misc"
+}

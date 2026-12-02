@@ -1,0 +1,37 @@
+{
+  "id": "@horizonloop/agent-collective",
+  "name": "@horizonloop/agent-collective",
+  "url": "https://www.npmjs.com/package/@horizonloop/agent-collective",
+  "source": "npm-search",
+  "description": "Peer messaging between omp and pi sessions on one machine, scoped per omp profile: sessions find each other on demand by callsign and prompt each other with peers / peer_send.",
+  "metadata": {
+    "github_url": "https://github.com/horizon-loop/agent-collective",
+    "npm_name": "@horizonloop/agent-collective",
+    "description": "Peer messaging between omp and pi sessions on one machine, scoped per omp profile: sessions find each other on demand by callsign and prompt each other with peers / peer_send.",
+    "keywords": [
+      "agent-coordination",
+      "callsign",
+      "coding-agent",
+      "cross-harness",
+      "irc",
+      "multi-agent",
+      "omp",
+      "omp-extension",
+      "peer-discovery",
+      "pi",
+      "pi-coding-agent",
+      "pi-extension"
+    ],
+    "version": "0.5.5",
+    "published_at": "2026-12-01T17:19:07.984Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

@@ -3,11 +3,11 @@
   "name": "Pi (pi.dev) - Agentic AI Knowledge Base",
   "url": "https://agentic-ai.readthedocs.io/en/latest/AgentHarness/pi-dev/",
   "source": "brave-web-search",
-  "description": "pi install @myorg/pi-package pi install git+https://github.com/user/pi-package#v1.2.0",
+  "description": "…bundled together and distributed via npm or git. Installation supports pinned versions and HTTPS sources: pi install @myorg/pi-package pi install git+https://github.com/user/pi-package#v1.2.0",
   "metadata": {
     "title": "Pi (pi.dev) - Agentic AI Knowledge Base",
     "name": "Pi (pi.dev) - Agentic AI Knowledge Base",
-    "description": "pi install @myorg/pi-package pi install git+https://github.com/user/pi-package#v1.2.0",
+    "description": "…bundled together and distributed via npm or git. Installation supports pinned versions and HTTPS sources: pi install @myorg/pi-package pi install git+https://github.com/user/pi-package#v1.2.0",
     "published_at": null,
     "source_site": "Readthedocs",
     "source_url": "https://agentic-ai.readthedocs.io/en/latest/AgentHarness/pi-dev/",

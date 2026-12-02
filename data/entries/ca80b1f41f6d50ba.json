@@ -1,0 +1,31 @@
+{
+  "id": "chrischriscris-pi-genui",
+  "name": "chrischriscris-pi-genui",
+  "url": "https://github.com/chrischriscris/pi-genui",
+  "source": "github-search",
+  "description": "Generative UI for Pi: charts, forms and calculators inline in the terminal",
+  "metadata": {
+    "github_url": "https://github.com/chrischriscris/pi-genui",
+    "repo_full_name": "chrischriscris/pi-genui",
+    "description": "Generative UI for Pi: charts, forms and calculators inline in the terminal",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "generative-ui",
+      "pi-extension",
+      "pi-package",
+      "terminal",
+      "tui"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-10-27T18:43:25Z",
+    "pushed_at": "2026-10-27T18:43:41Z",
+    "updated_at": "2026-12-02T04:10:26Z",
+    "size": 33497,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "misc"
+}

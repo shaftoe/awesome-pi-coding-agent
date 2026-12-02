@@ -1,0 +1,35 @@
+{
+  "id": "pi-file-viewer",
+  "name": "pi-file-viewer",
+  "url": "https://www.npmjs.com/package/pi-file-viewer",
+  "source": "npm-search",
+  "description": "Terminal file viewer for Pi: a syntax-highlighted sidebar reader with tabs, search, links, selection and live reload.",
+  "metadata": {
+    "github_url": "https://github.com/elyor-sh/pi-file-viewer",
+    "npm_name": "pi-file-viewer",
+    "description": "Terminal file viewer for Pi: a syntax-highlighted sidebar reader with tabs, search, links, selection and live reload.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "file-viewer",
+      "pager",
+      "tui",
+      "terminal",
+      "code-viewer",
+      "syntax-highlighting",
+      "pi-git-status",
+      "pi-file-git-status",
+      "pi-file-manager"
+    ],
+    "version": "0.4.1",
+    "published_at": "2026-12-02T11:31:24.676Z",
+    "npm_downloads_monthly": 1021,
+    "npm_downloads_weekly": 1021,
+    "npm_score_final": 20.742884,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -3,11 +3,11 @@
   "name": "Package Catalog · Pi",
   "url": "https://pi.dev/packages?type=theme",
   "source": "brave-web-search",
-  "description": "A polished TUI for Pi coding agent: Starship-style footer, rounded editor with model metadata, and prompt-box user messages. ... Theme pack for pi with file-based theme switching.",
+  "description": "Polished theme pack for Pi that improves contrast, mood, and visual hierarchy in the terminal UI",
   "metadata": {
     "title": "Package Catalog · Pi",
     "name": "Package Catalog · Pi",
-    "description": "A polished TUI for Pi coding agent: Starship-style footer, rounded editor with model metadata, and prompt-box user messages. ... Theme pack for pi with file-based theme switching.",
+    "description": "Polished theme pack for Pi that improves contrast, mood, and visual hierarchy in the terminal UI",
     "published_at": null,
     "source_site": "Pi",
     "source_url": "https://pi.dev/packages?type=theme",

@@ -1,0 +1,28 @@
+{
+  "id": "pi-larva",
+  "name": "pi-larva",
+  "url": "https://www.npmjs.com/package/pi-larva",
+  "source": "npm-search",
+  "description": "Larva PersonaSpec runtime, persona switching, and async subagent extension for Pi.",
+  "metadata": {
+    "github_url": "https://github.com/Tefx/larva",
+    "npm_name": "pi-larva",
+    "description": "Larva PersonaSpec runtime, persona switching, and async subagent extension for Pi.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "larva"
+    ],
+    "version": "0.8.12",
+    "published_at": "2026-11-26T09:22:36.600Z",
+    "npm_downloads_monthly": 270,
+    "npm_downloads_weekly": 270,
+    "npm_score_final": 16.513515,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
