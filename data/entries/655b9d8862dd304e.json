@@ -1,0 +1,29 @@
+{
+  "id": "@terencel/pi-session-namer",
+  "name": "@terencel/pi-session-namer",
+  "url": "https://www.npmjs.com/package/@terencel/pi-session-namer",
+  "source": "npm-search",
+  "description": "Name Pi sessions with flexible templates, configurable checkpoints and recurring conversation intervals.",
+  "metadata": {
+    "github_url": "https://github.com/yoonshilee/pi-session-namer",
+    "npm_name": "@terencel/pi-session-namer",
+    "description": "Name Pi sessions with flexible templates, configurable checkpoints and recurring conversation intervals.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "session",
+      "naming",
+      "checkpoints"
+    ],
+    "version": "0.3.0",
+    "published_at": "2026-11-26T15:23:56.865Z",
+    "npm_downloads_monthly": 463,
+    "npm_downloads_weekly": 463,
+    "npm_score_final": 18.126915,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "Misc"
+}

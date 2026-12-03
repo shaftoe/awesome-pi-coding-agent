@@ -1,0 +1,32 @@
+{
+  "id": "ioanlucut-pi-progress",
+  "name": "ioanlucut-pi-progress",
+  "url": "https://github.com/ioanlucut/pi-progress",
+  "source": "github-search",
+  "description": "Pi extension: /progress shows where the work stands and what remains, in a themed side panel.",
+  "metadata": {
+    "github_url": "https://github.com/ioanlucut/pi-progress",
+    "repo_full_name": "ioanlucut/pi-progress",
+    "description": "Pi extension: /progress shows where the work stands and what remains, in a themed side panel.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "coding-agent",
+      "glow",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "tui"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-03T09:12:52Z",
+    "pushed_at": "2026-12-03T12:34:39Z",
+    "updated_at": "2026-12-03T09:13:07Z",
+    "size": 324,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "Extension"
+}

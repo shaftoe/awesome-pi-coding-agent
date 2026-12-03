@@ -1,0 +1,20 @@
+{
+  "id": "HN_50733633",
+  "name": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+  "url": "https://codefloe.com/yeikoff/pipiti",
+  "source": "hackernews-search",
+  "description": "Under the heavy push to adopt generative A.I, I saw my colleagues using their personal Claude subscription to edit PowerPoint presentations. This is not an allowed tool in our company and a clear risk: we use PowerPoint to write most documentation, including contracts and reports with confidential information. So in the spirit of good fun and internal A.I. policy compliance I now show you my project, which aims to allow my colleagues to edit their PowerPoints with a tool that can be used with my employer's authorized LLM providers. I also hoped to inspire my junior colleagues to get the max out of available tools and experiment more. This tool will provide you with a task-pane in PowerPoint that will connect to Pi [0] running in-memory within a local server. The harness uses an Office.js-powered tool to navigate through and edit (YOLO mode) your slides. Given Pi's ability to connect to multiple LLM providers, we get to connect to my employer's authorized LLM services. In the spirit of open source, the PowerPoint-editing skills are blatantly adapted from the anthropic repos [1]. As of now, sessions do not survive server restarts. I am really looking forward to playing with pi-durable [2] to solve that. [0] https://pi.dev [1] https://github.com/anthropics/skills/tree/main/skills/pptx [2] https://earendil.com/posts/pi-durable/",
+  "metadata": {
+    "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+    "name": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+    "description": "Under the heavy push to adopt generative A.I, I saw my colleagues using their personal Claude subscription to edit PowerPoint presentations. This is not an allowed tool in our company and a clear risk: we use PowerPoint to write most documentation, including contracts and reports with confidential information. So in the spirit of good fun and internal A.I. policy compliance I now show you my project, which aims to allow my colleagues to edit their PowerPoints with a tool that can be used with my employer's authorized LLM providers. I also hoped to inspire my junior colleagues to get the max out of available tools and experiment more. This tool will provide you with a task-pane in PowerPoint that will connect to Pi [0] running in-memory within a local server. The harness uses an Office.js-powered tool to navigate through and edit (YOLO mode) your slides. Given Pi's ability to connect to multiple LLM providers, we get to connect to my employer's authorized LLM services. In the spirit of open source, the PowerPoint-editing skills are blatantly adapted from the anthropic repos [1]. As of now, sessions do not survive server restarts. I am really looking forward to playing with pi-durable [2] to solve that. [0] https://pi.dev [1] https://github.com/anthropics/skills/tree/main/skills/pptx [2] https://earendil.com/posts/pi-durable/",
+    "author": "iglesiastj",
+    "published_at": "2026-12-02T18:42:39Z",
+    "points": 6,
+    "num_comments": 2,
+    "hn_id": "50733633",
+    "external_url": "https://codefloe.com/yeikoff/pipiti",
+    "discovery_hint": "hackernews:pi-coding-agent"
+  },
+  "category": "Extension"
+}

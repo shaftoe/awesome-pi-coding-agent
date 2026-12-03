@@ -1,0 +1,29 @@
+{
+  "id": "@xyzensun/pi-mctx",
+  "name": "@xyzensun/pi-mctx",
+  "url": "https://www.npmjs.com/package/@xyzensun/pi-mctx",
+  "source": "npm-search",
+  "description": "Manual context management for pi — /mctx new distills the session into a kickoff prompt and starts a fresh session; /mctx sink moves used-up tool results out of context with lossless obs readback",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@xyzensun/pi-mctx",
+    "description": "Manual context management for pi — /mctx new distills the session into a kickoff prompt and starts a fresh session; /mctx sink moves used-up tool results out of context with lossless obs readback",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "context",
+      "session",
+      "compaction"
+    ],
+    "version": "0.0.4",
+    "published_at": "2026-11-26T12:53:31.076Z",
+    "npm_downloads_monthly": 431,
+    "npm_downloads_weekly": 214,
+    "npm_score_final": 17.379282,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "Extension"
+}
