@@ -1,0 +1,33 @@
+{
+  "id": "ShioMisaka-pi-prism-status-bar",
+  "name": "ShioMisaka-pi-prism-status-bar",
+  "url": "https://github.com/ShioMisaka/pi-prism-status-bar",
+  "source": "github-search",
+  "description": "Three-row status bar for the pi coding agent, with a ten-tier tokens-per-second meter",
+  "metadata": {
+    "github_url": "https://github.com/ShioMisaka/pi-prism-status-bar",
+    "repo_full_name": "ShioMisaka/pi-prism-status-bar",
+    "description": "Three-row status bar for the pi coding agent, with a ten-tier tokens-per-second meter",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "statusline",
+      "terminal",
+      "tui",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-03T07:13:04Z",
+    "pushed_at": "2026-12-03T13:44:06Z",
+    "updated_at": "2026-12-03T08:02:26Z",
+    "size": 441,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "Misc"
+}

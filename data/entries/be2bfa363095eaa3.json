@@ -1,0 +1,27 @@
+{
+  "id": "@lyrumu/pi-diff",
+  "name": "@lyrumu/pi-diff",
+  "url": "https://www.npmjs.com/package/@lyrumu/pi-diff",
+  "source": "npm-search",
+  "description": "pi extension: /diff — view per-turn, per-session and git changes in a fullscreen TUI",
+  "metadata": {
+    "github_url": "https://github.com/lyrumu/pi-diff",
+    "npm_name": "@lyrumu/pi-diff",
+    "description": "pi extension: /diff — view per-turn, per-session and git changes in a fullscreen TUI",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "diff"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-11-25T14:35:28.282Z",
+    "npm_downloads_monthly": 276,
+    "npm_downloads_weekly": 232,
+    "npm_score_final": 16.66091,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "Extension"
+}

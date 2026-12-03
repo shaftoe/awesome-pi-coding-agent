@@ -74139,5 +74139,155 @@
 			"sourceName": "hackernews",
 			"query": "hackernews:pi-agent"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=B4ikPOK1FA0",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.087Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=L6hPx0OKKeY",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-03T22:19:31.264Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=F3iv4AtKj2M",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.293Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@jingoz/pi-prompt-replace",
+		"reason": "industrial pi signal: \"pi system\"",
+		"blacklisted_at": "2026-12-03T22:19:31.319Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-ai-audit",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-03T22:19:31.361Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/noegenesis-lab/harness",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.416Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=YsOUlkye0H8",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.436Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=NWCmeklWJug",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.517Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=tlJFBjTHa_Y",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.529Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://zhuanlan.zhihu.com/p/2004665077618458930",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-03T22:19:31.604Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=2P9dbMp1QaQ",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.647Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=LL8Npw7BhlM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.681Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/maxpaulus43/pi-rex-agents",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.696Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/t3-sync",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.712Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ShPrqVb8oBU",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-03T22:19:31.736Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
 	}
 ]

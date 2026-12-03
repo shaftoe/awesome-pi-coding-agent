@@ -1,0 +1,37 @@
+{
+  "id": "fsgreco-pi-git-status",
+  "name": "fsgreco-pi-git-status",
+  "url": "https://github.com/fsgreco/pi-git-status",
+  "source": "github-search",
+  "description": "Git status line for Pi, with a changed-files picker, a theme-aware diff viewer, and a quick way to tell whether you're in a worktree or a regular branch.",
+  "metadata": {
+    "github_url": "https://github.com/fsgreco/pi-git-status",
+    "repo_full_name": "fsgreco/pi-git-status",
+    "description": "Git status line for Pi, with a changed-files picker, a theme-aware diff viewer, and a quick way to tell whether you're in a worktree or a regular branch.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "coding-agent",
+      "diff-viewer",
+      "git",
+      "git-status",
+      "git-worktree",
+      "pi",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "terminal",
+      "tui"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-02T21:47:57Z",
+    "pushed_at": "2026-12-02T23:54:25Z",
+    "updated_at": "2026-12-02T21:55:39Z",
+    "size": 977,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "Theme"
+}

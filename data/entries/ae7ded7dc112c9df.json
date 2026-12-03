@@ -1,0 +1,29 @@
+{
+  "id": "austin-karren-pi-config",
+  "name": "austin-karren-pi-config",
+  "url": "https://github.com/austin-karren/pi-config",
+  "source": "github-search",
+  "description": "One person's pi (earendil-works/pi) setup: model router, packages, MCP servers, theme. Experimental; published for fleet-stack context.",
+  "metadata": {
+    "github_url": "https://github.com/austin-karren/pi-config",
+    "repo_full_name": "austin-karren/pi-config",
+    "description": "One person's pi (earendil-works/pi) setup: model router, packages, MCP servers, theme. Experimental; published for fleet-stack context.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "coding-agents",
+      "fleet-stack",
+      "pi"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-02T20:13:12Z",
+    "pushed_at": "2026-12-03T18:16:15Z",
+    "updated_at": "2026-12-02T20:13:22Z",
+    "size": 19,
+    "license": null,
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "Extension"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gentle-accounts",
+  "name": "gentle-accounts",
+  "url": "https://www.npmjs.com/package/gentle-accounts",
+  "source": "npm-search",
+  "description": "Switch between your Claude, Codex and Anthropic accounts in Gentle Shell and pi without logging in again. Work/personal profiles, one command or a menu.",
+  "metadata": {
+    "github_url": "https://github.com/fcireza/gentle-accounts",
+    "npm_name": "gentle-accounts",
+    "description": "Switch between your Claude, Codex and Anthropic accounts in Gentle Shell and pi without logging in again. Work/personal profiles, one command or a menu.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "extension",
+      "gentle-shell",
+      "gentle-shell-package",
+      "gentle-shell-extension",
+      "claude-bridge",
+      "codex",
+      "profiles",
+      "accounts"
+    ],
+    "version": "0.11.2",
+    "published_at": "2026-11-26T09:51:04.277Z",
+    "npm_downloads_monthly": 557,
+    "npm_downloads_weekly": 557,
+    "npm_score_final": 18.204714,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "Misc"
+}

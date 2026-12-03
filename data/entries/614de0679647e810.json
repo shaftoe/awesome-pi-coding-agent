@@ -1,0 +1,32 @@
+{
+  "id": "pi-show-tps",
+  "name": "pi-show-tps",
+  "url": "https://www.npmjs.com/package/pi-show-tps",
+  "source": "npm-search",
+  "description": "Shows the live output token rate (tok/s), time to first token (TTFT) and elapsed response time of the current model in the pi TUI status bar.",
+  "metadata": {
+    "github_url": "https://github.com/ApigeonAPE/pi-show-tps",
+    "npm_name": "pi-show-tps",
+    "description": "Shows the live output token rate (tok/s), time to first token (TTFT) and elapsed response time of the current model in the pi TUI status bar.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "tokens",
+      "token-rate",
+      "tps",
+      "ttft",
+      "elapsed",
+      "tui"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-26T13:36:22.612Z",
+    "npm_downloads_monthly": 333,
+    "npm_downloads_weekly": 333,
+    "npm_score_final": 16.501614,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "Misc"
+}

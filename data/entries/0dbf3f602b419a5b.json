@@ -1,0 +1,30 @@
+{
+  "id": "pi-leafi",
+  "name": "pi-leafi",
+  "url": "https://www.npmjs.com/package/pi-leafi",
+  "source": "npm-search",
+  "description": "Design, validate, draw and run leafi flows of linked LLM agents from Pi",
+  "metadata": {
+    "github_url": "https://github.com/Bruce-Hopkins/leafi",
+    "npm_name": "pi-leafi",
+    "description": "Design, validate, draw and run leafi flows of linked LLM agents from Pi",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "leafi",
+      "agents",
+      "workflows",
+      "mcp"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-11-26T12:54:38.356Z",
+    "npm_downloads_monthly": 490,
+    "npm_downloads_weekly": 490,
+    "npm_score_final": 17.818724,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "Misc"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ioanlucut-pi-skill-toggle",
+  "name": "ioanlucut-pi-skill-toggle",
+  "url": "https://github.com/ioanlucut/pi-skill-toggle",
+  "source": "github-search",
+  "description": "Pi extension: choose per repository which skills the model sees automatically and which stay on-demand. Shared across worktrees and clones.",
+  "metadata": {
+    "github_url": "https://github.com/ioanlucut/pi-skill-toggle",
+    "repo_full_name": "ioanlucut/pi-skill-toggle",
+    "description": "Pi extension: choose per repository which skills the model sees automatically and which stay on-demand. Shared across worktrees and clones.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "agent-skills",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "skills"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-12T15:21:49Z",
+    "pushed_at": "2026-12-03T14:39:02Z",
+    "updated_at": "2026-12-03T20:32:00Z",
+    "size": 223,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "Extension"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "framepi",
+  "name": "framepi",
+  "url": "https://www.npmjs.com/package/framepi",
+  "source": "npm-search",
+  "description": "Long-term memory for the Pi coding agent that learns from what went wrong: local SQLite, rules scored by outcome, outside content kept apart.",
+  "metadata": {
+    "github_url": "https://github.com/Ch4tul/framepi",
+    "npm_name": "framepi",
+    "description": "Long-term memory for the Pi coding agent that learns from what went wrong: local SQLite, rules scored by outcome, outside content kept apart.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "agent-memory",
+      "long-term-memory",
+      "llm",
+      "sqlite",
+      "fts5"
+    ],
+    "version": "1.1.0",
+    "published_at": "2026-12-02T06:04:58.333Z",
+    "npm_downloads_monthly": 289,
+    "npm_downloads_weekly": 289,
+    "npm_score_final": 16.815193,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "Misc"
+}
