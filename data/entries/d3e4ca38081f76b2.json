@@ -1,13 +1,13 @@
 {
   "id": "BRAVE_piagent.fyi",
-  "name": "Piagent — The resource map & news hub for the Pi coding agent",
+  "name": "Piagent — The resource map and news hub for the Pi coding agent",
   "url": "https://piagent.fyi/",
   "source": "brave-web-search",
-  "description": "Piagent tracks the Pi coding agent ecosystem: releases, extensions, themes, tutorials and community projects — verified data, zero fluff.",
+  "description": "A hand-verified map of 133+ Pi extensions, themes, skills and tools, plus release notes and community news for the pi coding agent.",
   "metadata": {
-    "title": "Piagent — The resource map & news hub for the Pi coding agent",
-    "name": "Piagent — The resource map & news hub for the Pi coding agent",
-    "description": "Piagent tracks the Pi coding agent ecosystem: releases, extensions, themes, tutorials and community projects — verified data, zero fluff.",
+    "title": "Piagent — The resource map and news hub for the Pi coding agent",
+    "name": "Piagent — The resource map and news hub for the Pi coding agent",
+    "description": "A hand-verified map of 133+ Pi extensions, themes, skills and tools, plus release notes and community news for the pi coding agent.",
     "published_at": null,
     "source_site": "Piagent",
     "source_url": "https://piagent.fyi/",

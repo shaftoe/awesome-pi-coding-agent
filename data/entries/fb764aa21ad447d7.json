@@ -3,31 +3,30 @@
   "name": "pi-notify-smart",
   "url": "https://www.npmjs.com/package/pi-notify-smart",
   "source": "npm-search",
-  "description": "Pi / pi-web notification pipeline: the agent judges with its own model when a human must step in, sends a replyable email card, and injects the email reply back into the exact Pi session. Per-level routing (session/project/global), intensity tiers light/m",
+  "description": "pi-notify-smart: replyable email/SMS notifications for Pi with per-level routing, append threads, guided slash setup, and a per-session timeline (map view) for version/flow management.",
   "metadata": {
     "github_url": "https://github.com/DobricLilujun/pi-notify-smart",
     "npm_name": "pi-notify-smart",
-    "description": "Pi / pi-web notification pipeline: the agent judges with its own model when a human must step in, sends a replyable email card, and injects the email reply back into the exact Pi session. Per-level routing (session/project/global), intensity tiers light/m",
+    "description": "pi-notify-smart: replyable email/SMS notifications for Pi with per-level routing, append threads, guided slash setup, and a per-session timeline (map view) for version/flow management.",
     "keywords": [
-      "pi-package",
       "pi",
-      "pi-coding-agent",
-      "pi-web",
+      "pi-package",
+      "pi-extension",
       "notifications",
       "email",
       "imap",
-      "human-in-the-loop",
-      "mcp"
+      "timeline",
+      "coding-agent"
     ],
-    "version": "1.2.0",
-    "published_at": "2026-12-02T17:45:21.710Z",
-    "npm_downloads_monthly": 0,
-    "npm_downloads_weekly": 0,
-    "npm_score_final": 0,
+    "version": "1.3.0",
+    "published_at": "2026-12-04T09:42:20.588Z",
+    "npm_downloads_monthly": 305,
+    "npm_downloads_weekly": 305,
+    "npm_score_final": 16.819155,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "discovery_hint": "npm:keywords:pi-coding-agent"
+    "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
 }

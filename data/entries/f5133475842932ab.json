@@ -1,0 +1,25 @@
+{
+  "id": "RimuruW-pi-hashline-edit",
+  "name": "RimuruW-pi-hashline-edit",
+  "url": "https://github.com/RimuruW/pi-hashline-edit",
+  "source": "github-search",
+  "description": "A pi-coding-agent extension that replaces the built-in tools with a hash-anchored line-editing workflow.",
+  "metadata": {
+    "github_url": "https://github.com/RimuruW/pi-hashline-edit",
+    "repo_full_name": "RimuruW/pi-hashline-edit",
+    "description": "A pi-coding-agent extension that replaces the built-in tools with a hash-anchored line-editing workflow.",
+    "stars": 162,
+    "forks": 20,
+    "open_issues": 3,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-02-15T14:30:36Z",
+    "pushed_at": "2026-08-11T11:24:18Z",
+    "updated_at": "2026-10-05T17:53:44Z",
+    "size": 818,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "extension"
+}

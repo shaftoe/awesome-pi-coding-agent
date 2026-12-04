@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Scripted dynamic multi-agent workflows with JSON schema validation, prompt-cache stagger, and /workflows TUI for pi-coding-agent",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/ReStranger/repi-mono",
     "npm_name": "@restranger/repi-workflows",
     "description": "Scripted dynamic multi-agent workflows with JSON schema validation, prompt-cache stagger, and /workflows TUI for pi-coding-agent",
@@ -24,8 +25,7 @@
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-coding-agent"
   },
-  "category": "Misc"
+  "category": "extension"
 }

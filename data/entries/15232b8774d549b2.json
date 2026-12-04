@@ -1,0 +1,39 @@
+{
+  "id": "context-lens",
+  "name": "context-lens",
+  "url": "https://www.npmjs.com/package/context-lens",
+  "source": "npm-search",
+  "description": "Local HTTP proxy that intercepts LLM API calls and visualizes context windows",
+  "metadata": {
+    "github_url": "https://github.com/larsderidder/context-lens",
+    "npm_name": "context-lens",
+    "description": "Local HTTP proxy that intercepts LLM API calls and visualizes context windows",
+    "keywords": [
+      "llm",
+      "pi-package",
+      "proxy",
+      "context-window",
+      "anthropic",
+      "openai",
+      "claude",
+      "codex",
+      "gemini",
+      "aider",
+      "token",
+      "cost",
+      "visualization",
+      "debugging"
+    ],
+    "version": "0.9.0",
+    "published_at": "2026-12-04T08:47:51.390Z",
+    "npm_downloads_monthly": 451,
+    "npm_downloads_weekly": 56,
+    "npm_score_final": 17.324234,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -9,7 +9,7 @@
     "repo_full_name": "vibheksoni/pi-t3chat",
     "description": "pi-t3chat  t3.chat extension for Pi coding agent. 50+ frontier AI models (Claude Fable-5, GPT-5.6, Gemini 3.5, Grok 4.3, DeepSeek V4, Llama 4, Qwen 3) via t3.chat subscription. TLS impersonation, dynamic model discovery, tool calling, MCP wrapper tools.",
     "stars": 4,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 0,
     "topics": [
       "ai",

@@ -8,7 +8,7 @@
     "github_url": "https://github.com/cv/pit",
     "repo_full_name": "cv/pit",
     "description": "Give Pi one typed tool instead of a toolbox.",
-    "stars": 22,
+    "stars": 23,
     "forks": 4,
     "open_issues": 7,
     "topics": [
@@ -24,7 +24,7 @@
     "archived": false,
     "created_at": "2026-07-30T09:13:10Z",
     "pushed_at": "2026-12-02T02:15:01Z",
-    "updated_at": "2026-11-29T15:39:42Z",
+    "updated_at": "2026-12-03T07:11:03Z",
     "size": 26087,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"

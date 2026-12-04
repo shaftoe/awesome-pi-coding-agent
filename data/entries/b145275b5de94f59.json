@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Node.js best practices for the Pi coding agent — Matteo Collina's `node` skill, vendored 1:1 from mcollina/skills (MIT). TypeScript type-stripping, async patterns, error handling, streams, performance, profiling, testing, and more.",
   "metadata": {
-    "github_url": "https://github.com/Smotherer007/pi-nodejs-bestpractices",
+    "github_url": "https://github.com/patimweb-agents/pi-nodejs-bestpractices",
     "npm_name": "@patimweb/pi-nodejs-bestpractices",
     "description": "Node.js best practices for the Pi coding agent — Matteo Collina's `node` skill, vendored 1:1 from mcollina/skills (MIT). TypeScript type-stripping, async patterns, error handling, streams, performance, profiling, testing, and more.",
     "keywords": [
@@ -21,11 +21,11 @@
       "testing",
       "coding-agent"
     ],
-    "version": "0.3.2",
-    "published_at": "2026-09-21T11:50:02.132Z",
-    "npm_downloads_monthly": 265,
-    "npm_downloads_weekly": 5,
-    "npm_score_final": 16.410732,
+    "version": "0.3.3",
+    "published_at": "2026-11-13T07:32:45.025Z",
+    "npm_downloads_monthly": 277,
+    "npm_downloads_weekly": 40,
+    "npm_score_final": 16.499605,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
