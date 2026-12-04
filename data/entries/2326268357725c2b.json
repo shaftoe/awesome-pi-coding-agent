@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Peer messaging between omp and pi sessions on one machine, scoped per omp profile: sessions find each other on demand by callsign and prompt each other with peers / peer_send.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/horizon-loop/agent-collective",
     "npm_name": "@horizonloop/agent-collective",
     "description": "Peer messaging between omp and pi sessions on one machine, scoped per omp profile: sessions find each other on demand by callsign and prompt each other with peers / peer_send.",
@@ -30,7 +31,6 @@
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-coding-agent"
   },
   "category": "extension"

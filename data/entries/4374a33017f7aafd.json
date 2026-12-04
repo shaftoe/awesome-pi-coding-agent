@@ -1,0 +1,31 @@
+{
+  "id": "rinthel-arch",
+  "name": "rinthel-arch",
+  "url": "https://www.npmjs.com/package/rinthel-arch",
+  "source": "npm-search",
+  "description": "Write large, detailed diagrams of any project as text (.dg) and render them as navigable, themeable Views.",
+  "metadata": {
+    "github_url": "https://github.com/WilliamBarriga/Rinthel-arch",
+    "npm_name": "rinthel-arch",
+    "description": "Write large, detailed diagrams of any project as text (.dg) and render them as navigable, themeable Views.",
+    "keywords": [
+      "diagrams",
+      "architecture",
+      "dsl",
+      "cli",
+      "sequence-diagram",
+      "er-diagram",
+      "pi-package"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-27T07:24:35.857Z",
+    "npm_downloads_monthly": 379,
+    "npm_downloads_weekly": 379,
+    "npm_score_final": 16.843538,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "theme"
+}

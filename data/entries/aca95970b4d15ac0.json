@@ -9,7 +9,7 @@
     "repo_full_name": "shironxn/pi-ansicat",
     "description": "Paste clipboard images into the pi coding agent with a truecolor ANSI preview and a vision fallback for text-only models",
     "stars": 3,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 0,
     "topics": [
       "ansi",

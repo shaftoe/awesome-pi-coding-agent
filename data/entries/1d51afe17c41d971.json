@@ -8,9 +8,9 @@
     "github_url": "https://github.com/robotbird/piwork",
     "repo_full_name": "robotbird/piwork",
     "description": "An open-source AI workspace for teams, powered by Pi Agent.",
-    "stars": 128,
-    "forks": 27,
-    "open_issues": 0,
+    "stars": 142,
+    "forks": 33,
+    "open_issues": 1,
     "topics": [
       "pi",
       "pi-agent"
@@ -18,9 +18,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-28T03:23:36Z",
-    "pushed_at": "2026-11-30T12:21:13Z",
-    "updated_at": "2026-12-02T14:26:48Z",
-    "size": 3853,
+    "pushed_at": "2026-12-03T16:00:24Z",
+    "updated_at": "2026-12-04T08:56:13Z",
+    "size": 3863,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

@@ -9,7 +9,7 @@
     "repo_full_name": "BlueOcean223/pi-provider",
     "description": "Interactive /provider command for the pi coding agent — manage custom relays, proxies, and OpenAI-compatible providers in models.json without hand-editing JSON.",
     "stars": 6,
-    "forks": 2,
+    "forks": 1,
     "open_issues": 0,
     "topics": [],
     "language": "TypeScript",

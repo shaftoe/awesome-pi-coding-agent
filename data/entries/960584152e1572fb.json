@@ -1,0 +1,32 @@
+{
+  "id": "@jadelclemens/pi-thinking-shimmer",
+  "name": "@jadelclemens/pi-thinking-shimmer",
+  "url": "https://www.npmjs.com/package/@jadelclemens/pi-thinking-shimmer",
+  "source": "npm-search",
+  "description": "Configurable Pi working spinner with selectable glyph styles, colors, shimmer, thinking glow, and token count",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@jadelclemens/pi-thinking-shimmer",
+    "description": "Configurable Pi working spinner with selectable glyph styles, colors, shimmer, thinking glow, and token count",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-extension",
+      "spinner",
+      "shimmer",
+      "working-indicator",
+      "claude-code",
+      "theme"
+    ],
+    "version": "1.1.2",
+    "published_at": "2026-12-04T01:19:51.150Z",
+    "npm_downloads_monthly": 455,
+    "npm_downloads_weekly": 279,
+    "npm_score_final": 17.427114,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

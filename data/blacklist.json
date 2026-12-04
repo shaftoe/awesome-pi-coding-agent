@@ -74289,5 +74289,115 @@
 			"sourceName": "youtube",
 			"query": "youtube:pi-theme"
 		}
+	},
+	{
+		"url": "https://github.com/wrm244/pi-skill-lazy",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.04Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ny73QxoAE_c",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.091Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=F12mCyGt5IY",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.127Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://github.com/Chengchcc/oma-hq",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.158Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=4YtTJu9GfYk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.205Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=J7aQdIj-jHc",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.289Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/hypsunk/katip",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.385Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=hUCn9ZnXujQ",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.471Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://github.com/boundsj/rex-pack",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.518Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-coding-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-video-editor",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.54Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/oteam-ai/oteam",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-04T11:46:57.613Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
 	}
 ]
