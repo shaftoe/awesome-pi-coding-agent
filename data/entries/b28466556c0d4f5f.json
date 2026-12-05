@@ -1,0 +1,31 @@
+{
+  "id": "@jabez007/pi-poly-agent",
+  "name": "@jabez007/pi-poly-agent",
+  "url": "https://www.npmjs.com/package/@jabez007/pi-poly-agent",
+  "source": "npm-search",
+  "description": "Several models and runtimes in one Pi session, with reviewed context handoffs between them.",
+  "metadata": {
+    "github_url": "https://github.com/jabez007/pi-poly-agent",
+    "npm_name": "@jabez007/pi-poly-agent",
+    "description": "Several models and runtimes in one Pi session, with reviewed context handoffs between them.",
+    "keywords": [
+      "pi",
+      "pi-coding-agent",
+      "acp",
+      "agent-client-protocol",
+      "coding-agent",
+      "herdr",
+      "cli"
+    ],
+    "version": "0.17.3",
+    "published_at": "2026-12-04T18:37:07.692Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

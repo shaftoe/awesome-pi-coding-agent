@@ -8,7 +8,7 @@
     "github_url": "https://github.com/germondai/t3-sync",
     "repo_full_name": "germondai/t3-sync",
     "description": "Sync local coding agent sessions to T3 Code. Preview imports, refresh histories and safely clean up unused imports.",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "open_issues": 0,
     "topics": [
@@ -37,8 +37,8 @@
     "archived": false,
     "created_at": "2026-12-02T19:03:56Z",
     "pushed_at": "2026-12-04T11:06:43Z",
-    "updated_at": "2026-12-04T05:17:36Z",
-    "size": 175,
+    "updated_at": "2026-12-04T12:47:52Z",
+    "size": 205,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

@@ -8,7 +8,7 @@
     "github_url": "https://github.com/jinnxujc/pi-task-status",
     "repo_full_name": "jinnxujc/pi-task-status",
     "description": "Pi extension: task state in the terminal tab title and footer, with different sounds for \"really done\" vs \"needs your input\".",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "open_issues": 0,
     "topics": [
@@ -23,7 +23,7 @@
     "archived": false,
     "created_at": "2026-11-28T17:34:19Z",
     "pushed_at": "2026-11-28T17:34:30Z",
-    "updated_at": "2026-11-29T16:01:41Z",
+    "updated_at": "2026-12-04T12:29:12Z",
     "size": 11,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"

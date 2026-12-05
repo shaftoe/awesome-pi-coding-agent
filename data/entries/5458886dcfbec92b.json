@@ -3,12 +3,12 @@
   "name": "Crokily-pi-durable-bot",
   "url": "https://github.com/Crokily/pi-durable-bot",
   "source": "github-search",
-  "description": "Open-source Grok Bot alternative. Pots is an AI coworker that reads every channel, decides what matters, and acts on its own computer. Self-hosted, any model.",
+  "description": "The open-source Grok Bot, without the app. The full personal agent, right inside the chat apps you already use, on the AI subscription you already pay for.",
   "metadata": {
     "github_url": "https://github.com/Crokily/pi-durable-bot",
     "repo_full_name": "Crokily/pi-durable-bot",
-    "description": "Open-source Grok Bot alternative. Pots is an AI coworker that reads every channel, decides what matters, and acts on its own computer. Self-hosted, any model.",
-    "stars": 326,
+    "description": "The open-source Grok Bot, without the app. The full personal agent, right inside the chat apps you already use, on the AI subscription you already pay for.",
+    "stars": 332,
     "forks": 33,
     "open_issues": 1,
     "topics": [
@@ -34,9 +34,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-28T04:40:45Z",
-    "pushed_at": "2026-12-04T05:29:22Z",
-    "updated_at": "2026-12-04T10:33:07Z",
-    "size": 36269,
+    "pushed_at": "2026-12-04T19:19:13Z",
+    "updated_at": "2026-12-05T01:36:28Z",
+    "size": 43257,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

@@ -1,0 +1,25 @@
+{
+  "id": "@yann-perrin/guard",
+  "name": "@yann-perrin/guard",
+  "url": "https://www.npmjs.com/package/@yann-perrin/guard",
+  "source": "npm-search",
+  "description": "Security rules for Pi agent",
+  "metadata": {
+    "github_url": "https://github.com/Le-Yann/pi-tools",
+    "npm_name": "@yann-perrin/guard",
+    "description": "Security rules for Pi agent",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-04T13:16:58.696Z",
+    "npm_downloads_monthly": 649,
+    "npm_downloads_weekly": 649,
+    "npm_score_final": 18.333742,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

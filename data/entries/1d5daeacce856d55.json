@@ -1,0 +1,29 @@
+{
+  "id": "pi-anthropic-console-login",
+  "name": "pi-anthropic-console-login",
+  "url": "https://www.npmjs.com/package/pi-anthropic-console-login",
+  "source": "npm-search",
+  "description": "Anthropic Console OAuth provider for pi-coding-agent. Authenticates against the Console (organization/API billing) instead of the personal claude.ai subscription.",
+  "metadata": {
+    "github_url": "https://github.com/jvortmann/pi-anthropic-console-login",
+    "npm_name": "pi-anthropic-console-login",
+    "description": "Anthropic Console OAuth provider for pi-coding-agent. Authenticates against the Console (organization/API billing) instead of the personal claude.ai subscription.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "anthropic",
+      "oauth",
+      "console"
+    ],
+    "version": "3.3.0",
+    "published_at": "2026-11-27T14:18:56.934Z",
+    "npm_downloads_monthly": 349,
+    "npm_downloads_weekly": 349,
+    "npm_score_final": 16.492022,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

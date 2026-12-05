@@ -8,7 +8,7 @@
     "github_url": "https://github.com/MendCode/MendCode",
     "repo_full_name": "MendCode/MendCode",
     "description": "A coding agent for the terminal: one daemon keeps your sessions, any terminal attaches. Native engine or Claude Code, Codex, ACP and pi behind one screen.",
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "open_issues": 2,
     "topics": [
@@ -27,9 +27,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-29T00:11:22Z",
-    "pushed_at": "2026-12-04T05:54:29Z",
-    "updated_at": "2026-12-04T07:58:51Z",
-    "size": 32188,
+    "pushed_at": "2026-12-05T03:55:26Z",
+    "updated_at": "2026-12-04T19:38:17Z",
+    "size": 32647,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

@@ -1,0 +1,30 @@
+{
+  "id": "pi-arabic",
+  "name": "pi-arabic",
+  "url": "https://www.npmjs.com/package/pi-arabic",
+  "source": "npm-search",
+  "description": "Arabic/RTL diagnostics and /arabic commands for Pi Coding Agent. Arabic rendering itself needs the pi-arabic command from @mindistryx/pi-arabic-runtime.",
+  "metadata": {
+    "github_url": "https://github.com/MindistryX/pi-arabic",
+    "npm_name": "pi-arabic",
+    "description": "Arabic/RTL diagnostics and /arabic commands for Pi Coding Agent. Arabic rendering itself needs the pi-arabic command from @mindistryx/pi-arabic-runtime.",
+    "keywords": [
+      "pi-package",
+      "pi-coding-agent",
+      "arabic",
+      "bidi",
+      "rtl",
+      "tui"
+    ],
+    "version": "1.0.0-beta.1",
+    "published_at": "2026-12-04T21:01:47.257Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

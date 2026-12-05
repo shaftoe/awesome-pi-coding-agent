@@ -10,7 +10,7 @@
     "description": "An auto-discovered, LLM curated directory of resources for the Pi Coding Agent ecosystem. Updated daily.",
     "stars": 198,
     "forks": 29,
-    "open_issues": 5,
+    "open_issues": 9,
     "topics": [
       "awesome-list",
       "pi-coding-agent"
@@ -18,9 +18,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-04-21T14:07:40Z",
-    "pushed_at": "2026-12-03T22:28:48Z",
+    "pushed_at": "2026-12-05T03:17:12Z",
     "updated_at": "2026-12-04T03:31:10Z",
-    "size": 129600,
+    "size": 133839,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },
