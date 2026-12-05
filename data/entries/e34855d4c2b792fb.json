@@ -10,7 +10,7 @@
     "description": "The extensions I run Pi with: permissions, providers and more, each installable on its own.",
     "stars": 15,
     "forks": 3,
-    "open_issues": 9,
+    "open_issues": 8,
     "topics": [
       "harness",
       "pi",
@@ -20,9 +20,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-19T23:31:40Z",
-    "pushed_at": "2026-12-04T09:02:48Z",
+    "pushed_at": "2026-12-05T00:42:31Z",
     "updated_at": "2026-12-04T02:07:04Z",
-    "size": 35965,
+    "size": 36561,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

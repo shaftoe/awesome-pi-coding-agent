@@ -74399,5 +74399,125 @@
 			"sourceName": "github",
 			"query": "github-repo:pi-agent language:TypeScript"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=mSJQ9AY-9BM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:01.723Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=bPTrCy_VDfI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:01.826Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=imdsNKXeHyQ",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:01.859Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=JP8QYe7eNdY",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:01.917Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=8ELpYt36yPM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:01.963Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=vxxXjRjC8Uk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:02.037Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ndwtX1bkh58",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:02.063Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/smilework",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:02.173Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=zCFB_fYo00E",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:02.209Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=EavLayEYcVI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:02.235Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=NDzjwHHwl0A",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-05T04:23:02.291Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://github.com/asakin/pi-tva-toolbox",
+		"reason": "covered by dedicated source: github.com",
+		"blacklisted_at": "2026-12-05T04:23:02.303Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "hackernews",
+			"query": "hackernews:pi-coding-agent"
+		}
 	}
 ]

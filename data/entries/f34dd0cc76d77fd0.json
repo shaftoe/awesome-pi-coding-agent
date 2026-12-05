@@ -19,11 +19,11 @@
       "pi-package"
     ],
     "language": "TypeScript",
-    "archived": false,
+    "archived": true,
     "created_at": "2026-08-02T03:25:01Z",
-    "pushed_at": "2026-12-04T00:03:57Z",
-    "updated_at": "2026-11-29T16:24:34Z",
-    "size": 924,
+    "pushed_at": "2026-12-05T00:26:29Z",
+    "updated_at": "2026-12-05T00:28:47Z",
+    "size": 795,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

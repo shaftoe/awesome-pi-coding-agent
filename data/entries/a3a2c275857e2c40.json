@@ -8,7 +8,7 @@
     "github_url": "https://github.com/davidondrej/cloudroom",
     "repo_full_name": "davidondrej/cloudroom",
     "description": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
-    "stars": 2142,
+    "stars": 2156,
     "forks": 356,
     "open_issues": 98,
     "topics": [
@@ -33,9 +33,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-17T18:56:56Z",
-    "pushed_at": "2026-12-04T00:09:44Z",
-    "updated_at": "2026-12-04T07:16:55Z",
-    "size": 51034,
+    "pushed_at": "2026-12-04T22:05:58Z",
+    "updated_at": "2026-12-05T03:06:11Z",
+    "size": 51954,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

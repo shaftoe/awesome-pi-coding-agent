@@ -1,13 +1,13 @@
 {
   "id": "BRAVE_piagent.io.vn_en",
-  "name": "Pi Agent Platform Docs",
+  "name": "Pi Agent Platform — A coding agent for the whole team",
   "url": "https://piagent.io.vn/en",
   "source": "brave-web-search",
-  "description": "Requires Node.js >=22.19.0. Run these commands from the project you want to configure. npm install -g @piagent/platform piagent-setup piagent-setup installs the pinned Pi Coding Agent host…",
+  "description": "A coding agent for the whole team: a guard checks every tool call, the team's Harness runs checks and review, one dashboard for Terminal and the browser.",
   "metadata": {
-    "title": "Pi Agent Platform Docs",
-    "name": "Pi Agent Platform Docs",
-    "description": "Requires Node.js >=22.19.0. Run these commands from the project you want to configure. npm install -g @piagent/platform piagent-setup piagent-setup installs the pinned Pi Coding Agent host…",
+    "title": "Pi Agent Platform — A coding agent for the whole team",
+    "name": "Pi Agent Platform — A coding agent for the whole team",
+    "description": "A coding agent for the whole team: a guard checks every tool call, the team's Harness runs checks and review, one dashboard for Terminal and the browser.",
     "published_at": null,
     "source_site": "Piagent",
     "source_url": "https://piagent.io.vn/en",

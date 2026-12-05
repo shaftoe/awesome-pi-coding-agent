@@ -1,0 +1,33 @@
+{
+  "id": "yangwudong-magpie-portkey-azure",
+  "name": "yangwudong-magpie-portkey-azure",
+  "url": "https://github.com/yangwudong/magpie-portkey-azure",
+  "source": "github-search",
+  "description": "Magpie / pi provider for Azure OpenAI through Portkey: the Responses API over Portkey's passthrough route, with tools, vision, reasoning summaries, encrypted reasoning replay and prompt caching.",
+  "metadata": {
+    "github_url": "https://github.com/yangwudong/magpie-portkey-azure",
+    "repo_full_name": "yangwudong/magpie-portkey-azure",
+    "description": "Magpie / pi provider for Azure OpenAI through Portkey: the Responses API over Portkey's passthrough route, with tools, vision, reasoning summaries, encrypted reasoning replay and prompt caching.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-sdk",
+      "azure-openai",
+      "magpie-plugin",
+      "openai",
+      "pi-package",
+      "portkey",
+      "responses-api"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-04T13:40:56Z",
+    "pushed_at": "2026-12-04T14:01:20Z",
+    "updated_at": "2026-12-04T14:32:49Z",
+    "size": 82,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

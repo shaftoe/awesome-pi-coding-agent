@@ -8,7 +8,7 @@
     "github_url": "https://github.com/EdwinZhanCN/obsidian-icap-agent",
     "repo_full_name": "EdwinZhanCN/obsidian-icap-agent",
     "description": "Learn inside your Obsidian notes — contextual explanations, recall with feedback and in-document requests, powered by your own Pi agent.",
-    "stars": 117,
+    "stars": 119,
     "forks": 8,
     "open_issues": 0,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-11-04T07:56:17Z",
     "pushed_at": "2026-12-03T05:19:37Z",
-    "updated_at": "2026-12-03T11:19:38Z",
+    "updated_at": "2026-12-05T01:32:36Z",
     "size": 3833,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
