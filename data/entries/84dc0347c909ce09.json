@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Temporary package placeholder for staged publishing",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/aurum-harness/aurum-harness",
     "npm_name": "@aurum-harness/feedback",
     "description": "Temporary package placeholder for staged publishing",
@@ -23,7 +24,6 @@
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-coding-agent"
   },
   "category": "extension"

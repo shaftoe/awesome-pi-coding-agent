@@ -8,9 +8,9 @@
     "github_url": "https://github.com/WhiteTowerAI/ohmygame",
     "repo_full_name": "WhiteTowerAI/ohmygame",
     "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
-    "stars": 5350,
-    "forks": 615,
-    "open_issues": 34,
+    "stars": 5510,
+    "forks": 633,
+    "open_issues": 36,
     "topics": [
       "ai-coding",
       "ai-coding-agent",
@@ -33,7 +33,7 @@
     "archived": false,
     "created_at": "2026-08-11T02:24:24Z",
     "pushed_at": "2026-12-04T18:51:11Z",
-    "updated_at": "2026-12-05T03:55:06Z",
+    "updated_at": "2026-12-06T03:13:58Z",
     "size": 152863,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

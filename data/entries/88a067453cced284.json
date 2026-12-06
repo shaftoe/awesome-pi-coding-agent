@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Blocks bash calls whose inline interpreter program reads a file and writes content back to the same path, plus in-place editor flags, using tree-sitter AST checks.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/villavic/pi-stuff",
     "npm_name": "@villavic/no-inline-edit",
     "description": "Blocks bash calls whose inline interpreter program reads a file and writes content back to the same path, plus in-place editor flags, using tree-sitter AST checks.",
@@ -25,7 +26,6 @@
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-coding-agent"
   },
   "category": "extension"

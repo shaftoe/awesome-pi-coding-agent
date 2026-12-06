@@ -1,0 +1,33 @@
+{
+  "id": "@fitchmultz/pi-apply-edits",
+  "name": "@fitchmultz/pi-apply-edits",
+  "url": "https://www.npmjs.com/package/@fitchmultz/pi-apply-edits",
+  "source": "npm-search",
+  "description": "Focused patch, replacement, write, and preview tools for Pi.",
+  "metadata": {
+    "github_url": "https://github.com/fitchmultz/pi-apply-edits",
+    "npm_name": "@fitchmultz/pi-apply-edits",
+    "description": "Focused patch, replacement, write, and preview tools for Pi.",
+    "keywords": [
+      "apply-edits",
+      "atomic",
+      "edit",
+      "extension",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "typescript",
+      "write"
+    ],
+    "version": "1.1.4",
+    "published_at": "2026-12-05T23:35:31.479Z",
+    "npm_downloads_monthly": 386,
+    "npm_downloads_weekly": 386,
+    "npm_score_final": 17.047716,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

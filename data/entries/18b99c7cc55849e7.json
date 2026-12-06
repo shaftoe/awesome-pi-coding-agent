@@ -3,12 +3,12 @@
   "name": "vladar107-claudescope",
   "url": "https://github.com/vladar107/claudescope",
   "source": "github-search",
-  "description": "git log for your coding agents — a local, read-only app to read, search, price and watch Claude Code, Codex, Copilot CLI, Junie, opencode, pi, Antigravity and Grok sessions.",
+  "description": "git log for your coding agents – a local, read-only app to read, search, price and watch Claude Code, Codex, Copilot CLI, Junie, opencode, pi, Antigravity and Grok sessions.",
   "metadata": {
     "github_url": "https://github.com/vladar107/claudescope",
     "repo_full_name": "vladar107/claudescope",
-    "description": "git log for your coding agents — a local, read-only app to read, search, price and watch Claude Code, Codex, Copilot CLI, Junie, opencode, pi, Antigravity and Grok sessions.",
-    "stars": 25,
+    "description": "git log for your coding agents – a local, read-only app to read, search, price and watch Claude Code, Codex, Copilot CLI, Junie, opencode, pi, Antigravity and Grok sessions.",
+    "stars": 26,
     "forks": 1,
     "open_issues": 0,
     "topics": [
@@ -34,9 +34,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-06-03T15:26:41Z",
-    "pushed_at": "2026-12-02T19:22:08Z",
-    "updated_at": "2026-12-03T18:25:54Z",
-    "size": 19608,
+    "pushed_at": "2026-12-05T21:23:51Z",
+    "updated_at": "2026-12-05T18:25:57Z",
+    "size": 19952,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

@@ -1,0 +1,32 @@
+{
+  "id": "@aiti-ai/pi-rpc-ui-bridge",
+  "name": "@aiti-ai/pi-rpc-ui-bridge",
+  "url": "https://www.npmjs.com/package/@aiti-ai/pi-rpc-ui-bridge",
+  "source": "npm-search",
+  "description": "Browser-answerable ctx.ui.custom for pi --mode rpc subprocesses and other terminal-less pi hosts. Installed as a pi plugin; engages only when the host injects PI_RPC_UI_SOCKET.",
+  "metadata": {
+    "github_url": "https://github.com/aiti-ai/aiti-ai",
+    "npm_name": "@aiti-ai/pi-rpc-ui-bridge",
+    "description": "Browser-answerable ctx.ui.custom for pi --mode rpc subprocesses and other terminal-less pi hosts. Installed as a pi plugin; engages only when the host injects PI_RPC_UI_SOCKET.",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "rpc",
+      "headless",
+      "custom-ui",
+      "bridge"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-06T01:25:01.734Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

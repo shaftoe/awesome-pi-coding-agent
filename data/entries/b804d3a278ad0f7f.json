@@ -1,0 +1,25 @@
+{
+  "id": "mirrir0-pi-quiet",
+  "name": "mirrir0-pi-quiet",
+  "url": "https://github.com/mirrir0/pi-quiet",
+  "source": "github-search",
+  "description": "Adaptive quiet theme and live activity-ticker statusline for pi",
+  "metadata": {
+    "github_url": "https://github.com/mirrir0/pi-quiet",
+    "repo_full_name": "mirrir0/pi-quiet",
+    "description": "Adaptive quiet theme and live activity-ticker statusline for pi",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-05T22:24:07Z",
+    "pushed_at": "2026-12-05T22:24:26Z",
+    "updated_at": "2026-12-05T22:24:16Z",
+    "size": 19,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

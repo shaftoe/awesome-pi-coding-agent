@@ -1,0 +1,27 @@
+{
+  "id": "@aoshizuku/pi-shizuku-settings",
+  "name": "@aoshizuku/pi-shizuku-settings",
+  "url": "https://www.npmjs.com/package/@aoshizuku/pi-shizuku-settings",
+  "source": "npm-search",
+  "description": "One panel for the settings of every Shizuku pi plugin: plugins declare their settings, /shizuku edits them",
+  "metadata": {
+    "github_url": "https://github.com/AoShizuku/pi-shizuku-settings",
+    "npm_name": "@aoshizuku/pi-shizuku-settings",
+    "description": "One panel for the settings of every Shizuku pi plugin: plugins declare their settings, /shizuku edits them",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "settings"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-11-28T16:24:06.607Z",
+    "npm_downloads_monthly": 535,
+    "npm_downloads_weekly": 281,
+    "npm_score_final": 18.09945,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

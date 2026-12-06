@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Proofmarks marks what reads like AI slop on your page, says why, and rewrites it with the agent you already use.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/tortastudios/proofmarks",
     "npm_name": "@tortastudios/proofmarks",
     "description": "Proofmarks marks what reads like AI slop on your page, says why, and rewrites it with the agent you already use.",
@@ -25,11 +26,10 @@
     "published_at": "2026-12-04T22:06:18.762Z",
     "npm_downloads_monthly": 1487,
     "npm_downloads_weekly": 1487,
-    "npm_score_final": 21.60512,
+    "npm_score_final": 21.381495,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

@@ -1,0 +1,25 @@
+{
+  "id": "RielJ-pi-canopy",
+  "name": "RielJ-pi-canopy",
+  "url": "https://github.com/RielJ/pi-canopy",
+  "source": "github-search",
+  "description": "A local web app that runs a coding task as a tree of Pi coding agents, each builder in its own git worktree. Live demo: canopy.rielj.xyz",
+  "metadata": {
+    "github_url": "https://github.com/RielJ/pi-canopy",
+    "repo_full_name": "RielJ/pi-canopy",
+    "description": "A local web app that runs a coding task as a tree of Pi coding agents, each builder in its own git worktree. Live demo: canopy.rielj.xyz",
+    "stars": 6,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-29T06:38:43Z",
+    "pushed_at": "2026-12-05T19:24:03Z",
+    "updated_at": "2026-12-05T23:42:55Z",
+    "size": 6416,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "misc"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "@srobroek/pi-remote-workers",
+  "name": "@srobroek/pi-remote-workers",
+  "url": "https://www.npmjs.com/package/@srobroek/pi-remote-workers",
+  "source": "npm-search",
+  "description": "Runs leaf agents on Herdr saved machines: machine choice, provisioning, a doctor that compares and updates the machine, and safe worktree cleanup.",
+  "metadata": {
+    "github_url": "https://github.com/srobroek/harness-plugins",
+    "npm_name": "@srobroek/pi-remote-workers",
+    "description": "Runs leaf agents on Herdr saved machines: machine choice, provisioning, a doctor that compares and updates the machine, and safe worktree cleanup.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "1.4.1",
+    "published_at": "2026-12-06T00:42:03.614Z",
+    "npm_downloads_monthly": 725,
+    "npm_downloads_weekly": 725,
+    "npm_score_final": 18.632332,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

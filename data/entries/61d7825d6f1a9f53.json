@@ -10,7 +10,7 @@
     "description": "Sync local coding agent sessions to T3 Code. Preview imports, refresh histories and safely clean up unused imports.",
     "stars": 5,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 2,
     "topics": [
       "acp",
       "agent-client-protocol",
