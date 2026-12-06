@@ -1,0 +1,25 @@
+{
+  "id": "pi-to-rust",
+  "name": "pi-to-rust",
+  "url": "https://www.npmjs.com/package/pi-to-rust",
+  "source": "npm-search",
+  "description": "Migrate a legacy codebase to safe Rust with Pi — /to-rust . Gates, budgets and telemetry enforced by the extension.",
+  "metadata": {
+    "github_url": "https://github.com/nikitaclicks/pi-to-rust",
+    "npm_name": "pi-to-rust",
+    "description": "Migrate a legacy codebase to safe Rust with Pi — /to-rust <github-url | path>. Gates, budgets and telemetry enforced by the extension.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-29T02:31:41.373Z",
+    "npm_downloads_monthly": 633,
+    "npm_downloads_weekly": 633,
+    "npm_score_final": 18.388199,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

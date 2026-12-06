@@ -1,0 +1,31 @@
+{
+  "id": "pi-short-context",
+  "name": "pi-short-context",
+  "url": "https://www.npmjs.com/package/pi-short-context",
+  "source": "npm-search",
+  "description": "Short-context coding-agent plugin for Pi: adaptive-tail EoCC handoffs, searchable history archive, tool output guard, 3-stage loop guard, and pluggable web search.",
+  "metadata": {
+    "github_url": "https://github.com/kisentech/pi-short-context",
+    "npm_name": "pi-short-context",
+    "description": "Short-context coding-agent plugin for Pi: adaptive-tail EoCC handoffs, searchable history archive, tool output guard, 3-stage loop guard, and pluggable web search.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "coding-agent",
+      "llm",
+      "context-compaction",
+      "local-llm"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-06T00:45:26.095Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

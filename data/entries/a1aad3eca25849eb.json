@@ -1,0 +1,30 @@
+{
+  "id": "@kivlor/pi-clarify",
+  "name": "@kivlor/pi-clarify",
+  "url": "https://www.npmjs.com/package/@kivlor/pi-clarify",
+  "source": "npm-search",
+  "description": "ask_user tool for pi — ask the user one focused question and wait, TUI and RPC (Paseo) safe",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@kivlor/pi-clarify",
+    "description": "ask_user tool for pi — ask the user one focused question and wait, TUI and RPC (Paseo) safe",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "extension",
+      "clarify",
+      "question"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-05T04:31:21.490Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

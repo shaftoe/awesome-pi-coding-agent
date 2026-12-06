@@ -1,0 +1,30 @@
+{
+  "id": "@sergioia_dev/pi-nix",
+  "name": "@sergioia_dev/pi-nix",
+  "url": "https://www.npmjs.com/package/@sergioia_dev/pi-nix",
+  "source": "npm-search",
+  "description": "Pi extension adding a /nix command for nix develop, nix-shell, and one-off nix commands",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@sergioia_dev/pi-nix",
+    "description": "Pi extension adding a /nix command for nix develop, nix-shell, and one-off nix commands",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "nix",
+      "nix-develop",
+      "nix-shell",
+      "devshell"
+    ],
+    "version": "0.1.3",
+    "published_at": "2026-12-05T20:42:39.736Z",
+    "npm_downloads_monthly": 431,
+    "npm_downloads_weekly": 431,
+    "npm_score_final": 16.918222,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

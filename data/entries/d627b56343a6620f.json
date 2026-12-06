@@ -1,0 +1,25 @@
+{
+  "id": "@celljs/ta-brand",
+  "name": "@celljs/ta-brand",
+  "url": "https://www.npmjs.com/package/@celljs/ta-brand",
+  "source": "npm-search",
+  "description": "A pi package for Ta: one brand for everything Ta draws (cards, documents, slides, sheets, dashboards) — its colors, radii and font — set once, in the settings",
+  "metadata": {
+    "github_url": "https://github.com/cellbang/cell",
+    "npm_name": "@celljs/ta-brand",
+    "description": "A pi package for Ta: one brand for everything Ta draws (cards, documents, slides, sheets, dashboards) — its colors, radii and font — set once, in the settings",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "4.53.0",
+    "published_at": "2026-12-06T01:57:53.300Z",
+    "npm_downloads_monthly": 532,
+    "npm_downloads_weekly": 532,
+    "npm_score_final": 18.065777,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

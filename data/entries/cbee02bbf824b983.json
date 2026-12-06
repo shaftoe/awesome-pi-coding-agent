@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_pi.dev_pi-pkg",
+  "name": "@brainrot.xyz/pi-pkg · Packages · Pi",
+  "url": "https://pi.dev/packages/@brainrot.xyz/pi-pkg",
+  "source": "brave-web-search",
+  "description": "Review the source before installing third-party packages. Personal Pi package — extensions, skills, prompts, and themes.",
+  "metadata": {
+    "title": "@brainrot.xyz/pi-pkg · Packages · Pi",
+    "name": "@brainrot.xyz/pi-pkg · Packages · Pi",
+    "description": "Review the source before installing third-party packages. Personal Pi package — extensions, skills, prompts, and themes.",
+    "published_at": null,
+    "source_site": "Pi",
+    "source_url": "https://pi.dev/packages/@brainrot.xyz/pi-pkg",
+    "discovery_hint": "brave:pi-package"
+  },
+  "category": "article"
+}

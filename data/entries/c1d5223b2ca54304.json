@@ -8,7 +8,7 @@
     "github_url": "https://github.com/sodre90/mirador",
     "repo_full_name": "sodre90/mirador",
     "description": "A canvas for your coding agent. It draws what it means, asks you with pictures, and walks you through its changes and reviews, right beside the conversation. Desktop app for macOS, Linux and Windows.",
-    "stars": 46,
+    "stars": 47,
     "forks": 9,
     "open_issues": 2,
     "topics": [
@@ -36,9 +36,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-30T19:22:33Z",
-    "pushed_at": "2026-12-04T22:51:49Z",
-    "updated_at": "2026-12-03T17:58:45Z",
-    "size": 56434,
+    "pushed_at": "2026-12-05T18:21:37Z",
+    "updated_at": "2026-12-05T11:35:28Z",
+    "size": 57690,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_reddit.com_piagentpythonsdkuseyourinstalledpicoding",
+  "name": "r/PiCodingAgent on Reddit: pi-agent-python-sdk: use your installed Pi coding agent as a Python API",
+  "url": "https://www.reddit.com/r/PiCodingAgent/comments/1wm2g7w/piagentpythonsdk_use_your_installed_pi_coding/",
+  "source": "brave-web-search",
+  "description": "I kept hand-rolling a client for `pi --mode rpc`. Third project in, I packaged it. pi-agent-python-sdk lets you use the Pi you already have as a…",
+  "metadata": {
+    "title": "r/PiCodingAgent on Reddit: pi-agent-python-sdk: use your installed Pi coding agent as a Python API",
+    "name": "r/PiCodingAgent on Reddit: pi-agent-python-sdk: use your installed Pi coding agent as a Python API",
+    "description": "I kept hand-rolling a client for `pi --mode rpc`. Third project in, I packaged it. pi-agent-python-sdk lets you use the Pi you already have as a…",
+    "published_at": "2026-09-21T04:21:29",
+    "source_site": "Reddit",
+    "source_url": "https://www.reddit.com/r/PiCodingAgent/comments/1wm2g7w/piagentpythonsdk_use_your_installed_pi_coding/",
+    "discovery_hint": "brave:pi-agent"
+  },
+  "category": "article"
+}

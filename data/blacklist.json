@@ -74509,5 +74509,181 @@
 			"sourceName": "hackernews",
 			"query": "hackernews:pi-coding-agent"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=qVg8j9ONyqQ",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:02.392Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=NUZvBgKJZPg",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-06T04:02:02.418Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=G5cFqbFyH3Q",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:02.587Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=6sGZw89G7Fg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:02.64Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=CSxeVaTlkaM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:02.698Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=nGXLeXmYCN4",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-06T04:02:02.884Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=v5tj8P7myVE",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-06T04:02:02.899Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/dinhkarate/keyshroud",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:02.973Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-coding-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@liukaiyang99/pi-geo-skills",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-06T04:02:03.002Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Ims-5lQITu8",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:03.034Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=hE-WJNA_o9k",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:03.06Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://openagents.org/agents/pi",
+		"reason": "blocked name: pi",
+		"blacklisted_at": "2026-12-06T04:02:03.169Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=sbwYP7kEEZ0",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:03.206Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@duanz/pi-d-reach",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-06T04:02:03.257Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-wechat-bridge",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-06T04:02:03.268Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/1aboveio/pi-better-harness",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:03.359Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/jstettner/eld",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-06T04:02:03.463Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-coding-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.preschool-plan-it.com/pie-theme.html",
+		"reason": "Preschool Pi Day theme, not related to Pi coding agent",
+		"blacklisted_at": "2026-12-06T04:05:39.155Z",
+		"source": "manual"
 	}
 ]

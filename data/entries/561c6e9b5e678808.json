@@ -1,0 +1,33 @@
+{
+  "id": "@firstpick/pi-skill-discover-software",
+  "name": "@firstpick/pi-skill-discover-software",
+  "url": "https://www.npmjs.com/package/@firstpick/pi-skill-discover-software",
+  "source": "npm-search",
+  "description": "Discover lesser-known open-source local software across code forges, Show HN, Reddit, catalogues, X and Discord, with verified licensing, verbatim install/build steps, and an interactive visual HTML gallery.",
+  "metadata": {
+    "github_url": "https://github.com/Firstp1ck/pi-coding-agent-forge",
+    "npm_name": "@firstpick/pi-skill-discover-software",
+    "description": "Discover lesser-known open-source local software across code forges, Show HN, Reddit, catalogues, X and Discord, with verified licensing, verbatim install/build steps, and an interactive visual HTML gallery.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "skill",
+      "agent-skill",
+      "discover-software",
+      "open-source",
+      "local-first",
+      "software-discovery"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-05T15:25:59.695Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "TypeScript workflows for coding agents, with a CLI and live web console.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/chattocorp/chatto",
     "npm_name": "runling",
     "description": "TypeScript workflows for coding agents, with a CLI and live web console.",
@@ -13,13 +14,12 @@
     ],
     "version": "0.8.0",
     "published_at": "2026-11-21T13:18:33.090Z",
-    "npm_downloads_monthly": 293,
-    "npm_downloads_weekly": 200,
-    "npm_score_final": 17.142012,
+    "npm_downloads_monthly": 347,
+    "npm_downloads_weekly": 91,
+    "npm_score_final": 16.313162,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
