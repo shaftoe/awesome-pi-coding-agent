@@ -48533,16 +48533,6 @@
 		}
 	},
 	{
-		"url": "https://github.com/RyderAsKing/PiChamber",
-		"reason": "no positive Pi coding agent signal",
-		"blacklisted_at": "2026-08-21T23:20:39.78527993Z",
-		"source": "filter",
-		"discovery": {
-			"sourceName": "github",
-			"query": "github-repo:pi-coding-agent language:TypeScript"
-		}
-	},
-	{
 		"url": "https://www.npmjs.com/package/pi-zense",
 		"reason": "non-english language",
 		"blacklisted_at": "2026-08-21T23:20:39.843058087Z",
