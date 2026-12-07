@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Send webpage snippets, URLs, or articles directly into any local coding agent terminal (Antigravity agy, Claude Code, Codex, OpenCode, Pi, Gemini CLI, etc.).",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/Wude-m/send-to-agent",
     "npm_name": "send-to-agent",
     "description": "Send webpage snippets, URLs, or articles directly into any local coding agent terminal (Antigravity agy, Claude Code, Codex, OpenCode, Pi, Gemini CLI, etc.).",
@@ -33,7 +34,6 @@
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-coding-agent"
   },
   "category": "extension"

@@ -1,0 +1,27 @@
+{
+  "id": "@giladbarnea/pi-wake",
+  "name": "@giladbarnea/pi-wake",
+  "url": "https://www.npmjs.com/package/@giladbarnea/pi-wake",
+  "source": "npm-search",
+  "description": "Durable one-shot reminders for Pi sessions.",
+  "metadata": {
+    "github_url": "https://github.com/giladbarnea/pi-wake",
+    "npm_name": "@giladbarnea/pi-wake",
+    "description": "Durable one-shot reminders for Pi sessions.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "reminders"
+    ],
+    "version": "1.0.3",
+    "published_at": "2026-12-06T15:26:12.776Z",
+    "npm_downloads_monthly": 685,
+    "npm_downloads_weekly": 685,
+    "npm_score_final": 18.705631,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "pi-session-follow",
+  "name": "pi-session-follow",
+  "url": "https://www.npmjs.com/package/pi-session-follow",
+  "source": "npm-search",
+  "description": "Read-only follow for a pi session written by another process: incremental JSONL tail, current-branch transcript, and text overlay that forwards input via pi-mailbox (never writes the session).",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "pi-session-follow",
+    "description": "Read-only follow for a pi session written by another process: incremental JSONL tail, current-branch transcript, and text overlay that forwards input via pi-mailbox (never writes the session).",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-coding-agent",
+      "session",
+      "follow",
+      "read-only",
+      "tui"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-06T13:22:59.593Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

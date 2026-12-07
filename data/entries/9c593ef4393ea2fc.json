@@ -3,11 +3,11 @@
   "name": "Extensions - | Awesome Pi Coding Agent",
   "url": "https://awesome-pi.site/extensions/",
   "source": "brave-web-search",
-  "description": "Personal pack of Pi coding-agent extensions: context-safe fetch, doc_to_md PDF/DOCX/PPTX-to-Markdown conversion, session naming, a themed ASCII startup header, Anthropic fast…",
+  "description": "Per-model system prompt guidance for Pi agents, layered across global and repository scope. ... Activation-gated package guidance and help skills for Po and Pi extensions.",
   "metadata": {
     "title": "Extensions - | Awesome Pi Coding Agent",
     "name": "Extensions - | Awesome Pi Coding Agent",
-    "description": "Personal pack of Pi coding-agent extensions: context-safe fetch, doc_to_md PDF/DOCX/PPTX-to-Markdown conversion, session naming, a themed ASCII startup header, Anthropic fast…",
+    "description": "Per-model system prompt guidance for Pi agents, layered across global and repository scope. ... Activation-gated package guidance and help skills for Po and Pi extensions.",
     "published_at": "2026-11-23T10:29:24",
     "source_site": "Awesome-pi",
     "source_url": "https://awesome-pi.site/extensions/",

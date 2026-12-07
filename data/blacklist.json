@@ -74685,5 +74685,155 @@
 		"reason": "Preschool Pi Day theme, not related to Pi coding agent",
 		"blacklisted_at": "2026-12-06T04:05:39.155Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=F2JGIpHrc4M",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:49.802Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/vibest-dev/vibest",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:49.888Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-review",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:50.008Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=POIGe7-2EzM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:50.13Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=AUZeTB25Fzg",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-07T04:18:50.315Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=jHqT7LFSTWk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:50.349Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=wrIVWuYN13w",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:50.422Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=FWbhtZltaek",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:50.675Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://github.com/mbayue/waka-pi",
+		"reason": "non-compatible fork signal: \"oh-my-pi\"",
+		"blacklisted_at": "2026-12-07T04:18:50.795Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-coding-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=u-gyVH1AHY4",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:50.824Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/cn-coding-mirrors",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-07T04:18:50.952Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/donovan-ratefison/toko",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:50.977Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-coding-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=nPeqb7so9L4",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:51.017Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://github.com/donalaaaaaaa/dsh-pi-studio",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-07T04:18:51.089Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Rb9zaK1rPpw",
+		"reason": "pi network crypto signal: \"pi app\"",
+		"blacklisted_at": "2026-12-07T04:18:51.16Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
 	}
 ]

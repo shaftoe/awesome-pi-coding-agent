@@ -8,7 +8,7 @@
     "github_url": "https://github.com/Orion-zhen/o-pi",
     "repo_full_name": "Orion-zhen/o-pi",
     "description": "Orion's Pi coding agent. Deeply optimized for token efficiency.",
-    "stars": 11,
+    "stars": 12,
     "forks": 1,
     "open_issues": 0,
     "topics": [
@@ -22,7 +22,7 @@
     "archived": false,
     "created_at": "2026-07-02T09:06:02Z",
     "pushed_at": "2026-12-03T18:13:12Z",
-    "updated_at": "2026-12-03T20:26:48Z",
+    "updated_at": "2026-12-07T03:10:06Z",
     "size": 12599,
     "license": "AGPL-3.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

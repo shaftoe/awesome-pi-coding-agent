@@ -1,0 +1,31 @@
+{
+  "id": "pi-present",
+  "name": "pi-present",
+  "url": "https://www.npmjs.com/package/pi-present",
+  "source": "npm-search",
+  "description": "Let your agent show you something — without bloating the context. Render files, URLs, and images inline in the terminal: markdown image citations via the graphics protocol, and a present tool that pulls and renders referenced content for the user while th",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "pi-present",
+    "description": "Let your agent show you something — without bloating the context. Render files, URLs, and images inline in the terminal: markdown image citations via the graphics protocol, and a present tool that pulls and renders referenced content for the user while th",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "inline-image",
+      "terminal-graphics",
+      "render",
+      "context"
+    ],
+    "version": "0.3.0",
+    "published_at": "2026-12-06T11:18:17.397Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

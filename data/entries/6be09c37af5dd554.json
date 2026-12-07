@@ -1,0 +1,30 @@
+{
+  "id": "@wassname2/pi-annotate-md",
+  "name": "@wassname2/pi-annotate-md",
+  "url": "https://www.npmjs.com/package/@wassname2/pi-annotate-md",
+  "source": "npm-search",
+  "description": "Annotate Pi messages in a Markdown scratchpad from your own editor",
+  "metadata": {
+    "github_url": "https://github.com/wassname/pi-annotate-md",
+    "npm_name": "@wassname2/pi-annotate-md",
+    "description": "Annotate Pi messages in a Markdown scratchpad from your own editor",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "annotation",
+      "human-in-the-loop",
+      "feedback"
+    ],
+    "version": "0.3.0",
+    "published_at": "2026-11-17T11:23:23.344Z",
+    "npm_downloads_monthly": 270,
+    "npm_downloads_weekly": 25,
+    "npm_score_final": 16.077166,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
