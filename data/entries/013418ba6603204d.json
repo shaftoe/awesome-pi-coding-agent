@@ -28,7 +28,7 @@
     "updated_at": "2026-10-30T07:51:47Z",
     "size": 1459,
     "license": "MIT",
-    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },
   "category": "extension"
 }

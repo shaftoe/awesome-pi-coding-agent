@@ -1,0 +1,30 @@
+{
+  "id": "pi-time-machine",
+  "name": "pi-time-machine",
+  "url": "https://www.npmjs.com/package/pi-time-machine",
+  "source": "npm-search",
+  "description": "Rewind, branch, and merge your pi sessions.",
+  "metadata": {
+    "github_url": "https://github.com/potatoler/pi-time-machine",
+    "npm_name": "pi-time-machine",
+    "description": "Rewind, branch, and merge your pi sessions.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "branching",
+      "session",
+      "context"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-06T14:53:06.778Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

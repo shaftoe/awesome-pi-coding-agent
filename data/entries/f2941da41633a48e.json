@@ -1,0 +1,27 @@
+{
+  "id": "@jocax/model-identity",
+  "name": "@jocax/model-identity",
+  "url": "https://www.npmjs.com/package/@jocax/model-identity",
+  "source": "npm-search",
+  "description": "Extension for identifying distilled LLM models and preventing confusion between Claude-based model variants",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@jocax/model-identity",
+    "description": "Extension for identifying distilled LLM models and preventing confusion between Claude-based model variants",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "model-identity"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-11-29T17:27:32.888Z",
+    "npm_downloads_monthly": 397,
+    "npm_downloads_weekly": 247,
+    "npm_score_final": 16.728682,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

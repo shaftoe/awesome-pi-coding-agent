@@ -1,0 +1,31 @@
+{
+  "id": "pi-background-named",
+  "name": "pi-background-named",
+  "url": "https://www.npmjs.com/package/pi-background-named",
+  "source": "npm-search",
+  "description": "Runs long commands in the background, labels each job by name, and wakes Pi when a job finishes or goes silent",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "pi-background-named",
+    "description": "Runs long commands in the background, labels each job by name, and wakes Pi when a job finishes or goes silent",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "background",
+      "jobs",
+      "timeout",
+      "named"
+    ],
+    "version": "0.4.11",
+    "published_at": "2026-12-06T17:00:01.872Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

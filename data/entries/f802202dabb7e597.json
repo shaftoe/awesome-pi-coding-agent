@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Evidence-preserving Pi compaction with bounded summaries and transcript recall",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/sharaf-nassar/proper-pi-extensions",
     "npm_name": "proper-compact",
     "description": "Evidence-preserving Pi compaction with bounded summaries and transcript recall",
@@ -18,11 +19,10 @@
     "published_at": "2026-12-06T01:06:13.798Z",
     "npm_downloads_monthly": 624,
     "npm_downloads_weekly": 253,
-    "npm_score_final": 18.0779,
+    "npm_score_final": 17.955544,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

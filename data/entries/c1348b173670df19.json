@@ -10,7 +10,7 @@
     "description": "secret-exposure seatbelt for ai coding agents: blocks credential-file access, blocks egress, redacts secrets from tool output. one detection engine (betterleaks, 471 rules), two hosts: pi.dev and opencode. optional git commit gate.",
     "stars": 4,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [
       "betterleaks",
       "coding-agent",
@@ -26,9 +26,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-07-08T11:44:56Z",
-    "pushed_at": "2026-12-04T22:37:21Z",
+    "pushed_at": "2026-12-06T19:08:16Z",
     "updated_at": "2026-11-12T03:14:14Z",
-    "size": 739,
+    "size": 834,
     "license": null,
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

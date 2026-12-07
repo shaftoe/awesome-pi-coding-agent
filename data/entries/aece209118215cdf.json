@@ -1,0 +1,30 @@
+{
+  "id": "@vidaiuk/pi-provider",
+  "name": "@vidaiuk/pi-provider",
+  "url": "https://www.npmjs.com/package/@vidaiuk/pi-provider",
+  "source": "npm-search",
+  "description": "Vidai as a model provider in pi: every model your Vidai key may call, governed by your organisation’s policies",
+  "metadata": {
+    "github_url": "https://github.com/vidaiUK/pi-provider",
+    "npm_name": "@vidaiuk/pi-provider",
+    "description": "Vidai as a model provider in pi: every model your Vidai key may call, governed by your organisation’s policies",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "vidai",
+      "ai-gateway",
+      "provider",
+      "governance"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-11-29T17:21:40.732Z",
+    "npm_downloads_monthly": 684,
+    "npm_downloads_weekly": 684,
+    "npm_score_final": 18.241545,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

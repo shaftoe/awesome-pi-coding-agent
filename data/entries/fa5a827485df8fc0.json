@@ -9,7 +9,7 @@
     "repo_full_name": "Master0fFate/pi-claude-bridge",
     "description": "Use your Claude Pro or Max subscription in Pi. One persistent Claude Code session per Pi session; only new input is sent.",
     "stars": 2,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 0,
     "topics": [
       "claude",

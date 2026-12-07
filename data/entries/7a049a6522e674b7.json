@@ -1,0 +1,32 @@
+{
+  "id": "pi-gravity",
+  "name": "pi-gravity",
+  "url": "https://www.npmjs.com/package/pi-gravity",
+  "source": "npm-search",
+  "description": "Use Google Antigravity (agy) models in Pi over the Agent Client Protocol (ACP), with dual-context sync, live tool UI, and Pi extension tool bridging.",
+  "metadata": {
+    "github_url": "https://github.com/alvivar/pi-gravity",
+    "npm_name": "pi-gravity",
+    "description": "Use Google Antigravity (agy) models in Pi over the Agent Client Protocol (ACP), with dual-context sync, live tool UI, and Pi extension tool bridging.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "antigravity",
+      "agy",
+      "acp",
+      "gemini",
+      "provider"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-06T08:49:28.802Z",
+    "npm_downloads_monthly": 599,
+    "npm_downloads_weekly": 599,
+    "npm_score_final": 18.277203,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

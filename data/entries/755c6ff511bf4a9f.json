@@ -1,0 +1,34 @@
+{
+  "id": "minpeter-pi-eni",
+  "name": "minpeter-pi-eni",
+  "url": "https://github.com/minpeter/pi-eni",
+  "source": "github-search",
+  "description": "Model-aware spell router for pi & omo: version-scoped ENI spells, style switching, and per-model request tuning",
+  "metadata": {
+    "github_url": "https://github.com/minpeter/pi-eni",
+    "repo_full_name": "minpeter/pi-eni",
+    "description": "Model-aware spell router for pi & omo: version-scoped ENI spells, style switching, and per-model request tuning",
+    "stars": 17,
+    "forks": 4,
+    "open_issues": 0,
+    "topics": [
+      "llm",
+      "omo",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "prompt-router",
+      "system-prompt",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-06T11:21:28Z",
+    "pushed_at": "2026-12-07T00:23:59Z",
+    "updated_at": "2026-12-07T02:44:33Z",
+    "size": 1789,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "misc"
+}

@@ -3,27 +3,27 @@
   "name": "leos-agent",
   "url": "https://www.npmjs.com/package/leos-agent",
   "source": "npm-search",
-  "description": "Adaptive delegation, cost-aware model routing, and deferred workflows across coding harnesses.",
+  "description": "Portable PR review, single-thread review watching, session handoffs, and local usage diagnostics across coding harnesses.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/foxhatleo/leos-agent",
     "npm_name": "leos-agent",
-    "description": "Adaptive delegation, cost-aware model routing, and deferred workflows across coding harnesses.",
+    "description": "Portable PR review, single-thread review watching, session handoffs, and local usage diagnostics across coding harnesses.",
     "keywords": [
       "pi-package",
       "opencode",
-      "agent",
-      "orchestrator",
-      "subagents"
+      "code-review",
+      "workflow",
+      "skills"
     ],
-    "version": "12.2026111600.0",
-    "published_at": "2026-11-16T18:34:17.963Z",
-    "npm_downloads_monthly": 1230,
-    "npm_downloads_weekly": 188,
-    "npm_score_final": 20.336164,
+    "version": "13.2026120600.0",
+    "published_at": "2026-12-06T23:59:09.729Z",
+    "npm_downloads_monthly": 1145,
+    "npm_downloads_weekly": 313,
+    "npm_score_final": 19.926977,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
