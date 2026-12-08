@@ -1,0 +1,30 @@
+{
+  "id": "pi-orange-peel",
+  "name": "pi-orange-peel",
+  "url": "https://www.npmjs.com/package/pi-orange-peel",
+  "source": "npm-search",
+  "description": "Non-intrusive, deterministic multi-level project index and dependency map extension for Pi.",
+  "metadata": {
+    "github_url": "https://github.com/woyin/orange-peel",
+    "npm_name": "pi-orange-peel",
+    "description": "Non-intrusive, deterministic multi-level project index and dependency map extension for Pi.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "project-index",
+      "repo-map",
+      "dependency-graph",
+      "coding-agent"
+    ],
+    "version": "0.5.0",
+    "published_at": "2026-12-08T04:01:00.523Z",
+    "npm_downloads_monthly": 839,
+    "npm_downloads_weekly": 839,
+    "npm_score_final": 19.62168,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

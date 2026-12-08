@@ -1,0 +1,29 @@
+{
+  "id": "Entwining-pi-extensions",
+  "name": "Entwining-pi-extensions",
+  "url": "https://github.com/Entwining/pi-extensions",
+  "source": "github-search",
+  "description": "Extensions for the Pi coding agent",
+  "metadata": {
+    "github_url": "https://github.com/Entwining/pi-extensions",
+    "repo_full_name": "Entwining/pi-extensions",
+    "description": "Extensions for the Pi coding agent",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 2,
+    "topics": [
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-10-15T23:08:04Z",
+    "pushed_at": "2026-12-08T07:46:20Z",
+    "updated_at": "2026-12-07T08:00:55Z",
+    "size": 265,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

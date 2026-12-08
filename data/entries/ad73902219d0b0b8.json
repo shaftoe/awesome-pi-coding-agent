@@ -1,0 +1,38 @@
+{
+  "id": "spences10-svarness",
+  "name": "spences10-svarness",
+  "url": "https://github.com/spences10/svarness",
+  "source": "github-search",
+  "description": "A coding agent built with Svelte, for your terminal and your browser. Bring your own model, live components in replies, shell commands, guardrails and skills.",
+  "metadata": {
+    "github_url": "https://github.com/spences10/svarness",
+    "repo_full_name": "spences10/svarness",
+    "description": "A coding agent built with Svelte, for your terminal and your browser. Bring your own model, live components in replies, shell commands, guardrails and skills.",
+    "stars": 6,
+    "forks": 0,
+    "open_issues": 38,
+    "topics": [
+      "agent-skills",
+      "ai-assistant",
+      "browser-twin",
+      "bun",
+      "coding-agent",
+      "coding-harness",
+      "opentui",
+      "pi-ai",
+      "pi-coding-agent",
+      "svelte",
+      "terminal-ui",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-05T15:21:17Z",
+    "pushed_at": "2026-12-07T22:22:24Z",
+    "updated_at": "2026-12-07T23:47:43Z",
+    "size": 8106,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "extension"
+}

@@ -8,9 +8,9 @@
     "github_url": "https://github.com/ChmaraX/herdr-chat",
     "repo_full_name": "ChmaraX/herdr-chat",
     "description": "A native chat for Pi, Claude Code and Codex in Herdr.",
-    "stars": 44,
-    "forks": 17,
-    "open_issues": 24,
+    "stars": 46,
+    "forks": 19,
+    "open_issues": 25,
     "topics": [
       "claude-code",
       "codex",
@@ -23,7 +23,7 @@
     "archived": false,
     "created_at": "2026-11-06T14:11:58Z",
     "pushed_at": "2026-12-01T10:10:57Z",
-    "updated_at": "2026-12-06T17:06:39Z",
+    "updated_at": "2026-12-07T04:44:56Z",
     "size": 4099,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"

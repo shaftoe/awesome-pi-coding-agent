@@ -1,0 +1,28 @@
+{
+  "id": "@marclefrancois/pi-jev-guard",
+  "name": "@marclefrancois/pi-jev-guard",
+  "url": "https://www.npmjs.com/package/@marclefrancois/pi-jev-guard",
+  "source": "npm-search",
+  "description": "Fail-closed Jev danger confirmation guard for Pi tool calls",
+  "metadata": {
+    "github_url": "https://github.com/marclefrancois/pi-jev-guard",
+    "npm_name": "@marclefrancois/pi-jev-guard",
+    "description": "Fail-closed Jev danger confirmation guard for Pi tool calls",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "guard",
+      "jev"
+    ],
+    "version": "0.3.3",
+    "published_at": "2026-12-07T21:47:23.495Z",
+    "npm_downloads_monthly": 739,
+    "npm_downloads_weekly": 739,
+    "npm_score_final": 19.132679,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
