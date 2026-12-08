@@ -74835,5 +74835,127 @@
 			"sourceName": "youtube",
 			"query": "youtube:pi-package"
 		}
+	},
+	{
+		"url": "https://github.com/lsj5031/pi-notification-extension",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-08T08:23:05.904Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/aimpact-inc/repo-harness",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-08T08:23:05.958Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=J6dKt5OeYtg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-08T08:23:06.01Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=sh_ckNHYPsc",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-08T08:23:06.231Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=3YxAGYAIQaI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-08T08:23:06.295Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/hi-harness/hi-harness",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-08T08:23:06.353Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://ai-tldr.dev/tools/pi/",
+		"reason": "blocked name: pi",
+		"blacklisted_at": "2026-12-08T08:23:06.368Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-siliconflow",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-08T08:23:06.395Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/Rycen7822/metis-pi",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-08T08:23:06.418Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-coding-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/TranHoaiPhu/cachescope",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-08T08:23:06.469Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/threelittlerunes/cc-pi-theme",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-08T08:23:06.539Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.deepskycolors.com/pixinsight/pithemestudio/",
+		"reason": "Not about pi.dev Pi coding agent — PixInsight astronomy software theme",
+		"blacklisted_at": "2026-12-08T08:33:00.568Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://github.com/Bekaboo/pi-vimify",
+		"reason": "Duplicate of npm package pi-vimify (entry 8493d12b006da0a7), lower popularity (6 stars vs 476 monthly downloads)",
+		"blacklisted_at": "2026-12-08T08:33:06.493Z",
+		"source": "manual"
 	}
 ]

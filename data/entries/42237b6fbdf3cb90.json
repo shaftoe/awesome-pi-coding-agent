@@ -10,7 +10,7 @@
     "description": "All your work and agents in one place",
     "stars": 26,
     "forks": 4,
-    "open_issues": 3,
+    "open_issues": 1,
     "topics": [
       "agent-manager",
       "ai-coding",
@@ -33,9 +33,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-08T19:28:42Z",
-    "pushed_at": "2026-12-07T03:49:50Z",
+    "pushed_at": "2026-12-08T03:03:40Z",
     "updated_at": "2026-11-26T20:37:37Z",
-    "size": 63824,
+    "size": 61996,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

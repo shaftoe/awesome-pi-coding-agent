@@ -1,0 +1,29 @@
+{
+  "id": "pi-bash-status-color",
+  "name": "pi-bash-status-color",
+  "url": "https://www.npmjs.com/package/pi-bash-status-color",
+  "source": "npm-search",
+  "description": "Color Pi's Bash command titles by success or failure without replacing the built-in result renderer",
+  "metadata": {
+    "github_url": "https://github.com/FireChickenMP4/pi-bash-status-color",
+    "npm_name": "pi-bash-status-color",
+    "description": "Color Pi's Bash command titles by success or failure without replacing the built-in result renderer",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "bash",
+      "terminal",
+      "status"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-01T05:21:48.676Z",
+    "npm_downloads_monthly": 385,
+    "npm_downloads_weekly": 385,
+    "npm_score_final": 16.335325,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

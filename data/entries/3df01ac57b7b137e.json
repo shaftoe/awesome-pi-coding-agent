@@ -8,7 +8,7 @@
     "github_url": "https://github.com/disler/durable-pi",
     "repo_full_name": "disler/durable-pi",
     "description": "Durable Pi playground and agent network: persistent, multi-device durable agents with web and terminal clients",
-    "stars": 418,
+    "stars": 420,
     "forks": 108,
     "open_issues": 1,
     "topics": [
@@ -22,7 +22,7 @@
     "archived": false,
     "created_at": "2026-10-05T20:36:52Z",
     "pushed_at": "2026-10-11T18:49:55Z",
-    "updated_at": "2026-12-07T01:58:36Z",
+    "updated_at": "2026-12-07T23:24:14Z",
     "size": 1722,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "Define arbitrary workflows in TypeScript and run them inside the PI coding harness.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/getkimchi/kimchi-workflows",
     "npm_name": "@kimchi-dev/kimchi-workflows",
     "description": "Define arbitrary workflows in TypeScript and run them inside the PI coding harness.",
@@ -16,14 +15,15 @@
       "agent",
       "coding-agent"
     ],
-    "version": "0.0.12",
-    "published_at": "2026-12-03T09:02:02.675Z",
-    "npm_downloads_monthly": 6600,
-    "npm_downloads_weekly": 1384,
-    "npm_score_final": 25.316797,
+    "version": "0.0.13",
+    "published_at": "2026-12-07T15:39:04.169Z",
+    "npm_downloads_monthly": 6863,
+    "npm_downloads_weekly": 1800,
+    "npm_score_final": 25.25712,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

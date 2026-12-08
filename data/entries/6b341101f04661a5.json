@@ -3,15 +3,15 @@
   "name": "Package Catalog · Pi",
   "url": "https://pi.dev/packages?type=theme",
   "source": "brave-web-search",
-  "description": "Polished theme pack for Pi that improves contrast, mood, and visual hierarchy in the terminal UI",
+  "description": "Claude Code-style TUI for Pi: tool cards, rich diffs, compact mode, statusline and themes. ... A native-layout, cohesive visual style package for Pi.",
   "metadata": {
     "title": "Package Catalog · Pi",
     "name": "Package Catalog · Pi",
-    "description": "Polished theme pack for Pi that improves contrast, mood, and visual hierarchy in the terminal UI",
+    "description": "Claude Code-style TUI for Pi: tool cards, rich diffs, compact mode, statusline and themes. ... A native-layout, cohesive visual style package for Pi.",
     "published_at": null,
     "source_site": "Pi",
     "source_url": "https://pi.dev/packages?type=theme",
-    "discovery_hint": "brave:pi-theme"
+    "discovery_hint": "brave:pi-package"
   },
   "category": "article"
 }

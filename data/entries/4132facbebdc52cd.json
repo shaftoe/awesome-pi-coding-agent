@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Quote agent messages and structurally selected Markdown from Pi's existing transcript.",
   "metadata": {
-    "github_url": "https://github.com/lvadla/pi-quote",
+    "github_url": "https://github.com/lvadla/pi-quote-reply",
     "npm_name": "pi-quote-reply",
     "description": "Quote agent messages and structurally selected Markdown from Pi's existing transcript.",
     "keywords": [
@@ -14,11 +14,11 @@
       "quote",
       "markdown"
     ],
-    "version": "0.1.0",
-    "published_at": "2026-11-11T19:01:25.901Z",
-    "npm_downloads_monthly": 425,
-    "npm_downloads_weekly": 42,
-    "npm_score_final": 17.179047,
+    "version": "0.2.0",
+    "published_at": "2026-12-07T22:44:45.269Z",
+    "npm_downloads_monthly": 445,
+    "npm_downloads_weekly": 27,
+    "npm_score_final": 17.20415,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

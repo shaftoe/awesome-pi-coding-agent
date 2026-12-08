@@ -1,0 +1,28 @@
+{
+  "id": "pi-t3-tool-schema-compat",
+  "name": "pi-t3-tool-schema-compat",
+  "url": "https://www.npmjs.com/package/pi-t3-tool-schema-compat",
+  "source": "npm-search",
+  "description": "Adapt T3 Code tool parameter schemas for strict chat-completions gateways.",
+  "metadata": {
+    "github_url": "https://github.com/nightsu/pi-t3-tool-schema-compat",
+    "npm_name": "pi-t3-tool-schema-compat",
+    "description": "Adapt T3 Code tool parameter schemas for strict chat-completions gateways.",
+    "keywords": [
+      "pi-package",
+      "t3-code",
+      "json-schema",
+      "tool-calling"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-30T10:27:29.509Z",
+    "npm_downloads_monthly": 361,
+    "npm_downloads_weekly": 361,
+    "npm_score_final": 16.892883,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

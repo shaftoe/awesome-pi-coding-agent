@@ -1,0 +1,30 @@
+{
+  "id": "@joshua-zyy/pi-claude-memory",
+  "name": "@joshua-zyy/pi-claude-memory",
+  "url": "https://www.npmjs.com/package/@joshua-zyy/pi-claude-memory",
+  "source": "npm-search",
+  "description": "Two-level Markdown memory for Pi with exact topic edits and local session search.",
+  "metadata": {
+    "github_url": "https://github.com/joshua-zyy/pi-claude-memory",
+    "npm_name": "@joshua-zyy/pi-claude-memory",
+    "description": "Two-level Markdown memory for Pi with exact topic edits and local session search.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "memory",
+      "topic-memory",
+      "markdown",
+      "session-search"
+    ],
+    "version": "1.2.0",
+    "published_at": "2026-12-06T15:36:31.732Z",
+    "npm_downloads_monthly": 300,
+    "npm_downloads_weekly": 300,
+    "npm_score_final": 16.295433,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

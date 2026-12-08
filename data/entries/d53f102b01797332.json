@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_piindex.dev",
+  "name": "Pi Index — A curated directory for Pi Coding Agent",
+  "url": "https://piindex.dev/",
+  "source": "brave-web-search",
+  "description": "Discover community packages, themes, and tools for Pi Coding Agent. Browse by category, search in English or Chinese, and copy installation commands.",
+  "metadata": {
+    "title": "Pi Index — A curated directory for Pi Coding Agent",
+    "name": "Pi Index — A curated directory for Pi Coding Agent",
+    "description": "Discover community packages, themes, and tools for Pi Coding Agent. Browse by category, search in English or Chinese, and copy installation commands.",
+    "published_at": "2026-12-07T11:40:50",
+    "source_site": "Pi Index",
+    "source_url": "https://piindex.dev/",
+    "discovery_hint": "brave:pi-theme"
+  },
+  "category": "article"
+}

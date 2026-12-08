@@ -8,7 +8,7 @@
     "github_url": "https://github.com/Pringled/pi-extensions",
     "repo_full_name": "Pringled/pi-extensions",
     "description": "A set of minimal extensions that make the Pi coding agent nicer to use",
-    "stars": 131,
+    "stars": 132,
     "forks": 15,
     "open_issues": 1,
     "topics": [
@@ -21,9 +21,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-20T16:05:59Z",
-    "pushed_at": "2026-12-06T17:12:44Z",
-    "updated_at": "2026-12-05T22:45:32Z",
-    "size": 53635,
+    "pushed_at": "2026-12-08T07:55:24Z",
+    "updated_at": "2026-12-08T01:58:38Z",
+    "size": 57585,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

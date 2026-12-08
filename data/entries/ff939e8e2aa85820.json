@@ -1,0 +1,31 @@
+{
+  "id": "pi-pstack-updated",
+  "name": "pi-pstack-updated",
+  "url": "https://www.npmjs.com/package/pi-pstack-updated",
+  "source": "npm-search",
+  "description": "Maintained Pi port of Cursor pstack: Poteto Mode, 52 skills, playbooks, and isolated subagents, with explicit confirmation before external writes.",
+  "metadata": {
+    "github_url": "https://github.com/heyjan/pi-pstack-updated",
+    "npm_name": "pi-pstack-updated",
+    "description": "Maintained Pi port of Cursor pstack: Poteto Mode, 52 skills, playbooks, and isolated subagents, with explicit confirmation before external writes.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pstack",
+      "poteto-mode",
+      "skills",
+      "subagent",
+      "agent-workflows"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-30T15:05:11.204Z",
+    "npm_downloads_monthly": 348,
+    "npm_downloads_weekly": 348,
+    "npm_score_final": 17.776886,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
