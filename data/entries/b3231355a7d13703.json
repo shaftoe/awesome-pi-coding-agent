@@ -1,0 +1,29 @@
+{
+  "id": "pi-skill-lazy",
+  "name": "pi-skill-lazy",
+  "url": "https://www.npmjs.com/package/pi-skill-lazy",
+  "source": "npm-search",
+  "description": "Keep only the skills you need in Pi's system prompt; route the rest through a searchable skill tool.",
+  "metadata": {
+    "github_url": "https://github.com/wrm244/pi-skill-lazy",
+    "npm_name": "pi-skill-lazy",
+    "description": "Keep only the skills you need in Pi's system prompt; route the rest through a searchable skill tool.",
+    "keywords": [
+      "pi-package",
+      "skills",
+      "context-window",
+      "router",
+      "lazy-loading"
+    ],
+    "version": "0.5.3",
+    "published_at": "2026-12-09T02:08:16.337Z",
+    "npm_downloads_monthly": 932,
+    "npm_downloads_weekly": 932,
+    "npm_score_final": 21.047127,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

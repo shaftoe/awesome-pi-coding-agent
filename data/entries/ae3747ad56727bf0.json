@@ -1,0 +1,36 @@
+{
+  "id": "pi-web-search-local",
+  "name": "pi-web-search-local",
+  "url": "https://www.npmjs.com/package/pi-web-search-local",
+  "source": "npm-search",
+  "description": "Thin multi-provider web search and content extraction for pi (Firecrawl, Brave, Exa, Tavily, Bright Data, AnySearch) over curl, with a local Firefox renderer as the blocked-page fallback. Credentials come from the keyring (or a 0600 .env); the same implem",
+  "metadata": {
+    "github_url": "https://github.com/xiaquwan1001/pi-plugins-src",
+    "npm_name": "pi-web-search-local",
+    "description": "Thin multi-provider web search and content extraction for pi (Firecrawl, Brave, Exa, Tavily, Bright Data, AnySearch) over curl, with a local Firefox renderer as the blocked-page fallback. Credentials come from the keyring (or a 0600 .env); the same implem",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "web-search",
+      "search",
+      "firecrawl",
+      "brave",
+      "exa",
+      "tavily",
+      "brightdata",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "version": "0.3.4",
+    "published_at": "2026-12-09T06:46:26.688Z",
+    "npm_downloads_monthly": 1391,
+    "npm_downloads_weekly": 1391,
+    "npm_score_final": 22.415968,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

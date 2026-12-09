@@ -1,0 +1,31 @@
+{
+  "id": "woostack-labs-pi-btw",
+  "name": "woostack-labs-pi-btw",
+  "url": "https://github.com/woostack-labs/pi-btw",
+  "source": "github-search",
+  "description": "Pi coding agent extension for concurrent read-only /btw side conversations with saved thread history.",
+  "metadata": {
+    "github_url": "https://github.com/woostack-labs/pi-btw",
+    "repo_full_name": "woostack-labs/pi-btw",
+    "description": "Pi coding agent extension for concurrent read-only /btw side conversations with saved thread history.",
+    "stars": 3,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "read-only",
+      "side-chat"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-13T03:52:50Z",
+    "pushed_at": "2026-12-09T06:59:32Z",
+    "updated_at": "2026-12-09T06:47:14Z",
+    "size": 195,
+    "license": "NOASSERTION",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "@leolastforce/chalice-memory",
+  "name": "@leolastforce/chalice-memory",
+  "url": "https://www.npmjs.com/package/@leolastforce/chalice-memory",
+  "source": "npm-search",
+  "description": "Chalice module for agent memory entries and memory system",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@leolastforce/chalice-memory",
+    "description": "Chalice module for agent memory entries and memory system",
+    "keywords": [
+      "chalice",
+      "pi-package"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-08T19:19:56.941Z",
+    "npm_downloads_monthly": 339,
+    "npm_downloads_weekly": 339,
+    "npm_score_final": 17.477299,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
