@@ -1,0 +1,25 @@
+{
+  "id": "@maxj4/dotpi",
+  "name": "@maxj4/dotpi",
+  "url": "https://www.npmjs.com/package/@maxj4/dotpi",
+  "source": "npm-search",
+  "description": "Personal pi setup: safety guards, verify gate, handoff, review skills, prompt and theme.",
+  "metadata": {
+    "github_url": "https://github.com/maxj4/dotpi",
+    "npm_name": "@maxj4/dotpi",
+    "description": "Personal pi setup: safety guards, verify gate, handoff, review skills, prompt and theme.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-08T22:30:49.503Z",
+    "npm_downloads_monthly": 300,
+    "npm_downloads_weekly": 300,
+    "npm_score_final": 17.064217,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

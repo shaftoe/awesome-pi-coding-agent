@@ -1,0 +1,32 @@
+{
+  "id": "@clawcall/pi",
+  "name": "@clawcall/pi",
+  "url": "https://www.npmjs.com/package/@clawcall/pi",
+  "source": "npm-search",
+  "description": "Pi coding agent extension for ClawCall: place real US +1 phone calls via ClawCall's hosted OAuth MCP server with local US/+1 safety guards and confirmation prompts.",
+  "metadata": {
+    "github_url": "https://github.com/ClawCall-Dev/ClawCall",
+    "npm_name": "@clawcall/pi",
+    "description": "Pi coding agent extension for ClawCall: place real US +1 phone calls via ClawCall's hosted OAuth MCP server with local US/+1 safety guards and confirmation prompts.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "clawcall",
+      "phone-calls",
+      "voice",
+      "voice-agent",
+      "telephony",
+      "mcp"
+    ],
+    "version": "1.0.0",
+    "published_at": "2026-11-30T21:46:33.836Z",
+    "npm_downloads_monthly": 358,
+    "npm_downloads_weekly": 358,
+    "npm_score_final": 17.169344,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

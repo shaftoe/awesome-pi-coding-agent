@@ -1,0 +1,29 @@
+{
+  "id": "@gwengal/pi-statusbar",
+  "name": "@gwengal/pi-statusbar",
+  "url": "https://www.npmjs.com/package/@gwengal/pi-statusbar",
+  "source": "npm-search",
+  "description": "A compact, fast two-line footer for the Pi coding agent",
+  "metadata": {
+    "github_url": "https://github.com/Gwengal/pi-statusbar",
+    "npm_name": "@gwengal/pi-statusbar",
+    "description": "A compact, fast two-line footer for the Pi coding agent",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "footer",
+      "statusline",
+      "statusbar"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-11-26T22:36:17.924Z",
+    "npm_downloads_monthly": 267,
+    "npm_downloads_weekly": 267,
+    "npm_score_final": 16.78464,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

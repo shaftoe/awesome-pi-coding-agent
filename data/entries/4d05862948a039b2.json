@@ -1,0 +1,30 @@
+{
+  "id": "pi-phone",
+  "name": "pi-phone",
+  "url": "https://www.npmjs.com/package/pi-phone",
+  "source": "npm-search",
+  "description": "Phone-use for pi. Control Android phones over ADB using screenshots, across one or many devices, with optional traffic capture.",
+  "metadata": {
+    "github_url": "https://github.com/M4rque2/pi-phone",
+    "npm_name": "pi-phone",
+    "description": "Phone-use for pi. Control Android phones over ADB using screenshots, across one or many devices, with optional traffic capture.",
+    "keywords": [
+      "pi-package",
+      "phone-use",
+      "android",
+      "adb",
+      "gui-agent",
+      "automation"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-08T08:41:55.026Z",
+    "npm_downloads_monthly": 364,
+    "npm_downloads_weekly": 364,
+    "npm_score_final": 17.223993,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

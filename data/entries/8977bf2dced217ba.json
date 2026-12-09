@@ -1,0 +1,30 @@
+{
+  "id": "pi-llm-speed",
+  "name": "pi-llm-speed",
+  "url": "https://www.npmjs.com/package/pi-llm-speed",
+  "source": "npm-search",
+  "description": "Switch Codex subscription service tiers in Pi with /fast and /ultrafast, scoped per session, project, or globally.",
+  "metadata": {
+    "github_url": "https://github.com/WangTingYeYe/pi-llm-speed",
+    "npm_name": "pi-llm-speed",
+    "description": "Switch Codex subscription service tiers in Pi with /fast and /ultrafast, scoped per session, project, or globally.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "codex",
+      "service-tier",
+      "fast",
+      "ultrafast"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-01T08:59:12.016Z",
+    "npm_downloads_monthly": 358,
+    "npm_downloads_weekly": 358,
+    "npm_score_final": 16.696714,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

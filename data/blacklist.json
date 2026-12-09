@@ -74957,5 +74957,11 @@
 		"reason": "Duplicate of npm package pi-vimify (entry 8493d12b006da0a7), lower popularity (6 stars vs 476 monthly downloads)",
 		"blacklisted_at": "2026-12-08T08:33:06.493Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@rakshazi/whimsical",
+		"reason": "Non-English content (Japanese text in description)",
+		"blacklisted_at": "2026-12-09T07:58:21.594Z",
+		"source": "manual"
 	}
 ]

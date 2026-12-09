@@ -1,0 +1,26 @@
+{
+  "id": "@ody./pi-at",
+  "name": "@ody./pi-at",
+  "url": "https://www.npmjs.com/package/@ody./pi-at",
+  "source": "npm-search",
+  "description": "Schedule a one-time message into a pi session at a given time, like at(1).",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@ody./pi-at",
+    "description": "Schedule a one-time message into a pi session at a given time, like at(1).",
+    "keywords": [
+      "pi-package",
+      "pi-extension"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-01T18:13:30.996Z",
+    "npm_downloads_monthly": 373,
+    "npm_downloads_weekly": 373,
+    "npm_score_final": 17.80055,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

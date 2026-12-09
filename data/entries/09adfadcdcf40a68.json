@@ -1,0 +1,30 @@
+{
+  "id": "@biowaffeln/pi-optchat",
+  "name": "@biowaffeln/pi-optchat",
+  "url": "https://www.npmjs.com/package/@biowaffeln/pi-optchat",
+  "source": "npm-search",
+  "description": "OptChat memory for Pi: persistent profiles, zoomable history, background agents, and conversation imports.",
+  "metadata": {
+    "github_url": "https://github.com/biowaffeln/pi-optchat",
+    "npm_name": "@biowaffeln/pi-optchat",
+    "description": "OptChat memory for Pi: persistent profiles, zoomable history, background agents, and conversation imports.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "optchat",
+      "uniichat",
+      "memory",
+      "subagents"
+    ],
+    "version": "0.11.6",
+    "published_at": "2026-12-01T11:10:25.157Z",
+    "npm_downloads_monthly": 551,
+    "npm_downloads_weekly": 288,
+    "npm_score_final": 19.252375,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "@nace-ai/drex-pi",
+  "name": "@nace-ai/drex-pi",
+  "url": "https://www.npmjs.com/package/@nace-ai/drex-pi",
+  "source": "npm-search",
+  "description": "drex_decide tool for the Pi coding agent: ask Drex yes/no, pick-one and score questions and get probabilities back",
+  "metadata": {
+    "github_url": "https://github.com/nace-ai/drex-pi",
+    "npm_name": "@nace-ai/drex-pi",
+    "description": "drex_decide tool for the Pi coding agent: ask Drex yes/no, pick-one and score questions and get probabilities back",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "drex",
+      "nace",
+      "decision",
+      "agent",
+      "extension"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-09T02:36:42.645Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

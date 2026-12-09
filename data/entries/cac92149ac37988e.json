@@ -1,0 +1,39 @@
+{
+  "id": "@jalaxy33/pi-webtools",
+  "name": "@jalaxy33/pi-webtools",
+  "url": "https://www.npmjs.com/package/@jalaxy33/pi-webtools",
+  "source": "npm-search",
+  "description": "Web search and page, document, and repository fetching for Pi. Two tools, custom backends, no AI summary, optional proxy and auth.",
+  "metadata": {
+    "github_url": "https://github.com/jalaxy33/pi-webtools",
+    "npm_name": "@jalaxy33/pi-webtools",
+    "description": "Web search and page, document, and repository fetching for Pi. Two tools, custom backends, no AI summary, optional proxy and auth.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "web-search",
+      "fetch",
+      "github",
+      "gitlab",
+      "bitbucket",
+      "gitea",
+      "pdf",
+      "documents",
+      "docx",
+      "pptx",
+      "xlsx",
+      "epub",
+      "ocr"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-01T09:22:26.026Z",
+    "npm_downloads_monthly": 519,
+    "npm_downloads_weekly": 519,
+    "npm_score_final": 19.048258,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

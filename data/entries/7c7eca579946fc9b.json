@@ -1,0 +1,27 @@
+{
+  "id": "pi-lot-pack-copy-shortcut",
+  "name": "pi-lot-pack-copy-shortcut",
+  "url": "https://www.npmjs.com/package/pi-lot-pack-copy-shortcut",
+  "source": "npm-search",
+  "description": "Copies the last assistant message to the clipboard with a shortcut of your choice.",
+  "metadata": {
+    "github_url": "https://github.com/Zephinel/pi-lot-pack",
+    "npm_name": "pi-lot-pack-copy-shortcut",
+    "description": "Copies the last assistant message to the clipboard with a shortcut of your choice.",
+    "keywords": [
+      "pi-package",
+      "pi-lot-pack",
+      "permissions"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-02T05:36:54.234Z",
+    "npm_downloads_monthly": 500,
+    "npm_downloads_weekly": 500,
+    "npm_score_final": 18.268656,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
