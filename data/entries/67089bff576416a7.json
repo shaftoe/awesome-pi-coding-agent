@@ -9,8 +9,8 @@
     "repo_full_name": "Zhuocheng-Lang/pi-async-shell",
     "description": "Durable asynchronous shell commands for Pi with bounded waits, searchable logs, PTY input, and workspace recovery.",
     "stars": 6,
-    "forks": 0,
-    "open_issues": 1,
+    "forks": 1,
+    "open_issues": 2,
     "topics": [
       "async",
       "background-jobs",
@@ -24,9 +24,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-11-17T16:26:37Z",
-    "pushed_at": "2026-12-08T07:35:29Z",
+    "pushed_at": "2026-12-08T17:22:25Z",
     "updated_at": "2026-12-07T05:03:32Z",
-    "size": 2288,
+    "size": 2580,
     "license": "MPL-2.0",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

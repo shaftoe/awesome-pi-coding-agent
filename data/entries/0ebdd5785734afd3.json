@@ -10,7 +10,7 @@
     "description": "A coordination protocol for small agent swarms, and the pi extension that runs it.",
     "stars": 17,
     "forks": 2,
-    "open_issues": 16,
+    "open_issues": 14,
     "topics": [
       "agents",
       "multi-agent",

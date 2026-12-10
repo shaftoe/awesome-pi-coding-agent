@@ -1,0 +1,27 @@
+{
+  "id": "@carthagent/pi-rewards",
+  "name": "@carthagent/pi-rewards",
+  "url": "https://www.npmjs.com/package/@carthagent/pi-rewards",
+  "source": "npm-search",
+  "description": "Lightweight passive Carthagent Voyages rewards for Pi",
+  "metadata": {
+    "github_url": "https://github.com/B-icy/Carthagent",
+    "npm_name": "@carthagent/pi-rewards",
+    "description": "Lightweight passive Carthagent Voyages rewards for Pi",
+    "keywords": [
+      "pi-package",
+      "carthagent",
+      "voyages"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-09T17:34:16.608Z",
+    "npm_downloads_monthly": 502,
+    "npm_downloads_weekly": 502,
+    "npm_score_final": 18.085604,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

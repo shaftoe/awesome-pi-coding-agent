@@ -1,0 +1,33 @@
+{
+  "id": "@loka1/pi-orchestra",
+  "name": "@loka1/pi-orchestra",
+  "url": "https://www.npmjs.com/package/@loka1/pi-orchestra",
+  "source": "npm-search",
+  "description": "Orchestrate pi worker agents from inside pi: runs, tasks, dispatches, wake-ups, questions and gates. No external runtime.",
+  "metadata": {
+    "github_url": "https://github.com/loka1/pi-orchestra",
+    "npm_name": "@loka1/pi-orchestra",
+    "description": "Orchestrate pi worker agents from inside pi: runs, tasks, dispatches, wake-ups, questions and gates. No external runtime.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "orchestration",
+      "orchestra",
+      "agents",
+      "subagents",
+      "workers",
+      "dispatch"
+    ],
+    "version": "0.6.0",
+    "published_at": "2026-12-02T07:33:37.998Z",
+    "npm_downloads_monthly": 569,
+    "npm_downloads_weekly": 288,
+    "npm_score_final": 18.436815,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

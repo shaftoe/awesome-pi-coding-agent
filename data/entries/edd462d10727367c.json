@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Single-writer ownership for Pi session files: atomic owner pointer (first process wins) + claim heartbeats + /proc write-fd detection; followers register read-only intent; one-shot divergence snapshot. No per-session copies, no input hooks.",
   "metadata": {
-    "github_url": "https://github.com/xiaquwan1001/pi-plugins",
+    "github_url": "https://github.com/xiaquwan1001/pi-plugins-src",
     "npm_name": "pi-session-integrity",
     "description": "Single-writer ownership for Pi session files: atomic owner pointer (first process wins) + claim heartbeats + /proc write-fd detection; followers register read-only intent; one-shot divergence snapshot. No per-session copies, no input hooks.",
     "keywords": [
@@ -19,15 +19,15 @@
       "integrity",
       "concurrency"
     ],
-    "version": "0.5.0",
-    "published_at": "2026-12-08T07:56:59.629Z",
-    "npm_downloads_monthly": 0,
-    "npm_downloads_weekly": 0,
-    "npm_score_final": 0,
+    "version": "0.5.4",
+    "published_at": "2026-12-09T12:13:32.106Z",
+    "npm_downloads_monthly": 813,
+    "npm_downloads_weekly": 813,
+    "npm_score_final": 19.431162,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "discovery_hint": "npm:keywords:pi-coding-agent"
+    "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
 }

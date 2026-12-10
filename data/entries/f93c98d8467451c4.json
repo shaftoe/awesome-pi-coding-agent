@@ -1,0 +1,29 @@
+{
+  "id": "@clothespin/pi-pippi",
+  "name": "@clothespin/pi-pippi",
+  "url": "https://www.npmjs.com/package/@clothespin/pi-pippi",
+  "source": "npm-search",
+  "description": "pi extension that drives an M5Stack desk-pet pippi over BLE",
+  "metadata": {
+    "github_url": "https://github.com/clothespin/pi-pippi",
+    "npm_name": "@clothespin/pi-pippi",
+    "description": "pi extension that drives an M5Stack desk-pet pippi over BLE",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pippi",
+      "m5stack",
+      "ble"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-03T06:26:05.282Z",
+    "npm_downloads_monthly": 365,
+    "npm_downloads_weekly": 365,
+    "npm_score_final": 16.85172,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

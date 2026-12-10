@@ -20,9 +20,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-05T03:01:46Z",
-    "pushed_at": "2026-12-05T12:13:33Z",
+    "pushed_at": "2026-12-09T14:58:59Z",
     "updated_at": "2026-12-03T07:33:25Z",
-    "size": 810718,
+    "size": 812593,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

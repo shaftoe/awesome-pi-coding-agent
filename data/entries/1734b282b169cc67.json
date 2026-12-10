@@ -3,32 +3,36 @@
   "name": "yixin2021-pi-desktop",
   "url": "https://github.com/yixin2021/pi-desktop",
   "source": "github-search",
-  "description": "A macOS desktop client for the pi coding agent — chat, tool approvals, file diffs and session history in one window.",
+  "description": "A macOS desktop harness for the pi coding agent with mobile browser access, tool approvals, file diffs, and session history.",
   "metadata": {
     "github_url": "https://github.com/yixin2021/pi-desktop",
     "repo_full_name": "yixin2021/pi-desktop",
-    "description": "A macOS desktop client for the pi coding agent — chat, tool approvals, file diffs and session history in one window.",
-    "stars": 5,
+    "description": "A macOS desktop harness for the pi coding agent with mobile browser access, tool approvals, file diffs, and session history.",
+    "stars": 6,
     "forks": 1,
     "open_issues": 0,
     "topics": [
       "ai-coding-agent",
+      "cloudflare-tunnel",
       "desktop-app",
       "electron",
       "macos",
+      "mobile-web",
       "pi-agent",
       "pi-coding-agent",
+      "pi-harness",
       "react",
+      "remote-access",
       "typescript"
     ],
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-11-29T16:16:41Z",
-    "pushed_at": "2026-12-07T02:57:29Z",
-    "updated_at": "2026-12-04T05:22:57Z",
-    "size": 12024,
+    "pushed_at": "2026-12-10T09:00:25Z",
+    "updated_at": "2026-12-10T07:55:09Z",
+    "size": 13272,
     "license": null,
-    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },
   "category": "extension"
 }

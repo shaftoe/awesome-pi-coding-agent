@@ -1,0 +1,28 @@
+{
+  "id": "pi-autocomplete-above",
+  "name": "pi-autocomplete-above",
+  "url": "https://www.npmjs.com/package/pi-autocomplete-above",
+  "source": "npm-search",
+  "description": "Pi extension that shows the native autocomplete menu above the prompt as an overlay",
+  "metadata": {
+    "github_url": "https://github.com/mollehxh/pi-autocomplete-above",
+    "npm_name": "pi-autocomplete-above",
+    "description": "Pi extension that shows the native autocomplete menu above the prompt as an overlay",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "autocomplete",
+      "tui"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-01T11:42:52.882Z",
+    "npm_downloads_monthly": 355,
+    "npm_downloads_weekly": 355,
+    "npm_score_final": 16.957716,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

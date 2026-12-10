@@ -1,0 +1,29 @@
+{
+  "id": "@javen-yan/pi-swarm",
+  "name": "@javen-yan/pi-swarm",
+  "url": "https://www.npmjs.com/package/@javen-yan/pi-swarm",
+  "source": "npm-search",
+  "description": "Antigravity-style /swarm for pi: named workers on one channel-aware board, a verifier, interactive /swarm-ui TUI console, and zero-dependency /swarm-web dashboard",
+  "metadata": {
+    "github_url": "https://github.com/javen-yan/pi-swarm",
+    "npm_name": "@javen-yan/pi-swarm",
+    "description": "Antigravity-style /swarm for pi: named workers on one channel-aware board, a verifier, interactive /swarm-ui TUI console, and zero-dependency /swarm-web dashboard",
+    "keywords": [
+      "pi-package",
+      "swarm",
+      "multi-agent",
+      "orchestration",
+      "agent-team"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-02T10:20:19.889Z",
+    "npm_downloads_monthly": 544,
+    "npm_downloads_weekly": 544,
+    "npm_score_final": 18.268583,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

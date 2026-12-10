@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "The open source AI research agent.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/Companion-Inc/feynman",
     "npm_name": "@companion-ai/feynman",
     "description": "The open source AI research agent.",
@@ -15,14 +14,15 @@
       "literature-review",
       "experiments"
     ],
-    "version": "0.5.80",
-    "published_at": "2026-12-06T14:55:35.539Z",
-    "npm_downloads_monthly": 16786,
-    "npm_downloads_weekly": 4590,
-    "npm_score_final": 29.345497,
+    "version": "0.5.81",
+    "published_at": "2026-12-09T14:50:17.470Z",
+    "npm_downloads_monthly": 16605,
+    "npm_downloads_weekly": 4953,
+    "npm_score_final": 29.426125,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "health": {

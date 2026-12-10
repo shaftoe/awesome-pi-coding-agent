@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "Fast, lossless HTML→Markdown conversion with structured metadata, tables, and document-structure extraction.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/xberg-io/html-to-markdown",
     "npm_name": "@xberg-io/opencode-html-to-markdown",
     "description": "Fast, lossless HTML→Markdown conversion with structured metadata, tables, and document-structure extraction.",
@@ -17,14 +16,15 @@
       "metadata",
       "pi-package"
     ],
-    "version": "3.24.0",
-    "published_at": "2026-11-30T11:01:50.265Z",
-    "npm_downloads_monthly": 3004,
-    "npm_downloads_weekly": 518,
-    "npm_score_final": 23.758701,
+    "version": "4.0.1",
+    "published_at": "2026-12-09T07:07:27.404Z",
+    "npm_downloads_monthly": 2812,
+    "npm_downloads_weekly": 319,
+    "npm_score_final": 23.637537,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

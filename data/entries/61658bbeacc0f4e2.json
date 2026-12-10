@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_piagent.lol",
+  "name": "Pi Agent",
+  "url": "https://piagent.lol/",
+  "source": "brave-web-search",
+  "description": "Bundle capabilities as Pi packages and load them on demand. Keep the context window lean. Sessions are stored as trees. Jump back to any point and continue from there. Interactive, print/JSON, RPC and SDK — from the browser to your own apps. AGENTS.md, SYSTEM.md, compaction and dynamic context ...",
+  "metadata": {
+    "title": "Pi Agent",
+    "name": "Pi Agent",
+    "description": "Bundle capabilities as Pi packages and load them on demand. Keep the context window lean. Sessions are stored as trees. Jump back to any point and continue from there. Interactive, print/JSON, RPC and SDK — from the browser to your own apps. AGENTS.md, SYSTEM.md, compaction and dynamic context ...",
+    "published_at": null,
+    "source_site": "Piagent",
+    "source_url": "https://piagent.lol/",
+    "discovery_hint": "brave:pi-agent"
+  },
+  "category": "article"
+}
