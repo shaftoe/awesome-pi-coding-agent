@@ -1,0 +1,27 @@
+{
+  "id": "pi-lot-pack",
+  "name": "pi-lot-pack",
+  "url": "https://www.npmjs.com/package/pi-lot-pack",
+  "source": "npm-search",
+  "description": "Pi-lot Pack: the permissions, super-footer, notifier and copy-shortcut extensions for Pi.",
+  "metadata": {
+    "github_url": "https://github.com/Zephinel/pi-lot-pack",
+    "npm_name": "pi-lot-pack",
+    "description": "Pi-lot Pack: the permissions, super-footer, notifier and copy-shortcut extensions for Pi.",
+    "keywords": [
+      "pi-package",
+      "pi-lot-pack",
+      "permissions"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-02T05:37:04.629Z",
+    "npm_downloads_monthly": 507,
+    "npm_downloads_weekly": 507,
+    "npm_score_final": 18.96417,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Structured choice and text forms for agent-user decisions in the Pi coding agent",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/mrclrchtr/supi",
     "npm_name": "@mrclrchtr/supi-ask-user",
     "description": "Structured choice and text forms for agent-user decisions in the Pi coding agent",
@@ -24,11 +25,10 @@
     "published_at": "2026-12-08T05:54:11.946Z",
     "npm_downloads_monthly": 4307,
     "npm_downloads_weekly": 1351,
-    "npm_score_final": 23.931293,
+    "npm_score_final": 25.104292,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

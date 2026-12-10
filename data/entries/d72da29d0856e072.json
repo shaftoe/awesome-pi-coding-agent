@@ -1,0 +1,31 @@
+{
+  "id": "pi-credential-guard",
+  "name": "pi-credential-guard",
+  "url": "https://www.npmjs.com/package/pi-credential-guard",
+  "source": "npm-search",
+  "description": "A pi extension that keeps credentials out of the agent's context: blocks reading secret files, dumping environment variables, and pasting credential values; redacts them from tool output. Ships matching rules for Codex, opencode and Claude Code.",
+  "metadata": {
+    "github_url": "https://github.com/devsvc/pi-credential-guard",
+    "npm_name": "pi-credential-guard",
+    "description": "A pi extension that keeps credentials out of the agent's context: blocks reading secret files, dumping environment variables, and pasting credential values; redacts them from tool output. Ships matching rules for Codex, opencode and Claude Code.",
+    "keywords": [
+      "pi-extension",
+      "pi-package",
+      "secret",
+      "credentials",
+      "security",
+      "dotenv",
+      "agent"
+    ],
+    "version": "1.0.2",
+    "published_at": "2026-12-09T10:06:44.335Z",
+    "npm_downloads_monthly": 421,
+    "npm_downloads_weekly": 421,
+    "npm_score_final": 17.458548,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "JeasonLoop-pi-dragonite-tui",
+  "name": "JeasonLoop-pi-dragonite-tui",
+  "url": "https://github.com/JeasonLoop/pi-dragonite-tui",
+  "source": "github-search",
+  "description": "Dragonite pixel deck visual pack for Pi: deep-sea theme, evolution-line pixel-art header, Zentui chrome, Claude-style shimmer, optional dragon rain.",
+  "metadata": {
+    "github_url": "https://github.com/JeasonLoop/pi-dragonite-tui",
+    "repo_full_name": "JeasonLoop/pi-dragonite-tui",
+    "description": "Dragonite pixel deck visual pack for Pi: deep-sea theme, evolution-line pixel-art header, Zentui chrome, Claude-style shimmer, optional dragon rain.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-09T12:47:38Z",
+    "pushed_at": "2026-12-10T02:16:00Z",
+    "updated_at": "2026-12-09T12:47:57Z",
+    "size": 188,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

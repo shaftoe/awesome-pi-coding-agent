@@ -10,7 +10,7 @@
     "description": "Experimental Excel sidebar agent add-in. Multi-model. Powered by Pi.",
     "stars": 456,
     "forks": 67,
-    "open_issues": 20,
+    "open_issues": 22,
     "topics": [
       "excel",
       "oss",
@@ -20,9 +20,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-02-04T17:20:31Z",
-    "pushed_at": "2026-12-07T18:45:33Z",
+    "pushed_at": "2026-12-10T00:31:49Z",
     "updated_at": "2026-12-07T11:08:27Z",
-    "size": 15139,
+    "size": 15239,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

@@ -1,0 +1,32 @@
+{
+  "id": "@notlebedev/pi-direnv",
+  "name": "@notlebedev/pi-direnv",
+  "url": "https://www.npmjs.com/package/@notlebedev/pi-direnv",
+  "source": "npm-search",
+  "description": "direnv / nix flake dev shell environment integration for the pi coding agent",
+  "metadata": {
+    "github_url": "https://github.com/NotLebedev/pi-direnv",
+    "npm_name": "@notlebedev/pi-direnv",
+    "description": "direnv / nix flake dev shell environment integration for the pi coding agent",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-extension",
+      "direnv",
+      "nix",
+      "flake",
+      "dev-shell",
+      "envrc"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-12-02T21:07:50.728Z",
+    "npm_downloads_monthly": 400,
+    "npm_downloads_weekly": 400,
+    "npm_score_final": 17.336061,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

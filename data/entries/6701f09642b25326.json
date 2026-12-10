@@ -8,7 +8,7 @@
     "github_url": "https://github.com/zenspc/pi-extensions",
     "repo_full_name": "zenspc/pi-extensions",
     "description": "Pi coding agent extensions",
-    "stars": 15,
+    "stars": 16,
     "forks": 4,
     "open_issues": 1,
     "topics": [
@@ -23,7 +23,7 @@
     "archived": false,
     "created_at": "2026-07-16T09:26:31Z",
     "pushed_at": "2026-11-26T13:11:49Z",
-    "updated_at": "2026-11-24T07:01:44Z",
+    "updated_at": "2026-12-09T08:37:36Z",
     "size": 1548,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

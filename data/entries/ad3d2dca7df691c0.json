@@ -3,11 +3,11 @@
   "name": "naiba-pi-background-tasks",
   "url": "https://github.com/naiba/pi-background-tasks",
   "source": "github-search",
-  "description": "Supervised background shell tools for Pi Coding Agent and Pi Durable, without model delegation",
+  "description": ":gear: Supervised background shell tools for Pi Coding Agent and Pi Durable, without model delegation",
   "metadata": {
     "github_url": "https://github.com/naiba/pi-background-tasks",
     "repo_full_name": "naiba/pi-background-tasks",
-    "description": "Supervised background shell tools for Pi Coding Agent and Pi Durable, without model delegation",
+    "description": ":gear: Supervised background shell tools for Pi Coding Agent and Pi Durable, without model delegation",
     "stars": 5,
     "forks": 0,
     "open_issues": 0,
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-10-11T12:34:47Z",
     "pushed_at": "2026-12-07T03:29:22Z",
-    "updated_at": "2026-12-07T03:29:03Z",
+    "updated_at": "2026-12-10T01:52:36Z",
     "size": 63,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
