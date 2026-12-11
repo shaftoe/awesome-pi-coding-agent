@@ -1,0 +1,32 @@
+{
+  "id": "pi-clickable-paths",
+  "name": "pi-clickable-paths",
+  "url": "https://www.npmjs.com/package/pi-clickable-paths",
+  "source": "npm-search",
+  "description": "Open local files and folders straight from Pi replies, with line and column links.",
+  "metadata": {
+    "github_url": "https://github.com/kazimshah39/pi-clickable-paths",
+    "npm_name": "pi-clickable-paths",
+    "description": "Open local files and folders straight from Pi replies, with line and column links.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "terminal",
+      "file-links",
+      "hyperlinks",
+      "herdr"
+    ],
+    "version": "0.1.0",
+    "pi_declares_extension": true,
+    "published_at": "2026-12-11T07:47:36.048Z",
+    "npm_downloads_monthly": null,
+    "npm_downloads_weekly": null,
+    "npm_score_final": null,
+    "npm_score_popularity": null,
+    "npm_score_quality": null,
+    "npm_score_maintenance": null,
+    "discovery_hint": "npm:add-url"
+  },
+  "category": "extension"
+}
