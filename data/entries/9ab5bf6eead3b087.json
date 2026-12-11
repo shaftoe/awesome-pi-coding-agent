@@ -1,0 +1,31 @@
+{
+  "id": "@giljae/pi-ui-ux-pro-max",
+  "name": "@giljae/pi-ui-ux-pro-max",
+  "url": "https://www.npmjs.com/package/@giljae/pi-ui-ux-pro-max",
+  "source": "npm-search",
+  "description": "Searchable UI/UX design intelligence for the Pi coding agent, from nextlevelbuilder/ui-ux-pro-max-skill (MIT). Not affiliated with the author.",
+  "metadata": {
+    "github_url": "https://github.com/giljae/pi-extensions",
+    "npm_name": "@giljae/pi-ui-ux-pro-max",
+    "description": "Searchable UI/UX design intelligence for the Pi coding agent, from nextlevelbuilder/ui-ux-pro-max-skill (MIT). Not affiliated with the author.",
+    "keywords": [
+      "pi-package",
+      "design",
+      "ui",
+      "ux",
+      "accessibility",
+      "design-system",
+      "frontend"
+    ],
+    "version": "0.0.1",
+    "published_at": "2026-12-04T02:01:26.801Z",
+    "npm_downloads_monthly": 452,
+    "npm_downloads_weekly": 452,
+    "npm_score_final": 18.207176,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

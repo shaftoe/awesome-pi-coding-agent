@@ -1,0 +1,35 @@
+{
+  "id": "pi-longhaul-mem",
+  "name": "pi-longhaul-mem",
+  "url": "https://www.npmjs.com/package/pi-longhaul-mem",
+  "source": "npm-search",
+  "description": "Durable cross-session memory for pi: project lessons quoted verbatim into every later session's system prompt, fed by pi-longhaul's lesson events. Opt-in; installs alongside pi-longhaul.",
+  "metadata": {
+    "github_url": "https://github.com/lobo235/pi-longhaul-mem",
+    "npm_name": "pi-longhaul-mem",
+    "description": "Durable cross-session memory for pi: project lessons quoted verbatim into every later session's system prompt, fed by pi-longhaul's lesson events. Opt-in; installs alongside pi-longhaul.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "pi-coding-agent",
+      "coding-agent",
+      "llm",
+      "ai-agents",
+      "agent-memory",
+      "lessons",
+      "longhaul",
+      "long-running"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-11T04:15:06.707Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

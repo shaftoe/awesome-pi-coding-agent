@@ -1,0 +1,28 @@
+{
+  "id": "@howaboua/pi-grok-tools",
+  "name": "@howaboua/pi-grok-tools",
+  "url": "https://www.npmjs.com/package/@howaboua/pi-grok-tools",
+  "source": "npm-search",
+  "description": "Hosted search and image generation for Pi’s xAI subscription provider",
+  "metadata": {
+    "github_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff",
+    "npm_name": "@howaboua/pi-grok-tools",
+    "description": "Hosted search and image generation for Pi’s xAI subscription provider",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "grok",
+      "xai"
+    ],
+    "version": "0.0.2",
+    "published_at": "2026-12-10T15:47:27.333Z",
+    "npm_downloads_monthly": 356,
+    "npm_downloads_weekly": 356,
+    "npm_score_final": 16.79695,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

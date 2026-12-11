@@ -8,7 +8,7 @@
     "github_url": "https://github.com/Xpropel/Pi-Remote",
     "repo_full_name": "Xpropel/Pi-Remote",
     "description": "Remote control for your pi coding agent. Pi-Remote mirrors live pi terminal sessions to any browser, so you can watch runs, answer prompts, and send commands from your phone — end-to-end encrypted over a self-hosted relay.",
-    "stars": 341,
+    "stars": 342,
     "forks": 10,
     "open_issues": 0,
     "topics": [
@@ -31,7 +31,7 @@
     "archived": false,
     "created_at": "2026-10-28T10:46:22Z",
     "pushed_at": "2026-12-07T14:45:06Z",
-    "updated_at": "2026-12-10T06:14:21Z",
+    "updated_at": "2026-12-11T03:48:13Z",
     "size": 18460,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

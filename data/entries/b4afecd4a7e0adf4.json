@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Side chats for Pi: run, view, and steer background sessions beside the main agent.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/giladbarnea/pi-side-chat",
     "npm_name": "@giladbarnea/side",
     "description": "Side chats for Pi: run, view, and steer background sessions beside the main agent.",
@@ -21,11 +22,10 @@
     "published_at": "2026-12-09T06:10:36.526Z",
     "npm_downloads_monthly": 2437,
     "npm_downloads_weekly": 568,
-    "npm_score_final": 22.97516,
+    "npm_score_final": 22.775425,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

@@ -1,0 +1,32 @@
+{
+  "id": "pi-tribune",
+  "name": "pi-tribune",
+  "url": "https://www.npmjs.com/package/pi-tribune",
+  "source": "npm-search",
+  "description": "Permission guardrails for Pi: your .claude settings rules, a cross-family magistrate that checks claims against reality, a case ledger.",
+  "metadata": {
+    "github_url": "https://github.com/lumbroso-commons/pi-tribune",
+    "npm_name": "pi-tribune",
+    "description": "Permission guardrails for Pi: your .claude settings rules, a cross-family magistrate that checks claims against reality, a case ledger.",
+    "keywords": [
+      "pi-package",
+      "pi-coding-agent",
+      "permissions",
+      "guardrails",
+      "security",
+      "oversight",
+      "audit",
+      "claude-settings"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-11T04:09:46.030Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

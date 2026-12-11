@@ -75283,5 +75283,129 @@
 			"sourceName": "youtube",
 			"query": "youtube:pi-package"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Nq_3XMDV9bE",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-11T12:18:00.37Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Bw-bxSlVrXQ",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-11T12:18:00.469Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/ncn1issad/t3-code-theme-picker",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-11T12:18:00.516Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@dnikulshin/pi-polza",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-11T12:18:00.585Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/drsh4dow/pi-harness",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-11T12:18:00.623Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=yUTj_IYY5Z4",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-11T12:18:00.644Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=_Ue4CM4HJsk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-11T12:18:00.677Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=t5yUEmDSXF4",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-11T12:18:00.724Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-prompt-suggester",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-11T12:18:00.863Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Rl02mpsBVyE",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-11T12:18:00.939Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=lXzfsezwRCs",
+		"reason": "Non-English content (Spanish)",
+		"blacklisted_at": "2026-12-11T12:25:15.79Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/med-lit-mcp",
+		"reason": "Unrelated to Pi coding agent (medical literature MCP server)",
+		"blacklisted_at": "2026-12-11T12:25:20.227Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-sandbox",
+		"reason": "For Po framework, not Pi coding agent",
+		"blacklisted_at": "2026-12-11T12:25:22.55Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-builtin-tools",
+		"reason": "For Po framework, not Pi coding agent",
+		"blacklisted_at": "2026-12-11T12:25:24.525Z",
+		"source": "manual"
 	}
 ]

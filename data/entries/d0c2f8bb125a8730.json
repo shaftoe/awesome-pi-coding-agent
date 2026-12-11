@@ -1,0 +1,32 @@
+{
+  "id": "@abhishek944/pi-stats",
+  "name": "@abhishek944/pi-stats",
+  "url": "https://www.npmjs.com/package/@abhishek944/pi-stats",
+  "source": "npm-search",
+  "description": "Generic Pi usage statistics extension and library with SQLite/PostgreSQL storage and a native Herdr Stats page.",
+  "metadata": {
+    "github_url": "https://github.com/abhishek944/astack",
+    "npm_name": "@abhishek944/pi-stats",
+    "description": "Generic Pi usage statistics extension and library with SQLite/PostgreSQL storage and a native Herdr Stats page.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "statistics",
+      "usage",
+      "sqlite",
+      "postgres",
+      "herdr"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-03T14:09:08.755Z",
+    "npm_downloads_monthly": 378,
+    "npm_downloads_weekly": 378,
+    "npm_score_final": 17.014914,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "@henryqw/pi-skill-mentions",
+  "name": "@henryqw/pi-skill-mentions",
+  "url": "https://www.npmjs.com/package/@henryqw/pi-skill-mentions",
+  "source": "npm-search",
+  "description": "Complete Pi skills and prompt templates anywhere in a draft with slash mentions.",
+  "metadata": {
+    "github_url": "https://github.com/HenryQW/pi-harness",
+    "npm_name": "@henryqw/pi-skill-mentions",
+    "description": "Complete Pi skills and prompt templates anywhere in a draft with slash mentions.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "skills",
+      "autocomplete"
+    ],
+    "version": "1.1.0",
+    "published_at": "2026-12-04T08:26:40.159Z",
+    "npm_downloads_monthly": 512,
+    "npm_downloads_weekly": 259,
+    "npm_score_final": 17.93704,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

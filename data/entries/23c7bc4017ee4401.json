@@ -1,0 +1,30 @@
+{
+  "id": "pi-cloudflare-agent-tracing",
+  "name": "pi-cloudflare-agent-tracing",
+  "url": "https://www.npmjs.com/package/pi-cloudflare-agent-tracing",
+  "source": "npm-search",
+  "description": "Required Cloudflare custom-span runtime and read-only tracing reports for Pi Durable applications.",
+  "metadata": {
+    "github_url": "https://github.com/oskarcode/pi-cloudflare-agent-tracing",
+    "npm_name": "pi-cloudflare-agent-tracing",
+    "description": "Required Cloudflare custom-span runtime and read-only tracing reports for Pi Durable applications.",
+    "keywords": [
+      "agents",
+      "cloudflare",
+      "observability",
+      "pi-durable",
+      "pi-extension",
+      "pi-package"
+    ],
+    "version": "0.5.1",
+    "published_at": "2026-12-02T19:40:11.175Z",
+    "npm_downloads_monthly": 1308,
+    "npm_downloads_weekly": 1308,
+    "npm_score_final": 20.933996,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

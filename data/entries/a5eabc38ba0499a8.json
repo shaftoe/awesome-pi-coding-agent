@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Open local files and folders straight from Pi replies, with line and column links.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/kazimshah39/pi-clickable-paths",
     "npm_name": "pi-clickable-paths",
     "description": "Open local files and folders straight from Pi replies, with line and column links.",
@@ -18,15 +19,14 @@
       "herdr"
     ],
     "version": "0.1.0",
-    "pi_declares_extension": true,
     "published_at": "2026-12-11T07:47:36.048Z",
-    "npm_downloads_monthly": null,
-    "npm_downloads_weekly": null,
-    "npm_score_final": null,
-    "npm_score_popularity": null,
-    "npm_score_quality": null,
-    "npm_score_maintenance": null,
-    "discovery_hint": "npm:add-url"
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
   },
   "category": "extension"
 }

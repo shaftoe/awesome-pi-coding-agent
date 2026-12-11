@@ -10,7 +10,7 @@
     "description": "Cron jobs and stateful loops for the pi coding agent: a loop keeps notes between runs, so it reports what changed rather than everything, and files findings in a triage inbox instead of your conversation. A plain pi extension.",
     "stars": 2,
     "forks": 1,
-    "open_issues": 1,
+    "open_issues": 0,
     "topics": [
       "ai-agents",
       "automation",
@@ -27,9 +27,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-08T12:57:48Z",
-    "pushed_at": "2026-12-10T10:31:12Z",
+    "pushed_at": "2026-12-11T10:58:24Z",
     "updated_at": "2026-11-12T05:29:26Z",
-    "size": 11846,
+    "size": 12816,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

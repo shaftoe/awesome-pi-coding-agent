@@ -1,0 +1,29 @@
+{
+  "id": "pi-remote-web",
+  "name": "pi-remote-web",
+  "url": "https://www.npmjs.com/package/pi-remote-web",
+  "source": "npm-search",
+  "description": "Use your Pi coding sessions from a phone browser over a private network",
+  "metadata": {
+    "github_url": "https://github.com/tboon0/pi-remote-web",
+    "npm_name": "pi-remote-web",
+    "description": "Use your Pi coding sessions from a phone browser over a private network",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "remote",
+      "mobile",
+      "tailscale"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-04T07:04:57.726Z",
+    "npm_downloads_monthly": 546,
+    "npm_downloads_weekly": 546,
+    "npm_score_final": 18.141335,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

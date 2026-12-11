@@ -1,0 +1,31 @@
+{
+  "id": "pi-models-ui",
+  "name": "pi-models-ui",
+  "url": "https://www.npmjs.com/package/pi-models-ui",
+  "source": "npm-search",
+  "description": "Pi extension: a two-level (provider → model category) model picker and manager — /models command with collapsible groups, tiering (T1/T2/T3), search, and a status-bar widget showing the current model, price and thinking level.",
+  "metadata": {
+    "github_url": "https://github.com/DHcurry/pi-models-ui",
+    "npm_name": "pi-models-ui",
+    "description": "Pi extension: a two-level (provider → model category) model picker and manager — /models command with collapsible groups, tiering (T1/T2/T3), search, and a status-bar widget showing the current model, price and thinking level.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "model",
+      "model-manager",
+      "model-picker",
+      "ui",
+      "tui"
+    ],
+    "version": "1.0.0",
+    "published_at": "2026-12-04T09:20:18.971Z",
+    "npm_downloads_monthly": 360,
+    "npm_downloads_weekly": 360,
+    "npm_score_final": 16.832928,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

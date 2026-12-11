@@ -1,0 +1,36 @@
+{
+  "id": "pi-skillpack",
+  "name": "pi-skillpack",
+  "url": "https://www.npmjs.com/package/pi-skillpack",
+  "source": "npm-search",
+  "description": "A growing pack of minimal, pi-native skills for the coding agent.",
+  "metadata": {
+    "github_url": "https://github.com/VadimAib/pi-skillpack",
+    "npm_name": "pi-skillpack",
+    "description": "A growing pack of minimal, pi-native skills for the coding agent.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "skills",
+      "agent-skills",
+      "ai-agents",
+      "coding-agent",
+      "llm",
+      "developer-tools",
+      "prompt-engineering",
+      "workflow",
+      "automation"
+    ],
+    "version": "0.3.1",
+    "published_at": "2026-12-10T22:37:31.540Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

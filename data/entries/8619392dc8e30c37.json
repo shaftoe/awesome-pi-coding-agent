@@ -10,7 +10,7 @@
     "description": "Give your AI agent hands in your own browser: Chrome extension + local MCP server. Logged-in, parallel, low CPU.",
     "stars": 58,
     "forks": 14,
-    "open_issues": 1,
+    "open_issues": 2,
     "topics": [
       "agentic-ai",
       "ai-agents",

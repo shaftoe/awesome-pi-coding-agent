@@ -1,0 +1,41 @@
+{
+  "id": "@orbit-labs-ai/pi-models",
+  "name": "@orbit-labs-ai/pi-models",
+  "url": "https://www.npmjs.com/package/@orbit-labs-ai/pi-models",
+  "source": "npm-search",
+  "description": "Pi Models: several subscriptions and API keys per provider as account channels in a sensible order, Gemini Decision 1 as a native decision model over a round-robin pool of your Gemini API keys, and checked model presets such as Claude Mythos 5.2 — with a",
+  "metadata": {
+    "github_url": "https://github.com/Orbit-Labs-AI/Orbit-Tools",
+    "npm_name": "@orbit-labs-ai/pi-models",
+    "description": "Pi Models: several subscriptions and API keys per provider as account channels in a sensible order, Gemini Decision 1 as a native decision model over a round-robin pool of your Gemini API keys, and checked model presets such as Claude Mythos 5.2 — with a ",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "orbit-tools",
+      "models",
+      "accounts",
+      "multi-account",
+      "oauth",
+      "subscriptions",
+      "decisions",
+      "classifier",
+      "gemini",
+      "gemini-decision-1",
+      "api-key-pool",
+      "claude",
+      "mythos",
+      "models-json"
+    ],
+    "version": "0.0.2",
+    "published_at": "2026-12-11T08:11:00.185Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

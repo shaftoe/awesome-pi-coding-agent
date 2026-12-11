@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "Detects a .NET solution or project from what git tracks, compares the SDK global.json pins with the ones installed, prints a stages table that restores explicitly and keeps every build's output outside the working tree, reports Nullable, TreatWarningsAsEr",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/meowshed/meowpaw",
     "npm_name": "@meowshed/meow-csharp",
     "description": "Detects a .NET solution or project from what git tracks, compares the SDK global.json pins with the ones installed, prints a stages table that restores explicitly and keeps every build's output outside the working tree, reports Nullable, TreatWarningsAsEr",
@@ -13,14 +12,15 @@
       "pi-package",
       "meowpaw"
     ],
-    "version": "0.2.1",
-    "published_at": "2026-10-31T17:03:58.292Z",
-    "npm_downloads_monthly": 333,
-    "npm_downloads_weekly": 36,
-    "npm_score_final": 16.598167,
+    "version": "0.2.2",
+    "published_at": "2026-12-03T15:01:17.407Z",
+    "npm_downloads_monthly": 335,
+    "npm_downloads_weekly": 242,
+    "npm_score_final": 16.625494,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

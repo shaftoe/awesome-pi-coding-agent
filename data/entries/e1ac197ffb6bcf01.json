@@ -8,8 +8,8 @@
     "github_url": "https://github.com/seandavi/pi-freehand",
     "repo_full_name": "seandavi/pi-freehand",
     "description": "Freehand mode for pi: one bash tool, a minimal prompt, and a meter that rolls up usage from nested pi runs",
-    "stars": 58,
-    "forks": 7,
+    "stars": 63,
+    "forks": 6,
     "open_issues": 0,
     "topics": [
       "agent-harness",
@@ -22,7 +22,7 @@
     "archived": false,
     "created_at": "2026-12-05T16:57:48Z",
     "pushed_at": "2026-12-05T23:37:20Z",
-    "updated_at": "2026-12-10T06:56:38Z",
+    "updated_at": "2026-12-11T10:01:44Z",
     "size": 90,
     "license": "NOASSERTION",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
