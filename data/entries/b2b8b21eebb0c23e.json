@@ -10,7 +10,7 @@
     "description": "Claude Code-style session recap for pi agent — a stable one-line status recap above the footer",
     "stars": 9,
     "forks": 4,
-    "open_issues": 2,
+    "open_issues": 3,
     "topics": [
       "extension",
       "pi-agent",

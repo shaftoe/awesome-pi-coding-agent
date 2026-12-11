@@ -3,11 +3,11 @@
   "name": "Pi Coding Agent",
   "url": "https://pi.dev/changelog",
   "source": "brave-web-search",
-  "description": "The resume command pi prints on exit and reports through OSC 7577 now includes it when the config directory is not ~/.pi/agent. Without it, a session started with PI_CODING_AGENT_DIR came back with the default directory's settings and auth: a terminal resumes the command without the environment ...",
+  "description": "Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more here. The system prompt now names the model it is sent to in a model section, which follows model switches. Without it, Qwen4 35B A3B skipped reasoning on about half of its agent turns.",
   "metadata": {
     "title": "Pi Coding Agent",
     "name": "Pi Coding Agent",
-    "description": "The resume command pi prints on exit and reports through OSC 7577 now includes it when the config directory is not ~/.pi/agent. Without it, a session started with PI_CODING_AGENT_DIR came back with the default directory's settings and auth: a terminal resumes the command without the environment ...",
+    "description": "Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more here. The system prompt now names the model it is sent to in a model section, which follows model switches. Without it, Qwen4 35B A3B skipped reasoning on about half of its agent turns.",
     "published_at": "2026-09-21T18:03:26",
     "source_site": "Pi",
     "source_url": "https://pi.dev/changelog",

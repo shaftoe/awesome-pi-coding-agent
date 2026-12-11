@@ -1,0 +1,28 @@
+{
+  "id": "pi-backstage",
+  "name": "pi-backstage",
+  "url": "https://www.npmjs.com/package/pi-backstage",
+  "source": "npm-search",
+  "description": "Background shells for pi: start long-running commands, probe their logs, and get notified on exit or when output matches a pattern.",
+  "metadata": {
+    "github_url": "https://github.com/dsegovia90/pi-backstage",
+    "npm_name": "pi-backstage",
+    "description": "Background shells for pi: start long-running commands, probe their logs, and get notified on exit or when output matches a pattern.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "background",
+      "shell"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-04T00:04:14.571Z",
+    "npm_downloads_monthly": 509,
+    "npm_downloads_weekly": 509,
+    "npm_score_final": 17.975397,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

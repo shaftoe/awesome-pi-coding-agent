@@ -1,0 +1,27 @@
+{
+  "id": "@abhishek944/pi-decisions",
+  "name": "@abhishek944/pi-decisions",
+  "url": "https://www.npmjs.com/package/@abhishek944/pi-decisions",
+  "source": "npm-search",
+  "description": "Browser questions and visual comparisons with local or here.now delivery for Pi.",
+  "metadata": {
+    "github_url": "https://github.com/abhishek944/astack",
+    "npm_name": "@abhishek944/pi-decisions",
+    "description": "Browser questions and visual comparisons with local or here.now delivery for Pi.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "decisions"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-12-03T14:47:19.611Z",
+    "npm_downloads_monthly": 674,
+    "npm_downloads_weekly": 442,
+    "npm_score_final": 18.714504,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

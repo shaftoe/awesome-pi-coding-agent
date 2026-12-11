@@ -15,9 +15,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-19T11:32:14Z",
-    "pushed_at": "2026-12-09T10:11:49Z",
+    "pushed_at": "2026-12-11T10:20:32Z",
     "updated_at": "2026-11-04T11:05:43Z",
-    "size": 5864,
+    "size": 5971,
     "license": "AGPL-3.0",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

@@ -10,7 +10,7 @@
     "description": "Pi extension that keeps the agent's task list current across long sessions and refuses silent stops.",
     "stars": 1,
     "forks": 0,
-    "open_issues": 1,
+    "open_issues": 2,
     "topics": [
       "agent-discipline",
       "pi-coding-agent",
@@ -22,9 +22,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-18T18:59:26Z",
-    "pushed_at": "2026-12-04T06:34:10Z",
+    "pushed_at": "2026-12-11T06:33:54Z",
     "updated_at": "2026-11-29T16:42:53Z",
-    "size": 220,
+    "size": 222,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

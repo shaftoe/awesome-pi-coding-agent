@@ -1,0 +1,41 @@
+{
+  "id": "@patrick-lindemann/pi-footer",
+  "name": "@patrick-lindemann/pi-footer",
+  "url": "https://www.npmjs.com/package/@patrick-lindemann/pi-footer",
+  "source": "npm-search",
+  "description": "Customizable footer and status line for Pi: arrange built-in stats, git branch, context usage, model, and extension statuses across lines and columns with custom formats, colors, and priorities",
+  "metadata": {
+    "github_url": "https://github.com/patrick-lindemann/pi-extensions",
+    "npm_name": "@patrick-lindemann/pi-footer",
+    "description": "Customizable footer and status line for Pi: arrange built-in stats, git branch, context usage, model, and extension statuses across lines and columns with custom formats, colors, and priorities",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "extension",
+      "footer",
+      "statusline",
+      "status-line",
+      "status-bar",
+      "layout",
+      "tui",
+      "terminal",
+      "theme",
+      "colors",
+      "customizable",
+      "context",
+      "tokens",
+      "git-branch"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-10T15:46:38.073Z",
+    "npm_downloads_monthly": 440,
+    "npm_downloads_weekly": 440,
+    "npm_score_final": 17.29984,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

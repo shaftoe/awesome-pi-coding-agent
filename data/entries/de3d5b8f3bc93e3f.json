@@ -1,0 +1,27 @@
+{
+  "id": "@kienxuandaoit89/pi-session-id-header",
+  "name": "@kienxuandaoit89/pi-session-id-header",
+  "url": "https://www.npmjs.com/package/@kienxuandaoit89/pi-session-id-header",
+  "source": "npm-search",
+  "description": "Add the pi session id to outgoing provider request headers",
+  "metadata": {
+    "github_url": "https://github.com/kienxuandaoit89/my_pi_extensions",
+    "npm_name": "@kienxuandaoit89/pi-session-id-header",
+    "description": "Add the pi session id to outgoing provider request headers",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "session-id"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-03T12:55:31.750Z",
+    "npm_downloads_monthly": 425,
+    "npm_downloads_weekly": 425,
+    "npm_score_final": 17.189192,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

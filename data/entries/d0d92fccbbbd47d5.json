@@ -9,7 +9,7 @@
     "repo_full_name": "ahpio/ahpd",
     "description": "An open-source, plugin-driven AHP server with native Claude and pi agents, ACP agents (Codex, Copilot, Gemini), model gateway, tools and MCP servers, sandboxed computers and terminals, automations, conversational bots, and a web UI (ahpw). Users, permissions and usage tracking are built in. And @ahpd/sdk to build your own host or plugin.",
     "stars": 34,
-    "forks": 7,
+    "forks": 8,
     "open_issues": 3,
     "topics": [
       "agent-host-protocol",
@@ -29,9 +29,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-06T09:58:37Z",
-    "pushed_at": "2026-12-10T08:00:20Z",
+    "pushed_at": "2026-12-11T06:36:52Z",
     "updated_at": "2026-12-09T21:18:56Z",
-    "size": 44359,
+    "size": 44201,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },
