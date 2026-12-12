@@ -1,0 +1,33 @@
+{
+  "id": "psychobarge-pi-memory-forge",
+  "name": "psychobarge-pi-memory-forge",
+  "url": "https://github.com/psychobarge/pi-memory-forge",
+  "source": "github-search",
+  "description": "An extention to mimic claude code memory in pi",
+  "metadata": {
+    "github_url": "https://github.com/psychobarge/pi-memory-forge",
+    "repo_full_name": "psychobarge/pi-memory-forge",
+    "description": "An extention to mimic claude code memory in pi",
+    "stars": 6,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "llm-tools",
+      "memory",
+      "memory-management",
+      "pi",
+      "pi-agent",
+      "pi-coding-agent",
+      "pi-extension"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-07T11:40:11Z",
+    "pushed_at": "2026-12-07T12:30:31Z",
+    "updated_at": "2026-12-12T11:45:42Z",
+    "size": 70,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "extension"
+}

@@ -9,8 +9,8 @@
     "repo_full_name": "patimweb-agents/pi-email",
     "description": "IMAP/SMTP email client for the pi coding agent - read, search, send and triage.",
     "stars": 5,
-    "forks": 7,
-    "open_issues": 2,
+    "forks": 8,
+    "open_issues": 3,
     "topics": [
       "coding-agent",
       "email",

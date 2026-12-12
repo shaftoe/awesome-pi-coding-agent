@@ -1,0 +1,32 @@
+{
+  "id": "@ryan_nookpi/pi-skill-rigorous-engineering-ko",
+  "name": "@ryan_nookpi/pi-skill-rigorous-engineering-ko",
+  "url": "https://www.npmjs.com/package/@ryan_nookpi/pi-skill-rigorous-engineering-ko",
+  "source": "npm-search",
+  "description": "Pi skills for rigorous code work, Korean edition: 24 engineering principles plus playbooks for bug fixes, refactors, performance, design, and blast radius. Adapted from pstack.",
+  "metadata": {
+    "github_url": "https://github.com/Jonghakseo/pi-extension",
+    "npm_name": "@ryan_nookpi/pi-skill-rigorous-engineering-ko",
+    "description": "Pi skills for rigorous code work, Korean edition: 24 engineering principles plus playbooks for bug fixes, refactors, performance, design, and blast radius. Adapted from pstack.",
+    "keywords": [
+      "pi-package",
+      "pi-skill",
+      "engineering",
+      "principles",
+      "debugging",
+      "refactoring",
+      "performance",
+      "pstack"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-05T04:11:07.246Z",
+    "npm_downloads_monthly": 361,
+    "npm_downloads_weekly": 361,
+    "npm_score_final": 16.587904,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

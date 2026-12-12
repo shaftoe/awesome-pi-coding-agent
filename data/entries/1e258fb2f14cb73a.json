@@ -8,9 +8,9 @@
     "github_url": "https://github.com/RyderAsKing/PiChamber",
     "repo_full_name": "RyderAsKing/PiChamber",
     "description": "A Pi-native workspace for coding sessions on desktop. Run agent work. Keep control. Ship from anywhere. ",
-    "stars": 202,
+    "stars": 205,
     "forks": 23,
-    "open_issues": 4,
+    "open_issues": 5,
     "topics": [
       "opensource",
       "pi-agent",
@@ -22,7 +22,7 @@
     "archived": false,
     "created_at": "2026-08-10T15:52:29Z",
     "pushed_at": "2026-12-10T22:02:48Z",
-    "updated_at": "2026-12-11T09:15:23Z",
+    "updated_at": "2026-12-12T02:17:26Z",
     "size": 157634,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

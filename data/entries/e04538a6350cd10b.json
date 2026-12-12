@@ -8,7 +8,7 @@
     "github_url": "https://github.com/Jaxton07/percho",
     "repo_full_name": "Jaxton07/percho",
     "description": "Percho: Minimalist desktop GUI for the Pi coding agent — the same engine as the Pi CLI, in a clean visual interface. Multi-session chat, visual tool approvals, and custom themes.",
-    "stars": 563,
+    "stars": 565,
     "forks": 55,
     "open_issues": 20,
     "topics": [
@@ -25,9 +25,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-08-08T04:37:46Z",
-    "pushed_at": "2026-12-11T04:01:36Z",
-    "updated_at": "2026-12-10T15:01:44Z",
-    "size": 41989,
+    "pushed_at": "2026-12-12T10:30:59Z",
+    "updated_at": "2026-12-11T19:51:25Z",
+    "size": 42283,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-theme language:TypeScript"
   },

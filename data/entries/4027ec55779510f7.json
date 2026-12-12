@@ -1,0 +1,26 @@
+{
+  "id": "@celljs/ta-game-industry",
+  "name": "@celljs/ta-game-industry",
+  "url": "https://www.npmjs.com/package/@celljs/ta-game-industry",
+  "source": "npm-search",
+  "description": "A pi package for Ta: the game industry, one game made and run by one person with one assistant, from design through testing, publishing and marketing to live operations, with the odds of draws and campaigns worked out, words for players checked against th",
+  "metadata": {
+    "github_url": "https://github.com/cellbang/cell",
+    "npm_name": "@celljs/ta-game-industry",
+    "description": "A pi package for Ta: the game industry, one game made and run by one person with one assistant, from design through testing, publishing and marketing to live operations, with the odds of draws and campaigns worked out, words for players checked against th",
+    "keywords": [
+      "pi-package",
+      "ta-industry"
+    ],
+    "version": "4.65.0",
+    "published_at": "2026-12-12T07:54:56.401Z",
+    "npm_downloads_monthly": 377,
+    "npm_downloads_weekly": 377,
+    "npm_score_final": 16.691807,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

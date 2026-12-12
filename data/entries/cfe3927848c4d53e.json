@@ -10,7 +10,7 @@
     "description": " A non-linear AI agent workbench — session is a tree: branch anytime, and context follows the branch",
     "stars": 250,
     "forks": 23,
-    "open_issues": 11,
+    "open_issues": 9,
     "topics": [
       "ai-agent",
       "pi-agent",
@@ -19,9 +19,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-04T08:20:23Z",
-    "pushed_at": "2026-12-11T11:32:51Z",
+    "pushed_at": "2026-12-12T03:09:21Z",
     "updated_at": "2026-12-11T07:46:57Z",
-    "size": 18756,
+    "size": 18844,
     "license": "MPL-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

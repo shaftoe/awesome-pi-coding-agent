@@ -8,7 +8,7 @@
     "github_url": "https://github.com/linbei0/EcomGen",
     "repo_full_name": "linbei0/EcomGen",
     "description": "Local-first AI e-commerce image suite generator for individual sellers. Pi Agent storyboards, 25 templates + reusable suites, product-truth pixel protection, OpenAI-compatible & Gemini image providers, AI layering (PNG/PSD), review, edit, and ZIP export. Self-hosted.",
-    "stars": 278,
+    "stars": 279,
     "forks": 65,
     "open_issues": 0,
     "topics": [
@@ -37,7 +37,7 @@
     "archived": false,
     "created_at": "2026-08-17T18:03:32Z",
     "pushed_at": "2026-12-10T14:32:09Z",
-    "updated_at": "2026-12-11T10:06:42Z",
+    "updated_at": "2026-12-11T15:51:03Z",
     "size": 53009,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Web and X search for Pi through your GitHub Copilot subscription — no extra API keys.",
   "metadata": {
-    "github_url": "https://github.com/Marvae/pi-ghcp-search",
+    "github_url": "https://github.com/Marvae/pi-ghcp-extensions",
     "npm_name": "pi-ghcp-search",
     "description": "Web and X search for Pi through your GitHub Copilot subscription — no extra API keys.",
     "keywords": [
@@ -15,11 +15,11 @@
       "web-search",
       "x-search"
     ],
-    "version": "0.2.1",
-    "published_at": "2026-12-01T15:29:48.508Z",
-    "npm_downloads_monthly": 689,
-    "npm_downloads_weekly": 689,
-    "npm_score_final": 18.953968,
+    "version": "0.2.3",
+    "published_at": "2026-12-11T17:07:44.983Z",
+    "npm_downloads_monthly": 718,
+    "npm_downloads_weekly": 79,
+    "npm_score_final": 18.858604,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
