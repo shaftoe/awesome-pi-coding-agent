@@ -1,0 +1,14 @@
+{
+	"id": "orbi-best-ai-agent-for-coding",
+	"name": "Best AI agent for coding: test them on your own repo",
+	"url": "https://orbi.build/blog/best-ai-agent-for-coding/?ref=dir-awesome-pi-coding-agent",
+	"source": "manual",
+	"description": "A one-week trial of six coding agents (Claude Code, Cursor, Codex, GitHub Copilot, OpenCode, Orbi) on your own repo, plus a gh script that scores the trial from GitHub's issue and pull request records. Orbi is built on Pi; the writeup covers what to check before paying. Updated 2026-12-03.",
+	"metadata": {
+		"title": "Best AI agent for coding: test them on your own repo",
+		"name": "Best AI agent for coding: test them on your own repo",
+		"description": "Six agents sorted by what you hand over, a one-week trial on your own repo, and a gh script that scores it from GitHub's issue and pull request records. By the Orbi team (Orbi runs on Pi), updated 2026-12-03.",
+		"discovery_hint": "manual:orbi-build"
+	},
+	"category": "article"
+}
