@@ -1,0 +1,26 @@
+{
+  "id": "@celljs/ta-accounting",
+  "name": "@celljs/ta-accounting",
+  "url": "https://www.npmjs.com/package/@celljs/ta-accounting",
+  "source": "npm-search",
+  "description": "A pi package for Ta: accounting, one month of the books kept by one person with one assistant from the bank through the close and taxes to analysis and review, with entries, reconciliations, invoices and budgets checked by code, claims and requests to pay",
+  "metadata": {
+    "github_url": "https://github.com/cellbang/cell",
+    "npm_name": "@celljs/ta-accounting",
+    "description": "A pi package for Ta: accounting, one month of the books kept by one person with one assistant from the bank through the close and taxes to analysis and review, with entries, reconciliations, invoices and budgets checked by code, claims and requests to pay",
+    "keywords": [
+      "pi-package",
+      "ta-industry"
+    ],
+    "version": "4.65.0",
+    "published_at": "2026-12-12T07:55:47.569Z",
+    "npm_downloads_monthly": 462,
+    "npm_downloads_weekly": 462,
+    "npm_score_final": 17.204071,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

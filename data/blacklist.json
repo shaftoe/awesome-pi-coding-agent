@@ -75407,5 +75407,183 @@
 		"reason": "For Po framework, not Pi coding agent",
 		"blacklisted_at": "2026-12-11T12:25:24.525Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=t8J1VMR4Gbo",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.02Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@maheidem/pi-context-manager",
+		"reason": "industrial pi signal: \"pi system\"",
+		"blacklisted_at": "2026-12-12T12:28:04.063Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/hrdle/hrdle",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.101Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-coding-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=i55SPBgxnBk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.121Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=8KTamw17dEA",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.197Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@duanz/pi-d-usage",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-12T12:28:04.237Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=jQFIoi_oq0g",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-12T12:28:04.278Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=nrvnL50Y3vA",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.297Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=DsZLtGnrcSI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.347Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/spec-council",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.411Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-session",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.43Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/prikotov/pi-spellcheck",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-12T12:28:04.44Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=UkrnZDcgSTM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.455Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ZTw2Q87jkuU",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-12T12:28:04.654Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://github.com/cfstcyr/pi-instinct",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-12T12:28:04.773Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/Pinshuo-org/pinshuo-rime-themes",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-12T12:28:04.795Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@victoria-rb/pi-nu",
+		"reason": "Duplicate of nu-pi: same GitHub repo victoria-riley-barnett/pi-nu, same version and description; kept nu-pi",
+		"blacklisted_at": "2026-12-12T12:32:39.931Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://pi.dev/packages/pi-themes?page=32",
+		"reason": "Duplicate of existing pi-themes package entry (same BRAVE_pi.dev_pi-themes id/package page)",
+		"blacklisted_at": "2026-12-12T12:32:40.213Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://awesome-pi.site/extensions/",
+		"reason": "Mismatched description (Ta extensions text does not match URL/title); listing page duplicating this awesome list",
+		"blacklisted_at": "2026-12-12T12:32:40.462Z",
+		"source": "manual"
 	}
 ]

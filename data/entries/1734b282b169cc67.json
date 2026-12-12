@@ -8,7 +8,7 @@
     "github_url": "https://github.com/yixin2021/pi-desktop",
     "repo_full_name": "yixin2021/pi-desktop",
     "description": "A macOS desktop harness for the pi coding agent with mobile browser access, tool approvals, file diffs, and session history.",
-    "stars": 6,
+    "stars": 7,
     "forks": 1,
     "open_issues": 0,
     "topics": [
@@ -28,9 +28,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-11-29T16:16:41Z",
-    "pushed_at": "2026-12-10T14:26:40Z",
-    "updated_at": "2026-12-10T07:55:09Z",
-    "size": 13487,
+    "pushed_at": "2026-12-12T08:52:12Z",
+    "updated_at": "2026-12-12T03:37:00Z",
+    "size": 13768,
     "license": null,
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

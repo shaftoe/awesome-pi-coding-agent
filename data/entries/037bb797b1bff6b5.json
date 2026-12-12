@@ -1,0 +1,26 @@
+{
+  "id": "@celljs/ta-aivideo",
+  "name": "@celljs/ta-aivideo",
+  "url": "https://www.npmjs.com/package/@celljs/ta-aivideo",
+  "source": "npm-search",
+  "description": "A pi package for Ta: AI short video (AI dramas, animated series, ads), one piece from script to launch with one assistant, shot lists and take ledgers worked out by code, characters kept for consistency, and a launch check of filing, AI labels and rights",
+  "metadata": {
+    "github_url": "https://github.com/cellbang/cell",
+    "npm_name": "@celljs/ta-aivideo",
+    "description": "A pi package for Ta: AI short video (AI dramas, animated series, ads), one piece from script to launch with one assistant, shot lists and take ledgers worked out by code, characters kept for consistency, and a launch check of filing, AI labels and rights",
+    "keywords": [
+      "pi-package",
+      "ta-industry"
+    ],
+    "version": "4.65.0",
+    "published_at": "2026-12-12T07:56:22.553Z",
+    "npm_downloads_monthly": 379,
+    "npm_downloads_weekly": 379,
+    "npm_score_final": 16.581568,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

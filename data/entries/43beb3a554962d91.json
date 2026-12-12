@@ -3,11 +3,11 @@
   "name": "@roddcode/pi-antigravity-native",
   "url": "https://www.npmjs.com/package/@roddcode/pi-antigravity-native",
   "source": "npm-search",
-  "description": "Google Antigravity ACP bridge for Pi Coding Agent and Gentle Shell. Gemini & Claude, native tools, streaming thinking, and live quota tracking.",
+  "description": "Google Antigravity ACP bridge for Pi Coding Agent and Gentle Shell. Gemini and Claude with native tool calls, streaming thinking, and subscription quota visibility.",
   "metadata": {
     "github_url": "https://github.com/roddcode/pi-antigravity-native",
     "npm_name": "@roddcode/pi-antigravity-native",
-    "description": "Google Antigravity ACP bridge for Pi Coding Agent and Gentle Shell. Gemini & Claude, native tools, streaming thinking, and live quota tracking.",
+    "description": "Google Antigravity ACP bridge for Pi Coding Agent and Gentle Shell. Gemini and Claude with native tool calls, streaming thinking, and subscription quota visibility.",
     "keywords": [
       "pi-package",
       "pi-extension",
@@ -19,20 +19,22 @@
       "acp",
       "agent-client-protocol",
       "gentle-shell",
+      "gentle-shell-package",
+      "gentle-shell-desktop",
       "gentle-pi",
       "gemini",
       "claude",
       "ai-agents"
     ],
-    "version": "0.1.1",
-    "published_at": "2026-12-09T20:22:58.596Z",
-    "npm_downloads_monthly": 217,
-    "npm_downloads_weekly": 217,
-    "npm_score_final": 19.610558,
+    "version": "0.2.0",
+    "published_at": "2026-12-12T05:12:54.600Z",
+    "npm_downloads_monthly": 445,
+    "npm_downloads_weekly": 445,
+    "npm_score_final": 17.365261,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "discovery_hint": "npm:keywords:pi-coding-agent"
+    "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
 }

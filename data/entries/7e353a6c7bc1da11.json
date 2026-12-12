@@ -10,7 +10,7 @@
     "description": "Small observability and context management extensions for the Pi coding agent",
     "stars": 67,
     "forks": 14,
-    "open_issues": 4,
+    "open_issues": 5,
     "topics": [
       "context-management",
       "context-window",
@@ -21,9 +21,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-06-02T15:26:51Z",
-    "pushed_at": "2026-11-04T04:15:00Z",
+    "pushed_at": "2026-12-12T11:36:25Z",
     "updated_at": "2026-11-12T12:45:35Z",
-    "size": 11859,
+    "size": 11572,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

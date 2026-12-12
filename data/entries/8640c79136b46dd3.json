@@ -1,0 +1,41 @@
+{
+  "id": "seeyaSisyphus-cyberslots",
+  "name": "seeyaSisyphus-cyberslots",
+  "url": "https://github.com/seeyaSisyphus/cyberslots",
+  "source": "github-search",
+  "description": "CyberSlots — a multi-engine desktop AI agent client for Codex, Claude Code, Kimi Code, opencode, Oh My Pi, Pi, DSH, and Antigravity.",
+  "metadata": {
+    "github_url": "https://github.com/seeyaSisyphus/cyberslots",
+    "repo_full_name": "seeyaSisyphus/cyberslots",
+    "description": "CyberSlots — a multi-engine desktop AI agent client for Codex, Claude Code, Kimi Code, opencode, Oh My Pi, Pi, DSH, and Antigravity.",
+    "stars": 5,
+    "forks": 1,
+    "open_issues": 0,
+    "topics": [
+      "ai-agent",
+      "ai-coding-assistant",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "deepseek-harness",
+      "developer-tools",
+      "dsh",
+      "electron",
+      "kimi-code",
+      "llm",
+      "multi-engine",
+      "oh-my-pi",
+      "opencode",
+      "pi"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-02T12:41:49Z",
+    "pushed_at": "2026-12-10T23:49:32Z",
+    "updated_at": "2026-12-12T08:35:01Z",
+    "size": 876994,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "misc"
+}

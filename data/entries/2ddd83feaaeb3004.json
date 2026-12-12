@@ -10,7 +10,7 @@
     "description": "Modern modular TUI package for Pi: transcript cards, sticky prompt, outline rail, compact tool calls, ask_user_question, Plan Studio, and blue themes",
     "stars": 0,
     "forks": 0,
-    "open_issues": 12,
+    "open_issues": 13,
     "topics": [],
     "language": "TypeScript",
     "archived": false,

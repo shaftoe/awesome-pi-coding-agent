@@ -8,7 +8,7 @@
     "github_url": "https://github.com/gemron/Termexo",
     "repo_full_name": "gemron/Termexo",
     "description": "Local-first workbench for Claude Code, Codex, OpenCode, Pi Agent, Grok Build and Antigravity on Windows, macOS and Linux. Control terminals through MCP, resume native sessions, preview files and reconnect from your phone.",
-    "stars": 127,
+    "stars": 128,
     "forks": 13,
     "open_issues": 1,
     "topics": [
@@ -36,9 +36,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-07-24T17:25:25Z",
-    "pushed_at": "2026-12-07T09:52:59Z",
-    "updated_at": "2026-12-09T09:18:25Z",
-    "size": 88247,
+    "pushed_at": "2026-12-12T00:49:59Z",
+    "updated_at": "2026-12-11T19:20:15Z",
+    "size": 91828,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

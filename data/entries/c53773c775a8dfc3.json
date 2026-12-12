@@ -1,0 +1,31 @@
+{
+  "id": "routed-pi",
+  "name": "routed-pi",
+  "url": "https://www.npmjs.com/package/routed-pi",
+  "source": "npm-search",
+  "description": "A model router extension for the Pi coding agent: two decision engines behind one interface, a policy a non-engineer can read, every model switch priced before it happens, one JSONL record per decision, one command to turn it all off.",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "routed-pi",
+    "description": "A model router extension for the Pi coding agent: two decision engines behind one interface, a policy a non-engineer can read, every model switch priced before it happens, one JSONL record per decision, one command to turn it all off.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "extension",
+      "model-router",
+      "llm",
+      "cost"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-11T20:42:42.780Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

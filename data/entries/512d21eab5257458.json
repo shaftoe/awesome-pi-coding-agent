@@ -1,0 +1,29 @@
+{
+  "id": "pi-cost-control",
+  "name": "pi-cost-control",
+  "url": "https://www.npmjs.com/package/pi-cost-control",
+  "source": "npm-search",
+  "description": "Pi extension that throttles LLM provider requests to evenly consume a configured usage limit",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "pi-cost-control",
+    "description": "Pi extension that throttles LLM provider requests to evenly consume a configured usage limit",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "rate-limit",
+      "throttling",
+      "cost-control"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-04T19:08:40.092Z",
+    "npm_downloads_monthly": 357,
+    "npm_downloads_weekly": 357,
+    "npm_score_final": 16.974722,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

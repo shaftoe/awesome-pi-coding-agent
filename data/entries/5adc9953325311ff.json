@@ -1,0 +1,36 @@
+{
+  "id": "@orbit-labs-ai/pi-rich-content",
+  "name": "@orbit-labs-ai/pi-rich-content",
+  "url": "https://www.npmjs.com/package/@orbit-labs-ai/pi-rich-content",
+  "source": "npm-search",
+  "description": "Rich Content for Pi: rich rendering of Markdown, LaTeX, HTML, Mermaid and images, copy-friendly code and tables, and [Image #N] / [PDF #N] attachments with smart image compression — with per-feature settings, in-place upgrades and a clean uninstall.",
+  "metadata": {
+    "github_url": "https://github.com/Orbit-Labs-AI/Orbit-Tools",
+    "npm_name": "@orbit-labs-ai/pi-rich-content",
+    "description": "Rich Content for Pi: rich rendering of Markdown, LaTeX, HTML, Mermaid and images, copy-friendly code and tables, and [Image #N] / [PDF #N] attachments with smart image compression — with per-feature settings, in-place upgrades and a clean uninstall.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "orbit-tools",
+      "markdown",
+      "latex",
+      "html",
+      "mermaid",
+      "attachments",
+      "image-paste",
+      "image-compression",
+      "terminal"
+    ],
+    "version": "0.0.23",
+    "published_at": "2026-12-11T16:09:19.814Z",
+    "npm_downloads_monthly": 704,
+    "npm_downloads_weekly": 704,
+    "npm_score_final": 18.709406,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

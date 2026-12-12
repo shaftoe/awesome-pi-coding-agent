@@ -1,0 +1,26 @@
+{
+  "id": "@celljs/ta-software",
+  "name": "@celljs/ta-software",
+  "url": "https://www.npmjs.com/package/@celljs/ta-software",
+  "source": "npm-search",
+  "description": "A pi package for Ta: software, one thing made by one person with one assistant, from requirements through build, test and shipping to looking back, with test coverage, incident timings and delivery metrics worked out, requirements checked for what cannot",
+  "metadata": {
+    "github_url": "https://github.com/cellbang/cell",
+    "npm_name": "@celljs/ta-software",
+    "description": "A pi package for Ta: software, one thing made by one person with one assistant, from requirements through build, test and shipping to looking back, with test coverage, incident timings and delivery metrics worked out, requirements checked for what cannot ",
+    "keywords": [
+      "pi-package",
+      "ta-industry"
+    ],
+    "version": "4.65.0",
+    "published_at": "2026-12-12T07:54:43.057Z",
+    "npm_downloads_monthly": 389,
+    "npm_downloads_weekly": 389,
+    "npm_score_final": 16.791018,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

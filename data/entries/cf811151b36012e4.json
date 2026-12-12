@@ -1,0 +1,33 @@
+{
+  "id": "@jack-yang/magpie-portkey-azure",
+  "name": "@jack-yang/magpie-portkey-azure",
+  "url": "https://www.npmjs.com/package/@jack-yang/magpie-portkey-azure",
+  "source": "npm-search",
+  "description": "Portkey Azure OpenAI provider for Magpie and pi: the Responses API through Portkey's passthrough route to Azure's v1 API, with tools, vision, reasoning summaries, encrypted reasoning replay and prompt caching. Built on @ai-sdk/azure.",
+  "metadata": {
+    "github_url": "https://github.com/yangwudong/magpie-portkey-azure",
+    "npm_name": "@jack-yang/magpie-portkey-azure",
+    "description": "Portkey Azure OpenAI provider for Magpie and pi: the Responses API through Portkey's passthrough route to Azure's v1 API, with tools, vision, reasoning summaries, encrypted reasoning replay and prompt caching. Built on @ai-sdk/azure.",
+    "keywords": [
+      "pi-package",
+      "magpie-plugin",
+      "provider",
+      "magpie",
+      "portkey",
+      "azure",
+      "azure-openai",
+      "openai",
+      "responses-api"
+    ],
+    "version": "1.0.0",
+    "published_at": "2026-12-04T14:03:55.063Z",
+    "npm_downloads_monthly": 404,
+    "npm_downloads_weekly": 404,
+    "npm_score_final": 17.056423,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

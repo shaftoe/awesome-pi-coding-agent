@@ -10,7 +10,7 @@
     "description": "Open-source desktop GUI for the pi coding agent — AI chat, agent-driven kanban, git branch graph, Monaco editor and terminal in one native Windows and Linux app. WSL support, MCP, Telegram notifications, remote access from a phone.",
     "stars": 14,
     "forks": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "topics": [
       "ade",
       "ai-agent",

@@ -1,0 +1,30 @@
+{
+  "id": "@ethanthoma/pi-tools",
+  "name": "@ethanthoma/pi-tools",
+  "url": "https://www.npmjs.com/package/@ethanthoma/pi-tools",
+  "source": "npm-search",
+  "description": "Fast native Rust file, discovery, monitor, and CDP browser tools for the Pi coding agent.",
+  "metadata": {
+    "github_url": "https://github.com/ethanthoma/pi-tools",
+    "npm_name": "@ethanthoma/pi-tools",
+    "description": "Fast native Rust file, discovery, monitor, and CDP browser tools for the Pi coding agent.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "rust",
+      "cdp",
+      "browser",
+      "monitor"
+    ],
+    "version": "0.1.7",
+    "published_at": "2026-12-12T01:40:21.186Z",
+    "npm_downloads_monthly": 1115,
+    "npm_downloads_weekly": 1115,
+    "npm_score_final": 20.131977,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

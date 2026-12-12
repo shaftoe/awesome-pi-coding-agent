@@ -11,10 +11,10 @@
     "channel": "No place like localhost",
     "published_at": "2026-08-31T14:24:28Z",
     "thumbnail": "https://i.ytimg.com/vi/ve4J5NtI3mQ/hqdefault.jpg",
-    "views": 57169,
+    "views": 57220,
     "likes": 1046,
     "comments": 138,
-    "discovery_hint": "youtube:pi-coding-agent"
+    "discovery_hint": "youtube:pi-agent"
   },
   "category": "video"
 }
