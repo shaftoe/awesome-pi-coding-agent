@@ -1,0 +1,32 @@
+{
+  "id": "@hermes-labs/lintlang-pi",
+  "name": "@hermes-labs/lintlang-pi",
+  "url": "https://www.npmjs.com/package/@hermes-labs/lintlang-pi",
+  "source": "npm-search",
+  "description": "Lint agent instructions, SKILL.md, AGENTS.md, system prompts and tool descriptions in Pi. LintLang flags ambiguous tools and missing constraints locally without model calls.",
+  "metadata": {
+    "github_url": "https://github.com/hermes-labs-ai/lintlang",
+    "npm_name": "@hermes-labs/lintlang-pi",
+    "description": "Lint agent instructions, SKILL.md, AGENTS.md, system prompts and tool descriptions in Pi. LintLang flags ambiguous tools and missing constraints locally without model calls.",
+    "keywords": [
+      "pi-package",
+      "agent-skills",
+      "linter",
+      "static-analysis",
+      "prompt-linting",
+      "agent-instructions",
+      "tool-descriptions"
+    ],
+    "version": "0.9.0",
+    "pi_declares_extension": true,
+    "published_at": "2026-12-12T08:16:39.830Z",
+    "npm_downloads_monthly": null,
+    "npm_downloads_weekly": null,
+    "npm_score_final": null,
+    "npm_score_popularity": null,
+    "npm_score_quality": null,
+    "npm_score_maintenance": null,
+    "discovery_hint": "npm:add-url"
+  },
+  "category": "extension"
+}

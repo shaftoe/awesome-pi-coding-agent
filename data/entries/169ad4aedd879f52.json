@@ -1,0 +1,29 @@
+{
+  "id": "@hermes-labs/little-canary-pi",
+  "name": "@hermes-labs/little-canary-pi",
+  "url": "https://www.npmjs.com/package/@hermes-labs/little-canary-pi",
+  "source": "npm-search",
+  "description": "Screen Pi user input with a local Little Canary service",
+  "metadata": {
+    "github_url": "https://github.com/hermes-labs-ai/little-canary",
+    "npm_name": "@hermes-labs/little-canary-pi",
+    "description": "Screen Pi user input with a local Little Canary service",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "prompt-injection",
+      "agent-security"
+    ],
+    "version": "0.5.1",
+    "pi_declares_extension": true,
+    "published_at": "2026-12-12T08:16:39.779Z",
+    "npm_downloads_monthly": null,
+    "npm_downloads_weekly": null,
+    "npm_score_final": null,
+    "npm_score_popularity": null,
+    "npm_score_quality": null,
+    "npm_score_maintenance": null,
+    "discovery_hint": "npm:add-url"
+  },
+  "category": "extension"
+}
