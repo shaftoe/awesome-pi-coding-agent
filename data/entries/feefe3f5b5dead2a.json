@@ -1,0 +1,30 @@
+{
+  "id": "@hermes-labs/supersearch-pi",
+  "name": "@hermes-labs/supersearch-pi",
+  "url": "https://www.npmjs.com/package/@hermes-labs/supersearch-pi",
+  "source": "npm-search",
+  "description": "Public metasearch for source discovery. Search one query or several angles under a shared deadline with hermes-supersearch 0.13.0.",
+  "metadata": {
+    "github_url": "https://github.com/hermes-labs-ai/supersearch",
+    "npm_name": "@hermes-labs/supersearch-pi",
+    "description": "Public metasearch for source discovery. Search one query or several angles under a shared deadline with hermes-supersearch 0.13.0.",
+    "keywords": [
+      "pi-package",
+      "agent-skills",
+      "search",
+      "evidence",
+      "provenance"
+    ],
+    "version": "0.13.0",
+    "pi_declares_extension": true,
+    "published_at": "2026-12-12T07:29:44.110Z",
+    "npm_downloads_monthly": null,
+    "npm_downloads_weekly": null,
+    "npm_score_final": null,
+    "npm_score_popularity": null,
+    "npm_score_quality": null,
+    "npm_score_maintenance": null,
+    "discovery_hint": "npm:add-url"
+  },
+  "category": "extension"
+}
