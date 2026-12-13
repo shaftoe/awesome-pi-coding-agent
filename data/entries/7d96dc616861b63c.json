@@ -1,0 +1,30 @@
+{
+  "id": "pi-chat-view",
+  "name": "pi-chat-view",
+  "url": "https://www.npmjs.com/package/pi-chat-view",
+  "source": "npm-search",
+  "description": "A chat view for Pi: toggle Chat ⇄ Terminal with alt+c. Fits Gentle Shell too.",
+  "metadata": {
+    "github_url": "https://github.com/JonathanTrujilloR/pi-chat-view",
+    "npm_name": "pi-chat-view",
+    "description": "A chat view for Pi: toggle Chat ⇄ Terminal with alt+c. Fits Gentle Shell too.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "gentle-shell",
+      "chat",
+      "tui"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-06T02:24:08.572Z",
+    "npm_downloads_monthly": 659,
+    "npm_downloads_weekly": 659,
+    "npm_score_final": 18.707212,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

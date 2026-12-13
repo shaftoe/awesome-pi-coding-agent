@@ -1,0 +1,28 @@
+{
+  "id": "pi-web-subagent",
+  "name": "pi-web-subagent",
+  "url": "https://www.npmjs.com/package/pi-web-subagent",
+  "source": "npm-search",
+  "description": "Subagent extension for Pi: delegate tasks to specialized agents with isolated context windows. Works in the Pi TUI and in pi-web sessions.",
+  "metadata": {
+    "github_url": "https://github.com/kairibu/pi-web-subagent",
+    "npm_name": "pi-web-subagent",
+    "description": "Subagent extension for Pi: delegate tasks to specialized agents with isolated context windows. Works in the Pi TUI and in pi-web sessions.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-web",
+      "subagent"
+    ],
+    "version": "1.0.0",
+    "published_at": "2026-12-05T16:37:44.983Z",
+    "npm_downloads_monthly": 378,
+    "npm_downloads_weekly": 378,
+    "npm_score_final": 16.921896,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

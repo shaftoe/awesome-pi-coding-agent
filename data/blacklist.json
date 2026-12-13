@@ -75585,5 +75585,165 @@
 		"reason": "Mismatched description (Ta extensions text does not match URL/title); listing page duplicating this awesome list",
 		"blacklisted_at": "2026-12-12T12:32:40.462Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=Qh-CQO_oSy8",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.298Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=x_NDNDsKc3Y",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.317Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=U7TyFrcUfpc",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-13T10:17:12.333Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-routine",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.422Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=cQZ3BYuKaG4",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.434Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=1XqtM10wq1Y",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.445Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@pureliterature/manage-context-omp",
+		"reason": "non-compatible fork signal: \"oh-my-pi\"",
+		"blacklisted_at": "2026-12-13T10:17:12.476Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/carbonhq-labs/ade",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.533Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-coding-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=S9fm13PSirg",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-13T10:17:12.611Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=qJPwsiE4XJ0",
+		"reason": "non-english language (german)",
+		"blacklisted_at": "2026-12-13T10:17:12.711Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=hb8218cewvU",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.825Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=PB_STZnTxdI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.846Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=DNLzzrVaOsM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.913Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=G1AeE79TXWg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.945Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=wo7ao8woM2M",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-13T10:17:12.991Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@luxp/pi-lu",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-13T10:17:13.012Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
 	}
 ]

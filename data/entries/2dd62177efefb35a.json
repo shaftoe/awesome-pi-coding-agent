@@ -9,7 +9,7 @@
     "repo_full_name": "RielJ/pi-image-preview",
     "description": "Inline image previews for the Pi coding agent, rendered with the kitty graphics protocol, with tmux support.",
     "stars": 5,
-    "forks": 8,
+    "forks": 9,
     "open_issues": 0,
     "topics": [
       "ai-agents",

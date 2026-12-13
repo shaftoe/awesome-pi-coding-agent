@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "The checks and the gate of the agent harnesses: hk gate, hk ste.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/eskwisit/harness-kit",
     "npm_name": "@eskwisit/gate",
     "description": "The checks and the gate of the agent harnesses: hk gate, hk ste.",
@@ -17,11 +18,10 @@
     "published_at": "2026-12-12T08:24:29.448Z",
     "npm_downloads_monthly": 5244,
     "npm_downloads_weekly": 5244,
-    "npm_score_final": 25.105707,
+    "npm_score_final": 24.878284,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
