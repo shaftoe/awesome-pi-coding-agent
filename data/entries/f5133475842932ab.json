@@ -9,7 +9,7 @@
     "repo_full_name": "RimuruW/pi-hashline-edit",
     "description": "A pi-coding-agent extension that replaces the built-in tools with a hash-anchored line-editing workflow.",
     "stars": 164,
-    "forks": 20,
+    "forks": 22,
     "open_issues": 3,
     "topics": [],
     "language": "TypeScript",

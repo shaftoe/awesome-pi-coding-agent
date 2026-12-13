@@ -1,0 +1,39 @@
+{
+  "id": "@patrick-lindemann/pi-session-name",
+  "name": "@patrick-lindemann/pi-session-name",
+  "url": "https://www.npmjs.com/package/@patrick-lindemann/pi-session-name",
+  "source": "npm-search",
+  "description": "Automatically name Pi sessions from the first prompt in the background using a fast model, with /auto-name, auto-rename, and heuristic fallback",
+  "metadata": {
+    "github_url": "https://github.com/patrick-lindemann/pi-extensions",
+    "npm_name": "@patrick-lindemann/pi-session-name",
+    "description": "Automatically name Pi sessions from the first prompt in the background using a fast model, with /auto-name, auto-rename, and heuristic fallback",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "extension",
+      "session",
+      "session-name",
+      "session-title",
+      "auto-name",
+      "auto-title",
+      "auto-rename",
+      "title",
+      "naming",
+      "rename",
+      "terminal-title",
+      "footer"
+    ],
+    "version": "0.3.0",
+    "published_at": "2026-12-12T15:44:22.634Z",
+    "npm_downloads_monthly": 371,
+    "npm_downloads_weekly": 371,
+    "npm_score_final": 16.422161,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

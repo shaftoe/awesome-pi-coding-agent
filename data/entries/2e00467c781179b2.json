@@ -1,0 +1,27 @@
+{
+  "id": "@sference/pi",
+  "name": "@sference/pi",
+  "url": "https://www.npmjs.com/package/@sference/pi",
+  "source": "npm-search",
+  "description": "sference provider for pi: live /v1/models catalog (chat and decision models), SSO login, queue-wait tuning, flex/priority tiers and off-peak cost accounting. Published in lockstep with the sference CLI, which pins this package on `sference launch pi`.",
+  "metadata": {
+    "github_url": "https://github.com/s-ference/sference",
+    "npm_name": "@sference/pi",
+    "description": "sference provider for pi: live /v1/models catalog (chat and decision models), SSO login, queue-wait tuning, flex/priority tiers and off-peak cost accounting. Published in lockstep with the sference CLI, which pins this package on `sference launch pi`.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "sference"
+    ],
+    "version": "0.10.0",
+    "published_at": "2026-12-05T19:05:29.837Z",
+    "npm_downloads_monthly": 591,
+    "npm_downloads_weekly": 591,
+    "npm_score_final": 18.357103,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
