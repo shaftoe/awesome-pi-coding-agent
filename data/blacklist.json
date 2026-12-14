@@ -75745,5 +75745,75 @@
 			"sourceName": "npm",
 			"query": "npm:keywords:pi-package"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=9mIlsJY34BM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-14T10:46:39.928Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-ete-variables",
+		"reason": "industrial pi signal: \"pi system\"",
+		"blacklisted_at": "2026-12-14T10:46:40.018Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=MCLqbG1QVuY",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-14T10:46:40.046Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Vs3sHKurgzg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-14T10:46:40.152Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=hJJJmQojcLM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-14T10:46:40.165Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://github.com/seymores/pi-omlx-models",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-14T10:46:40.204Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ywgbziN9rFk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-14T10:46:40.306Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
 	}
 ]

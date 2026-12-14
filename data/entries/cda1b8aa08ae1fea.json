@@ -3,11 +3,11 @@
   "name": "takkoury-pi-bar",
   "url": "https://github.com/takkoury/pi-bar",
   "source": "github-search",
-  "description": "A clean, adaptive two-line status bar for pi, showing Git status, model and thinking level, context usage, token costs, and task progress.",
+  "description": "An adaptive two-line footer for Pi, plus keyboard shortcuts for Codex Fast, Persistent, and editing your last prompt.",
   "metadata": {
     "github_url": "https://github.com/takkoury/pi-bar",
     "repo_full_name": "takkoury/pi-bar",
-    "description": "A clean, adaptive two-line status bar for pi, showing Git status, model and thinking level, context usage, token costs, and task progress.",
+    "description": "An adaptive two-line footer for Pi, plus keyboard shortcuts for Codex Fast, Persistent, and editing your last prompt.",
     "stars": 3,
     "forks": 0,
     "open_issues": 0,
@@ -22,7 +22,7 @@
     "archived": false,
     "created_at": "2026-11-13T20:40:12Z",
     "pushed_at": "2026-12-12T18:33:59Z",
-    "updated_at": "2026-12-12T22:46:48Z",
+    "updated_at": "2026-12-13T15:52:30Z",
     "size": 225,
     "license": null,
     "discovery_hint": "github-repo:pi-package language:TypeScript"

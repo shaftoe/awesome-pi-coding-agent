@@ -1,0 +1,38 @@
+{
+  "id": "@aiti-ai/pi-cmd-log",
+  "name": "@aiti-ai/pi-cmd-log",
+  "url": "https://www.npmjs.com/package/@aiti-ai/pi-cmd-log",
+  "source": "npm-search",
+  "description": "Keep the full output of bash tool calls: tee-capture the stream behind `| tail` / `| head`, persist pi's truncated-output temp files, index them per session, and list them back with the cmd_log_list tool. Consumed by the aiti-cmd-log viewer. A pi package.",
+  "metadata": {
+    "github_url": "https://github.com/aiti-ai/aiti-ai",
+    "npm_name": "@aiti-ai/pi-cmd-log",
+    "description": "Keep the full output of bash tool calls: tee-capture the stream behind `| tail` / `| head`, persist pi's truncated-output temp files, index them per session, and list them back with the cmd_log_list tool. Consumed by the aiti-cmd-log viewer. A pi package.",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "command-log",
+      "full-output",
+      "bash",
+      "logs",
+      "tail",
+      "head",
+      "tee",
+      "truncation",
+      "cmd-log-read",
+      "debugging"
+    ],
+    "version": "0.1.11",
+    "published_at": "2026-12-13T19:44:03.717Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

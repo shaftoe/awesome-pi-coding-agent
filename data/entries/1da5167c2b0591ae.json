@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_honeyhive.ai_pi-coding-agent",
+  "name": "Pi coding agent | HoneyHive",
+  "url": "https://www.honeyhive.ai/learn/pi-coding-agent",
+  "source": "brave-web-search",
+  "description": "Pi is a minimal, MIT-licensed terminal coding agent. A terminal coding agent that its repo calls a minimal, extensible agent harness.",
+  "metadata": {
+    "title": "Pi coding agent | HoneyHive",
+    "name": "Pi coding agent | HoneyHive",
+    "description": "Pi is a minimal, MIT-licensed terminal coding agent. A terminal coding agent that its repo calls a minimal, extensible agent harness.",
+    "published_at": "2026-12-12T02:43:04",
+    "source_site": "HoneyHive",
+    "source_url": "https://www.honeyhive.ai/learn/pi-coding-agent",
+    "discovery_hint": "brave:pi-coding-agent"
+  },
+  "category": "article"
+}

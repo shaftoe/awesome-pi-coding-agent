@@ -1,0 +1,30 @@
+{
+  "id": "@max-sixty/sparkjoy",
+  "name": "@max-sixty/sparkjoy",
+  "url": "https://www.npmjs.com/package/@max-sixty/sparkjoy",
+  "source": "npm-search",
+  "description": "Lets Claude decide when to compact. Works with Claude Code, Pi, and Pi Durable.",
+  "metadata": {
+    "github_url": "https://github.com/max-sixty/sparkjoy",
+    "npm_name": "@max-sixty/sparkjoy",
+    "description": "Lets Claude decide when to compact. Works with Claude Code, Pi, and Pi Durable.",
+    "keywords": [
+      "compaction",
+      "context",
+      "cost",
+      "pi-package",
+      "prompt-cache"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-07T00:14:20.523Z",
+    "npm_downloads_monthly": 500,
+    "npm_downloads_weekly": 500,
+    "npm_score_final": 17.186058,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

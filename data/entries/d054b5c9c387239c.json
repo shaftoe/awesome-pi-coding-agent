@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "🐑 No-fuss herdr native subagent orchestration 🐑 (Pi + OpenCode)",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/MikkelKappelPersson/shepherd",
     "npm_name": "@luminascale/shepherd",
     "description": "🐑 No-fuss herdr native subagent orchestration 🐑 (Pi + OpenCode)",
@@ -26,14 +25,15 @@
       "artifacts",
       "fieldnotes"
     ],
-    "version": "0.7.0",
-    "published_at": "2026-12-09T12:28:38.357Z",
-    "npm_downloads_monthly": 1027,
-    "npm_downloads_weekly": 60,
-    "npm_score_final": 19.82184,
+    "version": "0.7.1",
+    "published_at": "2026-12-13T11:38:56.899Z",
+    "npm_downloads_monthly": 1268,
+    "npm_downloads_weekly": 256,
+    "npm_score_final": 20.30281,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

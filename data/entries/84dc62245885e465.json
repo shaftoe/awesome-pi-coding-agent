@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "T3 Code visual workflow recipes for mu (status, triage, split/fork, join review, landing)",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/mu-crew/mural",
     "npm_name": "@mu-crew/mural",
     "description": "T3 Code visual workflow recipes for mu (status, triage, split/fork, join review, landing)",
@@ -19,11 +20,10 @@
     "published_at": "2026-12-12T15:11:17.115Z",
     "npm_downloads_monthly": 690,
     "npm_downloads_weekly": 423,
-    "npm_score_final": 18.363281,
+    "npm_score_final": 18.184433,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
