@@ -1,0 +1,31 @@
+{
+  "id": "pi-context-logbook",
+  "name": "pi-context-logbook",
+  "url": "https://www.npmjs.com/package/pi-context-logbook",
+  "source": "npm-search",
+  "description": "Context compaction for Pi: a model of your choice (a cheap one works fine) writes append-only notes in the background, the prompt cache stays warm, and originals stay retrievable with recall.",
+  "metadata": {
+    "github_url": "https://github.com/kunkun9527/pi-context-logbook",
+    "npm_name": "pi-context-logbook",
+    "description": "Context compaction for Pi: a model of your choice (a cheap one works fine) writes append-only notes in the background, the prompt cache stays warm, and originals stay retrievable with recall.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "context",
+      "compaction",
+      "prompt-cache",
+      "llm"
+    ],
+    "version": "0.3.0",
+    "published_at": "2026-12-13T23:01:06.440Z",
+    "npm_downloads_monthly": 678,
+    "npm_downloads_weekly": 678,
+    "npm_score_final": 18.293114,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

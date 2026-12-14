@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "GSD Core is a meta-prompting, context engineering, and spec-driven development system for AI coding agents.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/open-gsd/gsd-core",
     "npm_name": "@opengsd/gsd-core",
     "description": "GSD Core is a meta-prompting, context engineering, and spec-driven development system for AI coding agents.",
@@ -21,13 +22,12 @@
     ],
     "version": "1.25.0",
     "published_at": "2026-12-12T15:12:25.416Z",
-    "npm_downloads_monthly": 101183,
-    "npm_downloads_weekly": 21747,
-    "npm_score_final": 34.932358,
+    "npm_downloads_monthly": 102828,
+    "npm_downloads_weekly": 23545,
+    "npm_score_final": 34.427494,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

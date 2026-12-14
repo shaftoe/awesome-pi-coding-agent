@@ -9,7 +9,7 @@
     "repo_full_name": "telagod/pi-agent-colony",
     "description": "Agent Colony for Pi — bootstrap and package distribution for a multi-agent Pi plugin for complex coding tasks.",
     "stars": 69,
-    "forks": 8,
+    "forks": 7,
     "open_issues": 1,
     "topics": [],
     "language": "TypeScript",

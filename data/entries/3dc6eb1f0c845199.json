@@ -8,7 +8,7 @@
     "github_url": "https://github.com/beautifulrem/pi-sakura-cyberdeck",
     "repo_full_name": "beautifulrem/pi-sakura-cyberdeck",
     "description": "Lightweight Anime Sakura Macaron visual pack for Pi.",
-    "stars": 220,
+    "stars": 221,
     "forks": 7,
     "open_issues": 0,
     "topics": [
@@ -23,7 +23,7 @@
     "archived": false,
     "created_at": "2026-07-22T10:40:57Z",
     "pushed_at": "2026-12-12T18:18:12Z",
-    "updated_at": "2026-12-13T08:20:06Z",
+    "updated_at": "2026-12-14T07:26:09Z",
     "size": 1726,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"

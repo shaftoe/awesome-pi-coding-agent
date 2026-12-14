@@ -1,0 +1,29 @@
+{
+  "id": "pi-gs-generation",
+  "name": "pi-gs-generation",
+  "url": "https://www.npmjs.com/package/pi-gs-generation",
+  "source": "npm-search",
+  "description": "Pi package for image and video generation: the /image-generation picker and the image_generate tool that uses the ChatGPT subscription login Pi already stores, and the /video-generation picker with the video_assets and video_compose tools that compose sti",
+  "metadata": {
+    "github_url": "https://github.com/jonasotoaguilar/pi-gs-generation",
+    "npm_name": "pi-gs-generation",
+    "description": "Pi package for image and video generation: the /image-generation picker and the image_generate tool that uses the ChatGPT subscription login Pi already stores, and the /video-generation picker with the video_assets and video_compose tools that compose sti",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "image-generation",
+      "video-generation"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-14T00:32:14.959Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

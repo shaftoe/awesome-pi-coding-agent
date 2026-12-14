@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "Compound-engineering loops for OpenCode, Pi, and Claude Code",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/marcusrbrown/systematic",
     "npm_name": "@fro.bot/systematic",
     "description": "Compound-engineering loops for OpenCode, Pi, and Claude Code",
@@ -17,14 +16,15 @@
       "engineering",
       "pi-package"
     ],
-    "version": "3.42.0",
-    "published_at": "2026-12-12T07:17:18.048Z",
-    "npm_downloads_monthly": 21893,
-    "npm_downloads_weekly": 9037,
-    "npm_score_final": 29.405886,
+    "version": "3.43.0",
+    "published_at": "2026-12-13T15:08:08.272Z",
+    "npm_downloads_monthly": 23939,
+    "npm_downloads_weekly": 9594,
+    "npm_score_final": 29.334743,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
