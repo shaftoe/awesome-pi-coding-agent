@@ -3,11 +3,11 @@
   "name": "sylvainHellin-agent-setup",
   "url": "https://github.com/sylvainHellin/agent-setup",
   "source": "github-search",
-  "description": "Blueprint of a pi coding-agent setup: extensions, generic skills, prompts, an HTML report template with a TUM theme",
+  "description": "Blueprint of a pi coding-agent setup: extensions, generic skills, prompts and subagent definitions",
   "metadata": {
     "github_url": "https://github.com/sylvainHellin/agent-setup",
     "repo_full_name": "sylvainHellin/agent-setup",
-    "description": "Blueprint of a pi coding-agent setup: extensions, generic skills, prompts, an HTML report template with a TUM theme",
+    "description": "Blueprint of a pi coding-agent setup: extensions, generic skills, prompts and subagent definitions",
     "stars": 4,
     "forks": 0,
     "open_issues": 0,
@@ -15,11 +15,11 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-27T19:12:20Z",
-    "pushed_at": "2026-11-30T16:43:28Z",
-    "updated_at": "2026-11-12T17:29:03Z",
-    "size": 1842,
+    "pushed_at": "2026-12-15T12:56:06Z",
+    "updated_at": "2026-12-15T12:28:39Z",
+    "size": 2034,
     "license": "MIT",
-    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },
   "category": "extension"
 }

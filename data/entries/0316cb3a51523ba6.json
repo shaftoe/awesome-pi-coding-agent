@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "pi extension: give your coding agent memory by searching its own session logs — FTS5 full-text search and strictly read-only SQL over an immutable event log. Zero dependencies, local-only, independently security-audited.",
   "metadata": {
-    "github_url": "https://github.com/caleboller/pi-log-memory",
+    "github_url": "https://github.com/caleboller/log-memory",
     "npm_name": "pi-log-memory",
     "description": "pi extension: give your coding agent memory by searching its own session logs — FTS5 full-text search and strictly read-only SQL over an immutable event log. Zero dependencies, local-only, independently security-audited.",
     "keywords": [
@@ -19,11 +19,11 @@
       "session-search",
       "bitter-lesson"
     ],
-    "version": "0.3.1",
-    "published_at": "2026-12-12T13:40:22.706Z",
-    "npm_downloads_monthly": 423,
-    "npm_downloads_weekly": 423,
-    "npm_score_final": 17.00768,
+    "version": "0.3.2",
+    "published_at": "2026-12-15T14:35:58.292Z",
+    "npm_downloads_monthly": 752,
+    "npm_downloads_weekly": 752,
+    "npm_score_final": 18.707289,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

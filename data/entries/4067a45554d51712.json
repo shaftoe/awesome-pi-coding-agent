@@ -1,0 +1,30 @@
+{
+  "id": "@martynovs/pi-token-usage-otel",
+  "name": "@martynovs/pi-token-usage-otel",
+  "url": "https://www.npmjs.com/package/@martynovs/pi-token-usage-otel",
+  "source": "npm-search",
+  "description": "A Pi extension that posts the token usage of each model call, subagents included, to an OpenTelemetry endpoint as OTLP/HTTP JSON logs.",
+  "metadata": {
+    "github_url": "https://github.com/martynovs/pi-token-usage-otel",
+    "npm_name": "@martynovs/pi-token-usage-otel",
+    "description": "A Pi extension that posts the token usage of each model call, subagents included, to an OpenTelemetry endpoint as OTLP/HTTP JSON logs.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "opentelemetry",
+      "otel",
+      "tokens",
+      "usage"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-06T20:50:12.650Z",
+    "npm_downloads_monthly": 350,
+    "npm_downloads_weekly": 350,
+    "npm_score_final": 16.834772,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

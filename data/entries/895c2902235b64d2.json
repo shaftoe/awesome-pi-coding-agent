@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_implicator.ai_pi-the-coding-agent-behind-the-harness-e",
+  "name": "Pi Turns Coding Agents Into Harness Infrastructure",
+  "url": "https://www.implicator.ai/pi-the-coding-agent-behind-the-harness-engineering-hype-explained/",
+  "source": "brave-web-search",
+  "description": "Pi's May 9 research packet shows why the project is no longer just a minimal terminal coding agent. Its core still avoids MCP, subagents, permissions, plan mode and background bash, while its catalog has grown to 2,369 add-ons. The strategic question is whether coding agents consolidate into ...",
+  "metadata": {
+    "title": "Pi Turns Coding Agents Into Harness Infrastructure",
+    "name": "Pi Turns Coding Agents Into Harness Infrastructure",
+    "description": "Pi's May 9 research packet shows why the project is no longer just a minimal terminal coding agent. Its core still avoids MCP, subagents, permissions, plan mode and background bash, while its catalog has grown to 2,369 add-ons. The strategic question is whether coding agents consolidate into ...",
+    "published_at": "2026-05-12T08:00:35",
+    "source_site": "Implicator",
+    "source_url": "https://www.implicator.ai/pi-the-coding-agent-behind-the-harness-engineering-hype-explained/",
+    "discovery_hint": "brave:pi-coding-agent"
+  },
+  "category": "article"
+}

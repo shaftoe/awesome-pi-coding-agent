@@ -9,8 +9,8 @@
     "repo_full_name": "frostime/pi-vscode-ui",
     "description": "A non-intrusive VS Code extension that offers GUI wrapper for the Pi Coding Agent. Along with a desktop app for Windows.",
     "stars": 44,
-    "forks": 4,
-    "open_issues": 15,
+    "forks": 5,
+    "open_issues": 12,
     "topics": [
       "gui",
       "harness",
@@ -26,9 +26,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-07-16T12:50:27Z",
-    "pushed_at": "2026-12-13T14:31:47Z",
+    "pushed_at": "2026-12-15T12:24:46Z",
     "updated_at": "2026-12-14T08:58:29Z",
-    "size": 6795,
+    "size": 6610,
     "license": "AGPL-3.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

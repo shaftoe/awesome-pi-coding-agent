@@ -1,0 +1,30 @@
+{
+  "id": "pi-no-loop",
+  "name": "pi-no-loop",
+  "url": "https://www.npmjs.com/package/pi-no-loop",
+  "source": "npm-search",
+  "description": "Deterministic anti-loop guard for the Pi coding agent: blocks repeated calls, hidden bash loops, call cycles, copy-file sprawl, output stalls, and filesystem-root searches before they burn tokens.",
+  "metadata": {
+    "github_url": "https://github.com/VadimAib/pi-no-loop",
+    "npm_name": "pi-no-loop",
+    "description": "Deterministic anti-loop guard for the Pi coding agent: blocks repeated calls, hidden bash loops, call cycles, copy-file sprawl, output stalls, and filesystem-root searches before they burn tokens.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "anti-loop",
+      "loop-guard",
+      "agent"
+    ],
+    "version": "0.3.0",
+    "published_at": "2026-12-14T20:03:42.870Z",
+    "npm_downloads_monthly": 844,
+    "npm_downloads_weekly": 844,
+    "npm_score_final": 19.86512,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

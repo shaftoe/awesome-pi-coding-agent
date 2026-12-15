@@ -1,0 +1,27 @@
+{
+  "id": "@duanz/pi-webshare",
+  "name": "@duanz/pi-webshare",
+  "url": "https://www.npmjs.com/package/@duanz/pi-webshare",
+  "source": "npm-search",
+  "description": "Turn the current session or any file into a public temporary link on your own domain, no size limit",
+  "metadata": {
+    "github_url": "https://github.com/DuanZGit/D-Hub",
+    "npm_name": "@duanz/pi-webshare",
+    "description": "Turn the current session or any file into a public temporary link on your own domain, no size limit",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-web"
+    ],
+    "version": "1.0.3",
+    "published_at": "2026-12-15T15:33:21.738Z",
+    "npm_downloads_monthly": 470,
+    "npm_downloads_weekly": 222,
+    "npm_score_final": 16.998209,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "@sirmacik/pi-acp-harness",
+  "name": "@sirmacik/pi-acp-harness",
+  "url": "https://www.npmjs.com/package/@sirmacik/pi-acp-harness",
+  "source": "npm-search",
+  "description": "The all-access ACP harness for Pi: orchestrate Claude Code, Codex, Antigravity (agy), Mistral Vibe, Pi, and Goose over ACP using your existing CLI subscriptions.",
+  "metadata": {
+    "github_url": "https://github.com/sirmacik/pi-acp-harness",
+    "npm_name": "@sirmacik/pi-acp-harness",
+    "description": "The all-access ACP harness for Pi: orchestrate Claude Code, Codex, Antigravity (agy), Mistral Vibe, Pi, and Goose over ACP using your existing CLI subscriptions.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "acp",
+      "agent-client-protocol",
+      "claude-code",
+      "codex",
+      "multi-agent",
+      "pair-programming",
+      "code-review",
+      "antigravity",
+      "agy",
+      "mistral-vibe",
+      "goose",
+      "ai-agents",
+      "subagents"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-12-08T11:10:47.187Z",
+    "npm_downloads_monthly": 789,
+    "npm_downloads_weekly": 789,
+    "npm_score_final": 18.858358,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

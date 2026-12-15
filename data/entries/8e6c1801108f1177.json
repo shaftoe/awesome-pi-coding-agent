@@ -1,0 +1,30 @@
+{
+  "id": "@omics-os/pi-lobster",
+  "name": "@omics-os/pi-lobster",
+  "url": "https://www.npmjs.com/package/@omics-os/pi-lobster",
+  "source": "npm-search",
+  "description": "Clean, one-line rows for Lobster AI's MCP tools in the pi coding agent.",
+  "metadata": {
+    "github_url": "https://github.com/the-omics-os/pi-lobster",
+    "npm_name": "@omics-os/pi-lobster",
+    "description": "Clean, one-line rows for Lobster AI's MCP tools in the pi coding agent.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "lobster",
+      "lobster-ai",
+      "mcp",
+      "bioinformatics"
+    ],
+    "version": "1.3.2",
+    "published_at": "2026-11-27T14:05:41.112Z",
+    "npm_downloads_monthly": 284,
+    "npm_downloads_weekly": 27,
+    "npm_score_final": 16.734407,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
