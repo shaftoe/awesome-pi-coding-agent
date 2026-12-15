@@ -1,0 +1,25 @@
+{
+  "id": "pi-pager",
+  "name": "pi-pager",
+  "url": "https://www.npmjs.com/package/pi-pager",
+  "source": "npm-search",
+  "description": "Wake an idle pi session when an external task finishes — local webhook + file spool, live 'waiting on' widget, zero polling.",
+  "metadata": {
+    "github_url": "https://github.com/aspectrr/pi-pager",
+    "npm_name": "pi-pager",
+    "description": "Wake an idle pi session when an external task finishes — local webhook + file spool, live 'waiting on' widget, zero polling.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "1.0.1",
+    "published_at": "2026-12-07T20:10:29.918Z",
+    "npm_downloads_monthly": 491,
+    "npm_downloads_weekly": 491,
+    "npm_score_final": 17.257534,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

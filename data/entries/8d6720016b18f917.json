@@ -1,0 +1,33 @@
+{
+  "id": "@ftrdotdev/effect-conventions",
+  "name": "@ftrdotdev/effect-conventions",
+  "url": "https://www.npmjs.com/package/@ftrdotdev/effect-conventions",
+  "source": "npm-search",
+  "description": "Oxlint rules, presets, docs and a setup CLI for an opinionated set of Effect conventions on top of @effect/tsgo",
+  "metadata": {
+    "github_url": "https://github.com/felixnorden/effect-conventions",
+    "npm_name": "@ftrdotdev/effect-conventions",
+    "description": "Oxlint rules, presets, docs and a setup CLI for an opinionated set of Effect conventions on top of @effect/tsgo",
+    "keywords": [
+      "conventions",
+      "effect",
+      "lint",
+      "oxfmt",
+      "oxlint",
+      "pi-package",
+      "skill",
+      "typescript"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-15T15:41:46.482Z",
+    "npm_downloads_monthly": 590,
+    "npm_downloads_weekly": 590,
+    "npm_score_final": 18.692417,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": false,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "misc"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "pi-codex-persistent",
+  "name": "pi-codex-persistent",
+  "url": "https://www.npmjs.com/package/pi-codex-persistent",
+  "source": "npm-search",
+  "description": "Codex-style persistent mode for Pi. Set a global default, override it per session, and give long-running tasks a time limit.",
+  "metadata": {
+    "github_url": "https://github.com/adlternative/pi-codex-persistent",
+    "npm_name": "pi-codex-persistent",
+    "description": "Codex-style persistent mode for Pi. Set a global default, override it per session, and give long-running tasks a time limit.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "codex",
+      "openai-responses",
+      "persistent"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-14T12:31:28.690Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

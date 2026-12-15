@@ -8,7 +8,7 @@
     "github_url": "https://github.com/picassio/pi-phone",
     "repo_full_name": "picassio/pi-phone",
     "description": "pi agent for Android: pi-durable server, React Native app",
-    "stars": 76,
+    "stars": 75,
     "forks": 4,
     "open_issues": 4,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-10-17T04:11:23Z",
     "pushed_at": "2026-12-13T13:58:14Z",
-    "updated_at": "2026-12-08T21:27:51Z",
+    "updated_at": "2026-12-14T14:27:59Z",
     "size": 30062,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

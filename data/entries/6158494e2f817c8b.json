@@ -1,0 +1,43 @@
+{
+  "id": "KnowifyLab-Understand-Anything",
+  "name": "KnowifyLab-Understand-Anything",
+  "url": "https://github.com/KnowifyLab/Understand-Anything",
+  "source": "github-search",
+  "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+  "metadata": {
+    "github_url": "https://github.com/KnowifyLab/Understand-Anything",
+    "repo_full_name": "KnowifyLab/Understand-Anything",
+    "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+    "stars": 96505,
+    "forks": 8204,
+    "open_issues": 389,
+    "topics": [
+      "antigravity-skills",
+      "business-knowledge",
+      "claude-code",
+      "claude-skills",
+      "codebase-analysis",
+      "codex",
+      "codex-skills",
+      "developer-tools-ai-agent",
+      "gemini-cli-skills",
+      "karpathy-llm-wiki",
+      "knowledge-base",
+      "knowledge-graph",
+      "memory",
+      "opencode-skills",
+      "pi-agent",
+      "understandcode",
+      "vibe-coding"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-03-15T02:30:51Z",
+    "pushed_at": "2026-12-15T16:15:40Z",
+    "updated_at": "2026-12-15T16:16:14Z",
+    "size": 36037,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "misc"
+}

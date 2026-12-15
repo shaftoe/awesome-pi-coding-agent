@@ -1,0 +1,29 @@
+{
+  "id": "@quantmind-br/pi-egm",
+  "name": "@quantmind-br/pi-egm",
+  "url": "https://www.npmjs.com/package/@quantmind-br/pi-egm",
+  "source": "npm-search",
+  "description": "Elephant-Goldfish Model for the Pi coding agent: the EGM skills, an isolated reviewer subagent tool, and a settings screen.",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@quantmind-br/pi-egm",
+    "description": "Elephant-Goldfish Model for the Pi coding agent: the EGM skills, an isolated reviewer subagent tool, and a settings screen.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "egm",
+      "design-review",
+      "subagents"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-12-07T15:39:35.810Z",
+    "npm_downloads_monthly": 520,
+    "npm_downloads_weekly": 345,
+    "npm_score_final": 17.535145,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "Bounded software-development and writing Guild roles with technical discovery, delivery planning, content craft, architecture, review, comments, and TDD guidance.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/anton-kochev/pithos-kit",
     "npm_name": "@pithos-kit/guild",
     "description": "Bounded software-development and writing Guild roles with technical discovery, delivery planning, content craft, architecture, review, comments, and TDD guidance.",
@@ -21,6 +20,8 @@
       "delivery-planning",
       "dotnet",
       "angular",
+      "vue",
+      "svelte",
       "typescript",
       "javascript",
       "nodejs",
@@ -39,14 +40,15 @@
       "outbox",
       "git"
     ],
-    "version": "0.18.1",
-    "published_at": "2026-12-12T02:25:36.718Z",
-    "npm_downloads_monthly": 1799,
-    "npm_downloads_weekly": 435,
-    "npm_score_final": 21.349834,
+    "version": "0.19.0",
+    "published_at": "2026-12-15T02:05:03.802Z",
+    "npm_downloads_monthly": 2103,
+    "npm_downloads_weekly": 546,
+    "npm_score_final": 22.657677,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

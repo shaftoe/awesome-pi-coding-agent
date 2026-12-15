@@ -8,7 +8,7 @@
     "github_url": "https://github.com/rakshazi/pi-extensions",
     "repo_full_name": "rakshazi/pi-extensions",
     "description": "My set of Pi Agent extensions",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "open_issues": 0,
     "topics": [
@@ -22,9 +22,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-11-20T12:28:35Z",
-    "pushed_at": "2026-12-13T03:48:16Z",
-    "updated_at": "2026-11-29T15:55:41Z",
-    "size": 490,
+    "pushed_at": "2026-12-15T10:14:53Z",
+    "updated_at": "2026-12-15T15:41:59Z",
+    "size": 511,
     "license": "NOASSERTION",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

@@ -5,17 +5,17 @@
   "source": "npm-search",
   "description": "A local project inbox for Pi coding-agent sessions",
   "metadata": {
-    "github_url": "https://github.com/rwjblue/pi-projects",
+    "github_url": "https://github.com/rwjblue/projects",
     "npm_name": "@rwjblue/pi-projects",
     "description": "A local project inbox for Pi coding-agent sessions",
     "keywords": [
       "pi-package"
     ],
-    "version": "0.3.1",
-    "published_at": "2026-12-07T03:15:18.205Z",
-    "npm_downloads_monthly": 944,
-    "npm_downloads_weekly": 944,
-    "npm_score_final": 19.304338,
+    "version": "0.4.0",
+    "published_at": "2026-12-15T02:27:36.263Z",
+    "npm_downloads_monthly": 962,
+    "npm_downloads_weekly": 352,
+    "npm_score_final": 19.251152,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

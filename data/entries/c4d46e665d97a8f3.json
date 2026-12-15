@@ -1,0 +1,39 @@
+{
+  "id": "pi-wrapped",
+  "name": "pi-wrapped",
+  "url": "https://www.npmjs.com/package/pi-wrapped",
+  "source": "npm-search",
+  "description": "Pi Wrapped — a year-in-review report for Pi usage: sessions, prompts, tools, projects, models, tokens, spend and habits from local coding-agent session logs.",
+  "metadata": {
+    "github_url": "https://github.com/ryansavara/pi-wrapped",
+    "npm_name": "pi-wrapped",
+    "description": "Pi Wrapped — a year-in-review report for Pi usage: sessions, prompts, tools, projects, models, tokens, spend and habits from local coding-agent session logs.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "pi-coding-agent",
+      "pi-wrapped",
+      "year-in-review",
+      "usage-stats",
+      "session-logs",
+      "analytics",
+      "coding-agent",
+      "ai-agents",
+      "developer-tools",
+      "productivity",
+      "cli",
+      "terminal"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-14T21:04:10.803Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

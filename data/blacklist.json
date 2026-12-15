@@ -75815,5 +75815,409 @@
 			"sourceName": "youtube",
 			"query": "youtube:pi-coding-agent"
 		}
+	},
+	{
+		"url": "https://openapps.pro/packages/pi",
+		"reason": "blocked name: pi",
+		"blacklisted_at": "2026-12-15T16:45:10.837Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=XlbQFRUn0Vw",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:10.85Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=bWB6cUtPS9c",
+		"reason": "pop culture pi signal: \"magnum pi\"",
+		"blacklisted_at": "2026-12-15T16:45:10.876Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/jadectl",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:10.887Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=RiDNrEcidLc",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:10.904Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/yinheli/pi-customize",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:10.944Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=_XBLcijqWJs",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-15T16:45:10.987Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=NdCr9Vc2ULA",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:11.004Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=wWfV9qWrqio",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:11.018Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/ask-your-context",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:11.059Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Q2_T_fxvvu4",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:11.093Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/nervous-fish/pi-tape-theme",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:11.107Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@xiaohaih/pi-ask-user",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-15T16:45:11.133Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=oCnbPXxuJSw",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:11.202Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=XhEFU-Lk-JE",
+		"reason": "non-compatible fork signal: \"oh-my-pi\"",
+		"blacklisted_at": "2026-12-15T16:45:11.227Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=sH82CUWttJk",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-15T16:45:11.272Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=QER-0DaC-Gk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:11.349Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=FYxhGv-ulUw",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:11.397Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@brightmeows/pi-tui-read-image",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-15T16:45:11.452Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=89DPsMjnuyU",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-15T16:45:11.471Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-btw",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:09.438Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://github.com/ruvnet/metaharness",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:21.034Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@joyanhui/pi-ext-bar-cursor",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:35.184Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@maxmo74/pi-top",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:35.373Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/onurpi",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:35.571Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-todo-ledger",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:35.77Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-cursor-embedded-compat",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:35.976Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-i18n",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:36.174Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@bizmyth/pi-neovim-editor",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:36.383Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-advisor",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:36.57Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-warp",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:36.78Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@xianzongwendao/op-agent",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:36.986Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@narumitw/pi-notes",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:37.175Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-herdr-ask-user-bridge",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:37.37Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-web-tools",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:37.569Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@amaster.ai/pi-memory-mem0",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:37.769Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-ask-user-question",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:37.977Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-voice",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:38.17Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@nicknisi/pi-ask-user-question",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:38.372Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-todo",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:38.594Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/rpiv-todo",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:38.794Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@iota-policy/pi-extension",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:38.984Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/agentdock-pi-plugin",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:39.195Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-agile-coach",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:39.38Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/percho-workbench",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:39.573Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@abhishek944/pi-web-access",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:39.778Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@gfgghgftgffg/rpiv-todo-lean",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:39.973Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-digital-rust-theme",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:40.179Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-pi",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:40.382Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://github.com/robiteame/dsh-session-tree-extension",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:40.583Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-args",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:40.782Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://github.com/cad0p/pi-config",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:40.999Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@juicesharp/rpiv-workflow",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:41.224Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@dragoscirjan/pi-voice-ptt",
+		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
+		"blacklisted_at": "2026-12-15T16:55:41.429Z",
+		"source": "manual"
 	}
 ]

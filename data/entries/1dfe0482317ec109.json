@@ -1,0 +1,20 @@
+{
+  "id": "YT_BkshUvXw55Q",
+  "name": "Pi Coding Agent Setup: Local Models, MCP and the Safety Gap",
+  "url": "https://youtube.com/watch?v=BkshUvXw55Q",
+  "source": "youtube-search",
+  "description": "Pi is a tiny open-source coding agent you can point at a model on your own machine. It also never asks before it runs a command.",
+  "metadata": {
+    "title": "Pi Coding Agent Setup: Local Models, MCP and the Safety Gap",
+    "name": "Pi Coding Agent Setup: Local Models, MCP and the Safety Gap",
+    "description": "Pi is a tiny open-source coding agent you can point at a model on your own machine. It also never asks before it runs a command.",
+    "channel": "The Modern Tech Stack",
+    "published_at": "2026-12-15T16:00:28Z",
+    "thumbnail": "https://i.ytimg.com/vi/BkshUvXw55Q/hqdefault.jpg",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "discovery_hint": "youtube:pi-coding-agent"
+  },
+  "category": "video"
+}
