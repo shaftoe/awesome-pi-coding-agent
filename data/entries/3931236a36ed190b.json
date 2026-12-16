@@ -1,0 +1,30 @@
+{
+  "id": "pi-inline-colors",
+  "name": "pi-inline-colors",
+  "url": "https://www.npmjs.com/package/pi-inline-colors",
+  "source": "npm-search",
+  "description": "Inline colored text in Pi's Markdown - style any word or badge with [color=orange]...[/color], preserving bold & italic.",
+  "metadata": {
+    "github_url": "https://github.com/avivace/pi-colors",
+    "npm_name": "pi-inline-colors",
+    "description": "Inline colored text in Pi's Markdown - style any word or badge with [color=orange]...[/color], preserving bold & italic.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "colors",
+      "ansi",
+      "markdown",
+      "tui"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-04T16:09:09.616Z",
+    "npm_downloads_monthly": 319,
+    "npm_downloads_weekly": 319,
+    "npm_score_final": 17.320091,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

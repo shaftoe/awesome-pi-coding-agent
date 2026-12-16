@@ -1,0 +1,25 @@
+{
+  "id": "@jangmanj/pi-narrow",
+  "name": "@jangmanj/pi-narrow",
+  "url": "https://www.npmjs.com/package/@jangmanj/pi-narrow",
+  "source": "npm-search",
+  "description": "A sliding Pi context window with asynchronous same-model synthesis and SQLite-spilled tool artifacts",
+  "metadata": {
+    "github_url": "https://github.com/JangMan-J/pi-narrow",
+    "npm_name": "@jangmanj/pi-narrow",
+    "description": "A sliding Pi context window with asynchronous same-model synthesis and SQLite-spilled tool artifacts",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.5.0",
+    "published_at": "2026-12-15T02:44:53.107Z",
+    "npm_downloads_monthly": 288,
+    "npm_downloads_weekly": 288,
+    "npm_score_final": 16.97371,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

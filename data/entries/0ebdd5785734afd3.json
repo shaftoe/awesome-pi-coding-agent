@@ -10,7 +10,7 @@
     "description": "A coordination protocol for small agent swarms, and the pi extension that runs it.",
     "stars": 17,
     "forks": 2,
-    "open_issues": 14,
+    "open_issues": 19,
     "topics": [
       "agents",
       "multi-agent",
@@ -20,9 +20,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-14T04:05:25Z",
-    "pushed_at": "2026-12-15T15:44:28Z",
+    "pushed_at": "2026-12-16T03:44:51Z",
     "updated_at": "2026-11-27T03:09:53Z",
-    "size": 2293,
+    "size": 2397,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

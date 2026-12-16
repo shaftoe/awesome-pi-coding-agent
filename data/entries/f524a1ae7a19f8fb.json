@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Orchestrate Pi subagents across Rex tabs: scope evaluation, per-subagent models, session-file tracking, and steering",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/alexeyco/pirallax",
     "npm_name": "pirallax",
     "description": "Orchestrate Pi subagents across Rex tabs: scope evaluation, per-subagent models, session-file tracking, and steering",
@@ -21,11 +22,10 @@
     "published_at": "2026-12-14T21:31:36.526Z",
     "npm_downloads_monthly": 367,
     "npm_downloads_weekly": 367,
-    "npm_score_final": 17.593578,
+    "npm_score_final": 17.286638,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

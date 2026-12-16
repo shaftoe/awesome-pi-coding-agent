@@ -8,7 +8,7 @@
     "github_url": "https://github.com/xintrace/pi-desktop",
     "repo_full_name": "xintrace/pi-desktop",
     "description": "A macOS desktop harness for the pi coding agent with mobile browser access, tool approvals, file diffs, and session history.",
-    "stars": 8,
+    "stars": 9,
     "forks": 1,
     "open_issues": 0,
     "topics": [
@@ -28,9 +28,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-11-29T16:16:41Z",
-    "pushed_at": "2026-12-14T11:42:36Z",
-    "updated_at": "2026-12-14T06:31:29Z",
-    "size": 14268,
+    "pushed_at": "2026-12-16T04:23:11Z",
+    "updated_at": "2026-12-15T20:52:58Z",
+    "size": 15851,
     "license": null,
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

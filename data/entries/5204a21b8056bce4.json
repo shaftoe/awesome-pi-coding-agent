@@ -22,13 +22,13 @@
     ],
     "version": "0.6.2",
     "published_at": "2026-10-21T02:04:50.221Z",
-    "npm_downloads_monthly": 321,
-    "npm_downloads_weekly": 64,
-    "npm_score_final": 21.140465,
+    "npm_downloads_monthly": 350,
+    "npm_downloads_weekly": 61,
+    "npm_score_final": 17.634516,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "discovery_hint": "npm:keywords:pi-coding-agent"
+    "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
 }

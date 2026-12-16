@@ -1,0 +1,25 @@
+{
+  "id": "@gtheys/rifle-batteries",
+  "name": "@gtheys/rifle-batteries",
+  "url": "https://www.npmjs.com/package/@gtheys/rifle-batteries",
+  "source": "npm-search",
+  "description": "Rifle distro batteries — bootstrap, ask-user-question, prompt-snippets, tool-pills, desktop-notify, sudo, and herdr-title extensions in one package",
+  "metadata": {
+    "github_url": "https://github.com/gtheys/pi-my-rifle-ext",
+    "npm_name": "@gtheys/rifle-batteries",
+    "description": "Rifle distro batteries — bootstrap, ask-user-question, prompt-snippets, tool-pills, desktop-notify, sudo, and herdr-title extensions in one package",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-02T11:42:55.862Z",
+    "npm_downloads_monthly": 308,
+    "npm_downloads_weekly": 308,
+    "npm_score_final": 17.51785,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

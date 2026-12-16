@@ -1,0 +1,31 @@
+{
+  "id": "ajsait-pi-segue",
+  "name": "ajsait-pi-segue",
+  "url": "https://github.com/ajsait/pi-segue",
+  "source": "github-search",
+  "description": "Automatic session rotation for the Pi coding agent: at a context threshold, checkpoint the task and continue in a fresh conversation.",
+  "metadata": {
+    "github_url": "https://github.com/ajsait/pi-segue",
+    "repo_full_name": "ajsait/pi-segue",
+    "description": "Automatic session rotation for the Pi coding agent: at a context threshold, checkpoint the task and continue in a fresh conversation.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "coding-agent",
+      "context",
+      "pi",
+      "pi-extension",
+      "pi-package"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-16T01:09:06Z",
+    "pushed_at": "2026-12-16T03:09:14Z",
+    "updated_at": "2026-12-16T01:57:29Z",
+    "size": 108,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

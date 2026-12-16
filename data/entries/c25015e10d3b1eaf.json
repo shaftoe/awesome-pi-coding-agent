@@ -1,0 +1,31 @@
+{
+  "id": "cyril0124-mixcode-pi",
+  "name": "cyril0124-mixcode-pi",
+  "url": "https://github.com/cyril0124/mixcode-pi",
+  "source": "github-search",
+  "description": "Multi-tab terminal AI coding agent built on Pi.",
+  "metadata": {
+    "github_url": "https://github.com/cyril0124/mixcode-pi",
+    "repo_full_name": "cyril0124/mixcode-pi",
+    "description": "Multi-tab terminal AI coding agent built on Pi.",
+    "stars": 5,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-coding-agent",
+      "multi-tab",
+      "pi",
+      "terminal",
+      "tui"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-05-09T17:22:05Z",
+    "pushed_at": "2026-12-16T07:48:14Z",
+    "updated_at": "2026-12-16T08:08:12Z",
+    "size": 43683,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "misc"
+}
