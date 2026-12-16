@@ -8,7 +8,7 @@
     "github_url": "https://github.com/BillJr99/pi-openai-compat",
     "repo_full_name": "BillJr99/pi-openai-compat",
     "description": "pi coding agent extension that registers OpenAI-compatible LLM providers (OpenRouter, Ollama, NVIDIA NIM, Nous Research, or any custom endpoint) as native first-class models in pi's /model picker and Ctrl+L selector.",
-    "stars": 9,
+    "stars": 8,
     "forks": 8,
     "open_issues": 2,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-05-12T17:05:30Z",
     "pushed_at": "2026-12-13T13:43:31Z",
-    "updated_at": "2026-11-26T07:45:01Z",
+    "updated_at": "2026-12-15T16:31:33Z",
     "size": 355,
     "license": null,
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

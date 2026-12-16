@@ -10,7 +10,7 @@
     "description": "Extensions for Pi, the coding agent by Earendil Works. Every piece installs separately, so you can take one extension or all of them.",
     "stars": 6,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [
       "antigravity",
       "antigravity-cli",

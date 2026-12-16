@@ -1,0 +1,28 @@
+{
+  "id": "@taylorcjensen/pi-long-session",
+  "name": "@taylorcjensen/pi-long-session",
+  "url": "https://www.npmjs.com/package/@taylorcjensen/pi-long-session",
+  "source": "npm-search",
+  "description": "Add live context estimates and working-context guidance to Pi's context editing tools.",
+  "metadata": {
+    "github_url": "https://github.com/taylorcjensen/pi-toolkit",
+    "npm_name": "@taylorcjensen/pi-long-session",
+    "description": "Add live context estimates and working-context guidance to Pi's context editing tools.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-toolkit",
+      "long-session"
+    ],
+    "version": "1.0.1",
+    "published_at": "2026-12-12T22:06:26.355Z",
+    "npm_downloads_monthly": 520,
+    "npm_downloads_weekly": 520,
+    "npm_score_final": 18.435858,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -10,7 +10,7 @@
     "description": "Durable asynchronous shell commands for Pi with bounded waits, searchable logs, PTY input, and workspace recovery.",
     "stars": 7,
     "forks": 1,
-    "open_issues": 4,
+    "open_issues": 2,
     "topics": [
       "async",
       "background-jobs",
@@ -24,9 +24,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-11-17T16:26:37Z",
-    "pushed_at": "2026-12-15T09:33:38Z",
+    "pushed_at": "2026-12-16T09:27:31Z",
     "updated_at": "2026-12-15T07:13:19Z",
-    "size": 945,
+    "size": 1148,
     "license": "MPL-2.0",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

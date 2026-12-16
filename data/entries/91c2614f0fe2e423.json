@@ -1,0 +1,34 @@
+{
+  "id": "xz-dev-pi-audit-ask",
+  "name": "xz-dev-pi-audit-ask",
+  "url": "https://github.com/xz-dev/pi-audit-ask",
+  "source": "github-search",
+  "description": "Pi extension that privately reviews structured questions before asking you, with clickable one-line preview scrolling.",
+  "metadata": {
+    "github_url": "https://github.com/xz-dev/pi-audit-ask",
+    "repo_full_name": "xz-dev/pi-audit-ask",
+    "description": "Pi extension that privately reviews structured questions before asking you, with clickable one-line preview scrolling.",
+    "stars": 2,
+    "forks": 0,
+    "open_issues": 2,
+    "topics": [
+      "ask-user",
+      "mit",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "questionnaire",
+      "terminal",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-30T02:48:35Z",
+    "pushed_at": "2026-12-16T03:23:38Z",
+    "updated_at": "2026-12-16T06:30:03Z",
+    "size": 2685,
+    "license": "AGPL-3.0",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

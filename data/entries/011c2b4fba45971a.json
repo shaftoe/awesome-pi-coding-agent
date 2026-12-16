@@ -1,0 +1,27 @@
+{
+  "id": "pi-splash-switch",
+  "name": "pi-splash-switch",
+  "url": "https://www.npmjs.com/package/pi-splash-switch",
+  "source": "npm-search",
+  "description": "Switch the local Splash model from Pi and show load progress",
+  "metadata": {
+    "github_url": "https://github.com/tctsung/pi-splash-switch",
+    "npm_name": "pi-splash-switch",
+    "description": "Switch the local Splash model from Pi and show load progress",
+    "keywords": [
+      "pi-package",
+      "splash",
+      "local-models"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-09T05:34:55.193Z",
+    "npm_downloads_monthly": 740,
+    "npm_downloads_weekly": 740,
+    "npm_score_final": 18.343859,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

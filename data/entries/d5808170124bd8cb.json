@@ -9,7 +9,7 @@
     "repo_full_name": "subhashkhileri/agntree",
     "description": "VS Code and Cursor extension that manages Claude Code, Codex, opencode, and Pi sessions in one sidebar. Run coding agents in parallel on git worktrees, then resume, fork, and find any session.",
     "stars": 10,
-    "forks": 2,
+    "forks": 3,
     "open_issues": 2,
     "topics": [
       "ai-agent",

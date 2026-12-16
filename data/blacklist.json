@@ -76219,5 +76219,111 @@
 		"reason": "Raspberry Pi hardware project - not about pi.dev coding agent",
 		"blacklisted_at": "2026-12-15T16:55:41.429Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=fyUNtM4c5rA",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-16T10:26:28.685Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/JirawatDonbantao/pixel-themes",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-16T10:26:28.721Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@zsxm0x0/laoer",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-16T10:26:28.77Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@pi-outpost/mcp",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-16T10:26:28.851Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@efrencode/pi-status-footer",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-16T10:26:28.866Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@taylorcjensen/pi-prompt-rules",
+		"reason": "industrial pi signal: \"pi system\"",
+		"blacklisted_at": "2026-12-16T10:26:28.909Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=DAAhwFUJeyI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-16T10:26:28.919Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=u-q8t7idkIE",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-16T10:26:28.951Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-herdr-usage",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-16T10:26:29.077Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=X81au6r0ioc",
+		"reason": "pi network crypto signal: \"pi network\"",
+		"blacklisted_at": "2026-12-16T10:26:29.094Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@pandi-coding-agent/pandi-anthropic-web-search",
+		"reason": "Description is in Spanish, not English",
+		"blacklisted_at": "2026-12-16T10:30:45.321Z",
+		"source": "manual"
 	}
 ]
