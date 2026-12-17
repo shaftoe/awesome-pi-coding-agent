@@ -1,0 +1,25 @@
+{
+  "id": "DomiAi2026-memory-cloud",
+  "name": "DomiAi2026-memory-cloud",
+  "url": "https://github.com/DomiAi2026/memory-cloud",
+  "source": "manual",
+  "description": "Memory Cloud — Cross-device, cross-AI-tool cloud memory client, pure-cloud MCP server, and agent plugins",
+  "metadata": {
+    "github_url": "https://github.com/DomiAi2026/memory-cloud",
+    "repo_full_name": "DomiAi2026/memory-cloud",
+    "description": "Memory Cloud — Cross-device, cross-AI-tool cloud memory client, pure-cloud MCP server, and agent plugins",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-17T11:18:27Z",
+    "pushed_at": "2026-12-17T11:20:06Z",
+    "updated_at": "2026-12-17T11:20:11Z",
+    "size": 1407,
+    "license": "Apache-2.0",
+    "discovery_hint": "manual:add-url"
+  },
+  "category": "extension"
+}
