@@ -17,7 +17,7 @@
     "created_at": "2026-11-02T19:59:51Z",
     "pushed_at": "2026-12-16T09:52:49Z",
     "updated_at": "2026-11-28T16:44:21Z",
-    "size": 20697,
+    "size": 20268,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

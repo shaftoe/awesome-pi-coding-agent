@@ -1,0 +1,29 @@
+{
+  "id": "@firstpick/pi-skill-t3-environment-setup",
+  "name": "@firstpick/pi-skill-t3-environment-setup",
+  "url": "https://www.npmjs.com/package/@firstpick/pi-skill-t3-environment-setup",
+  "source": "npm-search",
+  "description": "Set up saved T3 Code environments over SSH and Tailscale HTTPS, then pair a desktop client through Remote link.",
+  "metadata": {
+    "github_url": "https://github.com/Firstp1ck/pi-coding-agent-forge",
+    "npm_name": "@firstpick/pi-skill-t3-environment-setup",
+    "description": "Set up saved T3 Code environments over SSH and Tailscale HTTPS, then pair a desktop client through Remote link.",
+    "keywords": [
+      "pi-package",
+      "agent-skill",
+      "t3-code",
+      "tailscale",
+      "remote-link"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-13T14:32:20.058Z",
+    "npm_downloads_monthly": 285,
+    "npm_downloads_weekly": 71,
+    "npm_score_final": 17.143824,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

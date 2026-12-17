@@ -1,0 +1,27 @@
+{
+  "id": "@slurpyb/pi-humanlayer",
+  "name": "@slurpyb/pi-humanlayer",
+  "url": "https://www.npmjs.com/package/@slurpyb/pi-humanlayer",
+  "source": "npm-search",
+  "description": "Coding-agent skills from HumanLayer",
+  "metadata": {
+    "github_url": "https://github.com/slurpyb/humanlayer",
+    "npm_name": "@slurpyb/pi-humanlayer",
+    "description": "Coding-agent skills from HumanLayer",
+    "keywords": [
+      "pi-package",
+      "agent-skills",
+      "coding-agents"
+    ],
+    "version": "1.1.0",
+    "published_at": "2026-12-09T16:30:54.462Z",
+    "npm_downloads_monthly": 363,
+    "npm_downloads_weekly": 363,
+    "npm_score_final": 17.97373,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

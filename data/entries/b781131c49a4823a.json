@@ -10,7 +10,7 @@
     "description": "pi desktop AI workspace",
     "stars": 20,
     "forks": 3,
-    "open_issues": 3,
+    "open_issues": 2,
     "topics": [
       "ai-coding-assistant",
       "electron",
@@ -23,9 +23,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-07-31T15:48:35Z",
-    "pushed_at": "2026-12-16T02:14:04Z",
+    "pushed_at": "2026-12-16T14:12:03Z",
     "updated_at": "2026-12-16T09:42:40Z",
-    "size": 291487,
+    "size": 291691,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

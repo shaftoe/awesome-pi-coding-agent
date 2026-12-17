@@ -8,9 +8,9 @@
     "github_url": "https://github.com/rivet-dev/agents",
     "repo_full_name": "rivet-dev/agents",
     "description": "A durable process per agent, with memory that survives restarts",
-    "stars": 1674,
-    "forks": 153,
-    "open_issues": 108,
+    "stars": 1675,
+    "forks": 154,
+    "open_issues": 110,
     "topics": [
       "actor-model",
       "agent-sdk",
@@ -30,7 +30,7 @@
     "archived": false,
     "created_at": "2026-01-25T10:03:02Z",
     "pushed_at": "2026-12-07T10:20:44Z",
-    "updated_at": "2026-12-16T01:23:52Z",
+    "updated_at": "2026-12-16T15:11:45Z",
     "size": 68991,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

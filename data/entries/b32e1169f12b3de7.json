@@ -8,7 +8,7 @@
     "github_url": "https://github.com/yell0w0/pigeon-cli",
     "repo_full_name": "yell0w0/pigeon-cli",
     "description": "Pigeon themed harness for pi",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "open_issues": 0,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-12-04T18:43:06Z",
     "pushed_at": "2026-12-07T16:38:37Z",
-    "updated_at": "2026-12-04T21:22:25Z",
+    "updated_at": "2026-12-17T01:36:55Z",
     "size": 134,
     "license": null,
     "discovery_hint": "github-repo:pi-theme language:TypeScript"

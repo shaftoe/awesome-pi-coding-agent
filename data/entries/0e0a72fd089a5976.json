@@ -1,0 +1,25 @@
+{
+  "id": "20chan-pimux",
+  "name": "20chan-pimux",
+  "url": "https://github.com/20chan/pimux",
+  "source": "github-search",
+  "description": "A self-hosted web app for all your pi coding agents across machines: live transcripts, prompting from your phone, team sharing.",
+  "metadata": {
+    "github_url": "https://github.com/20chan/pimux",
+    "repo_full_name": "20chan/pimux",
+    "description": "A self-hosted web app for all your pi coding agents across machines: live transcripts, prompting from your phone, team sharing.",
+    "stars": 4,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-14T01:30:16Z",
+    "pushed_at": "2026-12-16T11:21:47Z",
+    "updated_at": "2026-12-16T11:16:17Z",
+    "size": 3483,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "misc"
+}
