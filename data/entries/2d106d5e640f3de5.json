@@ -1,0 +1,37 @@
+{
+  "id": "@omagents/omagents-pi",
+  "name": "@omagents/omagents-pi",
+  "url": "https://www.npmjs.com/package/@omagents/omagents-pi",
+  "source": "npm-search",
+  "description": "Background Pi subagents with a durable Job Board — plus 34 skills, MCP servers, and Python tooling.",
+  "metadata": {
+    "github_url": "https://github.com/omagents/omagents",
+    "npm_name": "@omagents/omagents-pi",
+    "description": "Background Pi subagents with a durable Job Board — plus 34 skills, MCP servers, and Python tooling.",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-coding-agent",
+      "pi-extension",
+      "plugin",
+      "skills",
+      "mcp",
+      "agents",
+      "subagents",
+      "background-agents",
+      "job-board",
+      "superpowers"
+    ],
+    "version": "0.21.3",
+    "pi_declares_extension": true,
+    "published_at": "2026-12-17T15:39:29.405Z",
+    "npm_downloads_monthly": null,
+    "npm_downloads_weekly": null,
+    "npm_score_final": null,
+    "npm_score_popularity": null,
+    "npm_score_quality": null,
+    "npm_score_maintenance": null,
+    "discovery_hint": "npm:add-url"
+  },
+  "category": "extension"
+}
