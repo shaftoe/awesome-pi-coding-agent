@@ -10,7 +10,7 @@
     "description": "Voice in + voice out for the Pi coding agent — hold-to-talk STT (Deepgram streaming or offline models) plus TTS (Kitten, Piper, Kokoro, Deepgram Aura). Successor to pi-listen-ng.",
     "stars": 5,
     "forks": 3,
-    "open_issues": 3,
+    "open_issues": 2,
     "topics": [
       "deepgram",
       "dictation",

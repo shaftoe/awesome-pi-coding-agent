@@ -1,0 +1,32 @@
+{
+  "id": "@ymadd/pi-rlm",
+  "name": "@ymadd/pi-rlm",
+  "url": "https://www.npmjs.com/package/@ymadd/pi-rlm",
+  "source": "npm-search",
+  "description": "A persistent Python (or JavaScript) REPL for pi: variables survive compaction, llm()/llm_batch() sub-calls, session.search() over the full transcript, tools.() to call pi tools from code, and better compaction summaries",
+  "metadata": {
+    "github_url": "https://github.com/ymadd/pi-rlm",
+    "npm_name": "@ymadd/pi-rlm",
+    "description": "A persistent Python (or JavaScript) REPL for pi: variables survive compaction, llm()/llm_batch() sub-calls, session.search() over the full transcript, tools.<name>() to call pi tools from code, and better compaction summaries",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "repl",
+      "python",
+      "rlm",
+      "context-management",
+      "compaction"
+    ],
+    "version": "0.1.3",
+    "published_at": "2026-12-09T15:37:10.014Z",
+    "npm_downloads_monthly": 909,
+    "npm_downloads_weekly": 909,
+    "npm_score_final": 19.691309,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

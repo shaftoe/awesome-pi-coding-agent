@@ -10,7 +10,7 @@
     "description": "Use Claude Code subscription as LLM provider for Pi without breaking Anthropic ToS.",
     "stars": 40,
     "forks": 4,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [
       "anthropic-claude",
       "claude-code",

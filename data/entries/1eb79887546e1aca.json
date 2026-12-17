@@ -8,9 +8,9 @@
     "github_url": "https://github.com/TannerMidd/pi-pocket",
     "repo_full_name": "TannerMidd/pi-pocket",
     "description": "A durable, multiplayer, mobile-first web app for Pi agents, built on Pi Durable",
-    "stars": 989,
+    "stars": 990,
     "forks": 106,
-    "open_issues": 25,
+    "open_issues": 26,
     "topics": [
       "ai-agent",
       "coding-agent",
@@ -26,7 +26,7 @@
     "archived": false,
     "created_at": "2026-10-04T02:29:57Z",
     "pushed_at": "2026-12-15T22:01:27Z",
-    "updated_at": "2026-12-16T03:07:51Z",
+    "updated_at": "2026-12-16T12:25:36Z",
     "size": 38418,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

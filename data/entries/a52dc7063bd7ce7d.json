@@ -8,7 +8,7 @@
     "github_url": "https://github.com/nicobailon/pi-intercom",
     "repo_full_name": "nicobailon/pi-intercom",
     "description": "Inter-session communication extension for pi coding agent",
-    "stars": 640,
+    "stars": 641,
     "forks": 122,
     "open_issues": 6,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-03-12T05:40:43Z",
     "pushed_at": "2026-11-24T03:53:15Z",
-    "updated_at": "2026-12-15T14:44:12Z",
+    "updated_at": "2026-12-17T00:08:21Z",
     "size": 1213,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

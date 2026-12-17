@@ -1,0 +1,31 @@
+{
+  "id": "@jszaday/pi-prompt-history",
+  "name": "@jszaday/pi-prompt-history",
+  "url": "https://www.npmjs.com/package/@jszaday/pi-prompt-history",
+  "source": "npm-search",
+  "description": "Shared, shell-like prompt history for the Pi coding agent: fuzzy search with Ctrl+R over every prompt from every session, and Up/Down across sessions.",
+  "metadata": {
+    "github_url": "https://github.com/jszaday/pi-prompt-history",
+    "npm_name": "@jszaday/pi-prompt-history",
+    "description": "Shared, shell-like prompt history for the Pi coding agent: fuzzy search with Ctrl+R over every prompt from every session, and Up/Down across sessions.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "pi-coding-agent",
+      "history",
+      "prompt",
+      "fuzzy-search"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-16T23:26:13.346Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

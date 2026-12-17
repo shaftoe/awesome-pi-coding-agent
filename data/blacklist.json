@@ -76325,5 +76325,141 @@
 		"reason": "Description is in Spanish, not English",
 		"blacklisted_at": "2026-12-16T10:30:45.321Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/trimtok",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-17T03:21:52.442Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-smart-search",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-17T03:21:52.522Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=KxgmMgcE94s",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-17T03:21:52.636Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-fac-ide-mcp",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-17T03:21:52.68Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=5qHA5M79Vg4",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-17T03:21:52.769Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=IDCWq5SHUAg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-17T03:21:52.816Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=sw69eNoKwX4",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-17T03:21:52.839Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/pibotspace/PiBot",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-17T03:21:52.918Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/muzhi-xie/penro-loop",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-17T03:21:53.034Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=5CVL7cGiEHo",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-17T03:21:53.069Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://embeddings.au/ai-coding-tools/pi/",
+		"reason": "blocked name: pi",
+		"blacklisted_at": "2026-12-17T03:21:53.104Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ekjWZNXcfCk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-17T03:21:53.178Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@yansongda/pi-provider-degrade",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-17T03:21:53.202Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-ete-knowledge",
+		"reason": "Duplicate entry - same GitHub identifier https://github.com/eteitaxiv/pi-extensions as pi-ete-ask (higher weekly downloads: 366 vs 314)",
+		"blacklisted_at": "2026-12-17T03:28:05.876Z",
+		"source": "manual"
 	}
 ]

@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Predicts reusable prompt-cache prefixes when Pi switches model or reasoning lanes.",
   "metadata": {
-    "github_url": "https://github.com/IgorWarzocha/howaboua-pi-stuff",
+    "github_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff",
     "npm_name": "@howaboua/pi-cache-hit-predictor",
     "description": "Predicts reusable prompt-cache prefixes when Pi switches model or reasoning lanes.",
     "keywords": [
@@ -16,11 +16,11 @@
       "cache-prediction",
       "model-switching"
     ],
-    "version": "0.0.1",
-    "published_at": "2026-07-18T09:32:03.257Z",
-    "npm_downloads_monthly": 43667,
-    "npm_downloads_weekly": 24280,
-    "npm_score_final": 30.761295,
+    "version": "0.0.2",
+    "published_at": "2026-12-16T19:01:27.847Z",
+    "npm_downloads_monthly": 48240,
+    "npm_downloads_weekly": 26036,
+    "npm_score_final": 33.027092,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
