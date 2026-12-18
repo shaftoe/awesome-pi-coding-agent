@@ -1,0 +1,34 @@
+{
+  "id": "pi-omp-crowllm",
+  "name": "pi-omp-crowllm",
+  "url": "https://www.npmjs.com/package/pi-omp-crowllm",
+  "source": "npm-search",
+  "description": "Dynamic CrowLLM provider for Pi and Oh My Pi with live pricing, model metadata and benchmark scores.",
+  "metadata": {
+    "github_url": "https://github.com/cheeseonamonkey/pi-omp-CrowLLM",
+    "npm_name": "pi-omp-crowllm",
+    "description": "Dynamic CrowLLM provider for Pi and Oh My Pi with live pricing, model metadata and benchmark scores.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "omp",
+      "omp-plugin",
+      "oh-my-pi",
+      "crowllm",
+      "llm",
+      "provider",
+      "benchmarks"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-17T22:03:48.653Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

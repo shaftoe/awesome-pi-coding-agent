@@ -1,0 +1,25 @@
+{
+  "id": "qing-2114-Pi-Desktop",
+  "name": "qing-2114-Pi-Desktop",
+  "url": "https://github.com/qing-2114/Pi-Desktop",
+  "source": "github-search",
+  "description": "Pi Desktop - AI Coding Workbench powered by Pi Coding Agent",
+  "metadata": {
+    "github_url": "https://github.com/qing-2114/Pi-Desktop",
+    "repo_full_name": "qing-2114/Pi-Desktop",
+    "description": "Pi Desktop - AI Coding Workbench powered by Pi Coding Agent",
+    "stars": 3,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-16T18:05:50Z",
+    "pushed_at": "2026-12-17T16:35:16Z",
+    "updated_at": "2026-12-17T11:33:15Z",
+    "size": 2459,
+    "license": null,
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "misc"
+}

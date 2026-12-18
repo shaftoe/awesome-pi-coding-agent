@@ -1,0 +1,25 @@
+{
+  "id": "@knickknacklabs/pi-session-inbox",
+  "name": "@knickknacklabs/pi-session-inbox",
+  "url": "https://www.npmjs.com/package/@knickknacklabs/pi-session-inbox",
+  "source": "npm-search",
+  "description": "Submits prompts to a live Pi session over a Unix socket.",
+  "metadata": {
+    "github_url": "https://github.com/KnickKnackLabs/chortle",
+    "npm_name": "@knickknacklabs/pi-session-inbox",
+    "description": "Submits prompts to a live Pi session over a Unix socket.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.2.2",
+    "published_at": "2026-12-17T04:31:56.398Z",
+    "npm_downloads_monthly": 623,
+    "npm_downloads_weekly": 623,
+    "npm_score_final": 18.293188,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "JensonChoi-neon-defense-qwen-4",
+  "name": "JensonChoi-neon-defense-qwen-4",
+  "url": "https://github.com/JensonChoi/neon-defense-qwen-4",
+  "source": "github-search",
+  "description": "A 3D cyberpunk themed tower defense game built with Qwen4–35B-A3B (3-bit) and Pi coding agent.",
+  "metadata": {
+    "github_url": "https://github.com/JensonChoi/neon-defense-qwen-4",
+    "repo_full_name": "JensonChoi/neon-defense-qwen-4",
+    "description": "A 3D cyberpunk themed tower defense game built with Qwen4–35B-A3B (3-bit) and Pi coding agent.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-17T07:09:38Z",
+    "pushed_at": "2026-12-17T09:03:47Z",
+    "updated_at": "2026-12-17T09:57:08Z",
+    "size": 5232,
+    "license": null,
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "A dynamic HUD footer for Pi, ported from Sakura Zentui Footer.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/Rinisnotarobot/rinco-pi-hud",
     "npm_name": "rinco-pi-hud",
     "description": "A dynamic HUD footer for Pi, ported from Sakura Zentui Footer.",
@@ -16,14 +15,15 @@
       "hud",
       "sakura"
     ],
-    "version": "1.6.1",
-    "published_at": "2026-10-23T03:19:33.013Z",
-    "npm_downloads_monthly": 344,
-    "npm_downloads_weekly": 93,
-    "npm_score_final": 16.35501,
+    "version": "1.7.0",
+    "published_at": "2026-12-15T08:44:51.325Z",
+    "npm_downloads_monthly": 350,
+    "npm_downloads_weekly": 68,
+    "npm_score_final": 17.511213,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

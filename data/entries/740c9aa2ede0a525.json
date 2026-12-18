@@ -10,7 +10,7 @@
     "description": "Open-source transportation AI agent harness powered by Pi, with GIS, agent skills, tool execution, traffic data analysis, and an interactive desktop workspace.",
     "stars": 9,
     "forks": 4,
-    "open_issues": 1,
+    "open_issues": 2,
     "topics": [
       "agent-harness",
       "agent-skills",

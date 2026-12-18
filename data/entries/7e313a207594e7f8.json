@@ -1,0 +1,29 @@
+{
+  "id": "@rogeecn/pi-hindsight",
+  "name": "@rogeecn/pi-hindsight",
+  "url": "https://www.npmjs.com/package/@rogeecn/pi-hindsight",
+  "source": "npm-search",
+  "description": "Hindsight self-hosted memory extension for Pi",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@rogeecn/pi-hindsight",
+    "description": "Hindsight self-hosted memory extension for Pi",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "hindsight",
+      "memory"
+    ],
+    "version": "2.9.0",
+    "published_at": "2026-12-18T00:39:45.023Z",
+    "npm_downloads_monthly": 1275,
+    "npm_downloads_weekly": 1275,
+    "npm_score_final": 20.568497,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

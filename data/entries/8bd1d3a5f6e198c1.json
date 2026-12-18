@@ -10,7 +10,7 @@
     "description": "Persistent infinite memory with profiles, background agents, and conversation imports for Pi.",
     "stars": 465,
     "forks": 42,
-    "open_issues": 33,
+    "open_issues": 35,
     "topics": [
       "memory",
       "optchat",
@@ -19,9 +19,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-04T22:20:47Z",
-    "pushed_at": "2026-12-16T23:37:45Z",
+    "pushed_at": "2026-12-17T19:39:02Z",
     "updated_at": "2026-12-15T02:02:13Z",
-    "size": 3655,
+    "size": 3665,
     "license": "NOASSERTION",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },
