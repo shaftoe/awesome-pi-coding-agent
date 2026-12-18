@@ -3,11 +3,11 @@
   "name": "Pi Coding Agent: The SDK Is the Real Reason to Care",
   "url": "https://thomas-wiegold.com/blog/pi-coding-agent/",
   "source": "brave-web-search",
-  "description": "A week with the Pi coding agent: the CLI is solid, but the TypeScript SDK is what makes it worth switching. Setup, extensions, and a working build.",
+  "description": "npm install -g --ignore-scripts @earendil-works/pi-coding-agent Or curl -fsSL https://pi.dev/install.sh | sh if you'd rather have the…",
   "metadata": {
     "title": "Pi Coding Agent: The SDK Is the Real Reason to Care",
     "name": "Pi Coding Agent: The SDK Is the Real Reason to Care",
-    "description": "A week with the Pi coding agent: the CLI is solid, but the TypeScript SDK is what makes it worth switching. Setup, extensions, and a working build.",
+    "description": "npm install -g --ignore-scripts @earendil-works/pi-coding-agent Or curl -fsSL https://pi.dev/install.sh | sh if you'd rather have the…",
     "published_at": "2026-08-15T14:00:00",
     "source_site": "Thomas Wiegold",
     "source_url": "https://thomas-wiegold.com/blog/pi-coding-agent/",

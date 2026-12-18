@@ -10,7 +10,7 @@
     "description": "pi desktop AI workspace",
     "stars": 20,
     "forks": 3,
-    "open_issues": 2,
+    "open_issues": 4,
     "topics": [
       "ai-coding-assistant",
       "electron",
@@ -23,7 +23,7 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-07-31T15:48:35Z",
-    "pushed_at": "2026-12-16T14:12:03Z",
+    "pushed_at": "2026-12-18T01:06:05Z",
     "updated_at": "2026-12-16T09:42:40Z",
     "size": 291691,
     "license": "MIT",

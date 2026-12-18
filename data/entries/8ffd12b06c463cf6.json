@@ -8,7 +8,7 @@
     "github_url": "https://github.com/avatsaev/pi-studio",
     "repo_full_name": "avatsaev/pi-studio",
     "description": "Run Pi coding agents in the background, on any machine, and attach from anywhere.",
-    "stars": 18,
+    "stars": 16,
     "forks": 2,
     "open_issues": 1,
     "topics": [
@@ -20,7 +20,7 @@
     "archived": false,
     "created_at": "2026-06-26T15:27:08Z",
     "pushed_at": "2026-12-16T12:25:36Z",
-    "updated_at": "2026-12-15T11:09:33Z",
+    "updated_at": "2026-12-17T19:20:35Z",
     "size": 27211,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

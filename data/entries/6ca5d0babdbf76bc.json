@@ -9,8 +9,8 @@
     "repo_full_name": "shaftoe/awesome-pi-coding-agent",
     "description": "An auto-discovered, LLM curated directory of resources for the Pi Coding Agent ecosystem. Updated daily.",
     "stars": 212,
-    "forks": 34,
-    "open_issues": 7,
+    "forks": 36,
+    "open_issues": 9,
     "topics": [
       "awesome-list",
       "pi-coding-agent"
@@ -18,9 +18,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-04-21T14:07:40Z",
-    "pushed_at": "2026-12-17T02:05:56Z",
+    "pushed_at": "2026-12-18T01:09:49Z",
     "updated_at": "2026-12-16T23:09:22Z",
-    "size": 136265,
+    "size": 140330,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

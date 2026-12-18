@@ -1,0 +1,25 @@
+{
+  "id": "ingur-pi-theme",
+  "name": "ingur-pi-theme",
+  "url": "https://github.com/ingur/pi-theme",
+  "source": "github-search",
+  "description": "My personal gruvbox material theme for pi, with a small status line",
+  "metadata": {
+    "github_url": "https://github.com/ingur/pi-theme",
+    "repo_full_name": "ingur/pi-theme",
+    "description": "My personal gruvbox material theme for pi, with a small status line",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-17T22:36:44Z",
+    "pushed_at": "2026-12-18T00:49:22Z",
+    "updated_at": "2026-12-17T22:36:53Z",
+    "size": 161,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

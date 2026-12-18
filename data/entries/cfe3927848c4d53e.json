@@ -8,7 +8,7 @@
     "github_url": "https://github.com/huang-sh/PiX",
     "repo_full_name": "huang-sh/PiX",
     "description": " A non-linear AI agent workbench — session is a tree: branch anytime, and context follows the branch",
-    "stars": 246,
+    "stars": 247,
     "forks": 23,
     "open_issues": 9,
     "topics": [
@@ -20,7 +20,7 @@
     "archived": false,
     "created_at": "2026-09-04T08:20:23Z",
     "pushed_at": "2026-12-13T09:09:13Z",
-    "updated_at": "2026-12-15T06:35:25Z",
+    "updated_at": "2026-12-17T10:49:03Z",
     "size": 19188,
     "license": "MPL-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

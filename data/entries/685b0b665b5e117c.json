@@ -1,0 +1,27 @@
+{
+  "id": "@thelya/pi-github-watch",
+  "name": "@thelya/pi-github-watch",
+  "url": "https://www.npmjs.com/package/@thelya/pi-github-watch",
+  "source": "npm-search",
+  "description": "Opt-in same-session GitHub comment and Actions run watches for Pi",
+  "metadata": {
+    "github_url": "https://github.com/Serali-Nerri/pi-Serraly",
+    "npm_name": "@thelya/pi-github-watch",
+    "description": "Opt-in same-session GitHub comment and Actions run watches for Pi",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "github"
+    ],
+    "version": "0.0.15",
+    "published_at": "2026-12-17T17:37:09.860Z",
+    "npm_downloads_monthly": 559,
+    "npm_downloads_weekly": 559,
+    "npm_score_final": 18.296879,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

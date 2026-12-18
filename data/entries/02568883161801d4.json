@@ -1,0 +1,36 @@
+{
+  "id": "@nethangabrielb/pi-orchestrate",
+  "name": "@nethangabrielb/pi-orchestrate",
+  "url": "https://www.npmjs.com/package/@nethangabrielb/pi-orchestrate",
+  "source": "npm-search",
+  "description": "Multi-model orchestration for Pi. Use a premium reasoning model to investigate, plan and review while a lower-cost coding model handles edits and tests.",
+  "metadata": {
+    "github_url": "https://github.com/nethangabrielb/pi-orchestrate",
+    "npm_name": "@nethangabrielb/pi-orchestrate",
+    "description": "Multi-model orchestration for Pi. Use a premium reasoning model to investigate, plan and review while a lower-cost coding model handles edits and tests.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "pi",
+      "orchestration",
+      "multi-model",
+      "model-delegation",
+      "coding-agent",
+      "reasoning",
+      "executor",
+      "token-efficiency",
+      "context-engineering"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-12-17T15:48:39.540Z",
+    "npm_downloads_monthly": 580,
+    "npm_downloads_weekly": 580,
+    "npm_score_final": 18.360907,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

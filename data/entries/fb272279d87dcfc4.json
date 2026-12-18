@@ -1,0 +1,31 @@
+{
+  "id": "@bluechatbox/pi-bluechatbox",
+  "name": "@bluechatbox/pi-bluechatbox",
+  "url": "https://www.npmjs.com/package/@bluechatbox/pi-bluechatbox",
+  "source": "npm-search",
+  "description": "Chat with your Pi agent from the BlueChatBox app on iPhone, Android, Mac and web",
+  "metadata": {
+    "github_url": "https://github.com/bluechatbox/pi-bluechatbox",
+    "npm_name": "@bluechatbox/pi-bluechatbox",
+    "description": "Chat with your Pi agent from the BlueChatBox app on iPhone, Android, Mac and web",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "bluechatbox",
+      "messenger",
+      "chat",
+      "mobile",
+      "telegram-alternative"
+    ],
+    "version": "0.3.2",
+    "published_at": "2026-12-17T23:40:20.412Z",
+    "npm_downloads_monthly": 509,
+    "npm_downloads_weekly": 226,
+    "npm_score_final": 17.993853,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
