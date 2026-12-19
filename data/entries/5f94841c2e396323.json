@@ -8,7 +8,7 @@
     "github_url": "https://github.com/CosmosMind-ai/RSI-Harness",
     "repo_full_name": "CosmosMind-ai/RSI-Harness",
     "description": "RSIH — versionable, shareable agent harness: Pi coding agent + Genome config layer",
-    "stars": 300,
+    "stars": 299,
     "forks": 34,
     "open_issues": 12,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-09-03T08:45:37Z",
     "pushed_at": "2026-10-10T12:02:25Z",
-    "updated_at": "2026-12-14T07:03:52Z",
+    "updated_at": "2026-12-18T04:01:12Z",
     "size": 383,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

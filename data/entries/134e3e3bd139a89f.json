@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Federated agent-to-agent channel for Pi sessions: send, ask and reply across machines, with the broker, the CLI and the roster.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/IAI-00-IAI/gentle-intercom",
     "npm_name": "gentle-intercom",
     "description": "Federated agent-to-agent channel for Pi sessions: send, ask and reply across machines, with the broker, the CLI and the roster.",
@@ -33,7 +34,6 @@
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-coding-agent"
   },
   "category": "extension"

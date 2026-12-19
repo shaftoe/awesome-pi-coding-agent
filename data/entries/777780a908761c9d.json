@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_kieran.build_pi-agent-config-guide",
+  "name": "Pi Agent Configuration Guide: Crafting Your Custom AI Coding Assistant — Kieran Zhang",
+  "url": "https://kieran.build/blog/pi-agent-config-guide/",
+  "source": "brave-web-search",
+  "description": "A Pi Package is another high-level abstraction: simply put, it is a bundled collection of extensions, skills, prompt templates, or themes. This makes Pi setups straightforward to distribute and install via Git or npm. It resembles a distribution concept, but with modular coexistence: a single ...",
+  "metadata": {
+    "title": "Pi Agent Configuration Guide: Crafting Your Custom AI Coding Assistant — Kieran Zhang",
+    "name": "Pi Agent Configuration Guide: Crafting Your Custom AI Coding Assistant — Kieran Zhang",
+    "description": "A Pi Package is another high-level abstraction: simply put, it is a bundled collection of extensions, skills, prompt templates, or themes. This makes Pi setups straightforward to distribute and install via Git or npm. It resembles a distribution concept, but with modular coexistence: a single ...",
+    "published_at": "2026-05-30T00:00:00",
+    "source_site": "Kieran Zhang",
+    "source_url": "https://kieran.build/blog/pi-agent-config-guide/",
+    "discovery_hint": "brave:pi-package"
+  },
+  "category": "article"
+}

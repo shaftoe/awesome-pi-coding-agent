@@ -1,0 +1,34 @@
+{
+  "id": "pi-acp-antigravity",
+  "name": "pi-acp-antigravity",
+  "url": "https://www.npmjs.com/package/pi-acp-antigravity",
+  "source": "npm-search",
+  "description": "Zero-dependency, ToS-compliant Hybrid ACP bridge connecting Pi (terminal TUI and RPC UIs) to Google Antigravity (agy) with native mirror tool rendering, buffered MCP bridging, and zero thinking-stream pollution.",
+  "metadata": {
+    "github_url": "https://github.com/ShrimpSoftware/pi-acp-antigravity",
+    "npm_name": "pi-acp-antigravity",
+    "description": "Zero-dependency, ToS-compliant Hybrid ACP bridge connecting Pi (terminal TUI and RPC UIs) to Google Antigravity (agy) with native mirror tool rendering, buffered MCP bridging, and zero thinking-stream pollution.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "pi-provider",
+      "pi-rpc",
+      "antigravity",
+      "google-antigravity",
+      "agy",
+      "acp",
+      "mcp"
+    ],
+    "version": "0.2.3",
+    "published_at": "2026-12-18T17:43:38.124Z",
+    "npm_downloads_monthly": 928,
+    "npm_downloads_weekly": 928,
+    "npm_score_final": 19.753353,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

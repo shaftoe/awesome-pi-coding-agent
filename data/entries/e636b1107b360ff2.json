@@ -1,0 +1,29 @@
+{
+  "id": "@xzzpig/pi-sessions",
+  "name": "@xzzpig/pi-sessions",
+  "url": "https://www.npmjs.com/package/@xzzpig/pi-sessions",
+  "source": "npm-search",
+  "description": "Browse, archive, restore and resume pi sessions, including their subagent sessions; local fork of Sion10032/pi-sessions with sidecar archive metadata and progressive, on-demand session loading.",
+  "metadata": {
+    "github_url": "https://github.com/xzzpig/pi-extensions",
+    "npm_name": "@xzzpig/pi-sessions",
+    "description": "Browse, archive, restore and resume pi sessions, including their subagent sessions; local fork of Sion10032/pi-sessions with sidecar archive metadata and progressive, on-demand session loading.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "session",
+      "archive",
+      "resume"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-18T17:59:58.106Z",
+    "npm_downloads_monthly": 538,
+    "npm_downloads_weekly": 538,
+    "npm_score_final": 18.05208,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
