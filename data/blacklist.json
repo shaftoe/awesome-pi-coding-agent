@@ -76631,5 +76631,165 @@
 			"sourceName": "youtube",
 			"query": "youtube:pi-package"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=vpZqWJJqrOI",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-19T02:13:15.854Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=3Hghdpas8Eg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:15.936Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=qm-u5GAlOUo",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:16.068Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=XoWvbLrYxLo",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:16.112Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=G7-tfKV4DjA",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-19T02:13:16.251Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/gavmor/pi-hypergraph-memory",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:16.288Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=2jM1lN43Qbc",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:16.351Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=pbzB4L7sc5s",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:16.491Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=V1TM5RkwPPw",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-19T02:13:16.534Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=V8A1ly6yXWg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:16.592Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=b191fPYL7a0",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:16.645Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=WLynUsSs8IM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:16.849Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://stencil.so/blog/joining-fal",
+		"reason": "non-compatible fork signal: \"oh-my-pi\"",
+		"blacklisted_at": "2026-12-19T02:13:16.939Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "hackernews",
+			"query": "hackernews:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=gvp4JOLVKy0",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:17.111Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=DfY0b0xY-SU",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:17.218Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=70gHVib79Jk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-19T02:13:17.265Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
 	}
 ]

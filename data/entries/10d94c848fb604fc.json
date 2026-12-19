@@ -1,0 +1,25 @@
+{
+  "id": "Ct3ch-pi-matrix",
+  "name": "Ct3ch-pi-matrix",
+  "url": "https://github.com/Ct3ch/pi-matrix",
+  "source": "github-search",
+  "description": "A simple Matrix theme for Pi agent with working digital rain braille spinner",
+  "metadata": {
+    "github_url": "https://github.com/Ct3ch/pi-matrix",
+    "repo_full_name": "Ct3ch/pi-matrix",
+    "description": "A simple Matrix theme for Pi agent with working digital rain braille spinner",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-18T22:19:34Z",
+    "pushed_at": "2026-12-19T01:01:49Z",
+    "updated_at": "2026-12-18T22:20:42Z",
+    "size": 298,
+    "license": null,
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "extension"
+}

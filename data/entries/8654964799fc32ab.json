@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Compaction with teeth: Drex cuts the session instead of summarising it, word for word, and recall brings back what was cut. 90% of what the agent knew still answered at a third of the window. For pi, OpenCode, Hermes Agent, mini-swe-agent and the OpenHand",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/nace-ai/drexpactor",
     "npm_name": "@nace-ai/drexpactor",
     "description": "Compaction with teeth: Drex cuts the session instead of summarising it, word for word, and recall brings back what was cut. 90% of what the agent knew still answered at a third of the window. For pi, OpenCode, Hermes Agent, mini-swe-agent and the OpenHand",
@@ -28,11 +29,10 @@
     "published_at": "2026-12-17T17:10:06.273Z",
     "npm_downloads_monthly": 425,
     "npm_downloads_weekly": 425,
-    "npm_score_final": 17.36098,
+    "npm_score_final": 17.249954,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

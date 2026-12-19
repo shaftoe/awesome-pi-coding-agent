@@ -1,0 +1,20 @@
+{
+  "id": "YT_HCBne6T8Ya0",
+  "name": "pi-swarm: Local Multi-Agent Coding with llama.cpp",
+  "url": "https://youtube.com/watch?v=HCBne6T8Ya0",
+  "source": "youtube-search",
+  "description": "pi-swarm by huggingface: https://github.com/huggingface/pi-swarm pi-swarm is a Hugging Face extension for Pi that coordinates ...",
+  "metadata": {
+    "title": "pi-swarm: Local Multi-Agent Coding with llama.cpp",
+    "name": "pi-swarm: Local Multi-Agent Coding with llama.cpp",
+    "description": "pi-swarm by huggingface: https://github.com/huggingface/pi-swarm pi-swarm is a Hugging Face extension for Pi that coordinates ...",
+    "channel": "Alex Hitt",
+    "published_at": "2026-12-18T18:15:15Z",
+    "thumbnail": "https://i.ytimg.com/vi/HCBne6T8Ya0/hqdefault.jpg",
+    "views": 120,
+    "likes": 6,
+    "comments": 0,
+    "discovery_hint": "youtube:pi-package"
+  },
+  "category": "video"
+}

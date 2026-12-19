@@ -1,0 +1,28 @@
+{
+  "id": "@zgltyq/rpiv-todo",
+  "name": "@zgltyq/rpiv-todo",
+  "url": "https://www.npmjs.com/package/@zgltyq/rpiv-todo",
+  "source": "npm-search",
+  "description": "Pi extension. A todo list for the model, rendered as a live overlay that survives /reload and conversation compaction, with a reminder that keeps stale tasks from staying open. Fork of @juicesharp/rpiv-todo.",
+  "metadata": {
+    "github_url": "https://github.com/ZGltYQ/rpiv-todo",
+    "npm_name": "@zgltyq/rpiv-todo",
+    "description": "Pi extension. A todo list for the model, rendered as a live overlay that survives /reload and conversation compaction, with a reminder that keeps stale tasks from staying open. Fork of @juicesharp/rpiv-todo.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "rpiv",
+      "todo"
+    ],
+    "version": "2.17.1",
+    "published_at": "2026-12-11T14:21:36.215Z",
+    "npm_downloads_monthly": 522,
+    "npm_downloads_weekly": 522,
+    "npm_score_final": 17.955095,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

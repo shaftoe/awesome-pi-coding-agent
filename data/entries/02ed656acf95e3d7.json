@@ -1,0 +1,31 @@
+{
+  "id": "pi-lean-usage",
+  "name": "pi-lean-usage",
+  "url": "https://www.npmjs.com/package/pi-lean-usage",
+  "source": "npm-search",
+  "description": "/usage for Pi: what's left on your Claude, ChatGPT, Copilot, Kimi, OpenCode Go and Z.AI plans and your OpenRouter, DeepSeek, Moonshot and Vercel balances. Found from your logins, fetched only when you ask. No tools, no prompt cost.",
+  "metadata": {
+    "github_url": "https://github.com/awesamarth/pi-lean-usage",
+    "npm_name": "pi-lean-usage",
+    "description": "/usage for Pi: what's left on your Claude, ChatGPT, Copilot, Kimi, OpenCode Go and Z.AI plans and your OpenRouter, DeepSeek, Moonshot and Vercel balances. Found from your logins, fetched only when you ask. No tools, no prompt cost.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "extension",
+      "usage",
+      "quota",
+      "limits"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-12T00:17:24.801Z",
+    "npm_downloads_monthly": 402,
+    "npm_downloads_weekly": 402,
+    "npm_score_final": 16.953247,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
