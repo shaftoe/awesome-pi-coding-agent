@@ -1,0 +1,27 @@
+{
+  "id": "@k03mad/pi-cmd-btw",
+  "name": "@k03mad/pi-cmd-btw",
+  "url": "https://www.npmjs.com/package/@k03mad/pi-cmd-btw",
+  "source": "npm-search",
+  "description": "Ask a side question in Pi without interrupting the current task",
+  "metadata": {
+    "github_url": "https://github.com/k03mad/pi-cmd-btw",
+    "npm_name": "@k03mad/pi-cmd-btw",
+    "description": "Ask a side question in Pi without interrupting the current task",
+    "keywords": [
+      "btw",
+      "pi-extension",
+      "pi-package"
+    ],
+    "version": "0.1.7",
+    "published_at": "2026-12-19T22:28:18.714Z",
+    "npm_downloads_monthly": 1073,
+    "npm_downloads_weekly": 1073,
+    "npm_score_final": 19.71885,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

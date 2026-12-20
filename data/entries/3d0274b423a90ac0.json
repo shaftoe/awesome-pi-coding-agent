@@ -1,0 +1,35 @@
+{
+  "id": "gmail-imap-mcp",
+  "name": "gmail-imap-mcp",
+  "url": "https://www.npmjs.com/package/gmail-imap-mcp",
+  "source": "npm-search",
+  "description": "Gmail and any IMAP mailbox for AI agents: MCP server + CLI. Sign in with an app password or with your own OAuth client (Google Cloud Personal mode).",
+  "metadata": {
+    "github_url": "https://github.com/gouravraghuwanshi/gmail-imap-mcp",
+    "npm_name": "gmail-imap-mcp",
+    "description": "Gmail and any IMAP mailbox for AI agents: MCP server + CLI. Sign in with an app password or with your own OAuth client (Google Cloud Personal mode).",
+    "keywords": [
+      "gmail",
+      "mcp",
+      "model-context-protocol",
+      "imap",
+      "smtp",
+      "email",
+      "mail",
+      "cli",
+      "agent",
+      "pi-package",
+      "app-password"
+    ],
+    "version": "0.3.2",
+    "published_at": "2026-12-19T09:08:16.560Z",
+    "npm_downloads_monthly": 739,
+    "npm_downloads_weekly": 739,
+    "npm_score_final": 18.55483,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

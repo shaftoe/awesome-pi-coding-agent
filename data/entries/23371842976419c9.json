@@ -1,0 +1,31 @@
+{
+  "id": "pi-project-rules",
+  "name": "pi-project-rules",
+  "url": "https://www.npmjs.com/package/pi-project-rules",
+  "source": "npm-search",
+  "description": "Project-local rules registry for pi: deterministic schema/doc-hash validation, tool-call matchers, read-the-runbook gate, single-use human confirm, rules-surface write protection, snapshot/diff drift gates and tamper detection.",
+  "metadata": {
+    "github_url": "https://github.com/xiaquwan1001/pi-plugins-src",
+    "npm_name": "pi-project-rules",
+    "description": "Project-local rules registry for pi: deterministic schema/doc-hash validation, tool-call matchers, read-the-runbook gate, single-use human confirm, rules-surface write protection, snapshot/diff drift gates and tamper detection.",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "project-rules",
+      "guardrails",
+      "human-approval"
+    ],
+    "version": "0.2.2",
+    "published_at": "2026-12-19T09:13:58.878Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

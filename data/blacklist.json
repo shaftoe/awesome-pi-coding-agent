@@ -76791,5 +76791,191 @@
 			"sourceName": "youtube",
 			"query": "youtube:pi-package"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Xm1Qm-gujDU",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-20T01:59:42.582Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-reload-queue",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-20T01:59:42.682Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=tNpYOlA_fSY",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:42.728Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Kt5mt4i1pgE",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:42.753Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=0ddjb-Fbc-c",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:42.764Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pinpoint-cli",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:42.803Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=JcSWGL67NlA",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-20T01:59:42.82Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://github.com/MichelKerkmeester/skilled_harness-for-spec-driven-loops",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:42.891Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=hr4XS8RGX7U",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:42.928Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/jaden0747/agent-kit",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:42.963Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-audit-trail",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:42.976Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=aCnKrFLJc3I",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-20T01:59:43.079Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=tHpM7gvkKBk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:43.132Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=quLR5i9zuok",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:43.159Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@voracompute/cli",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:43.178Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=eZ74x6dVYes",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-20T01:59:43.188Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/jerviscui/omp-theme-cycle",
+		"reason": "non-compatible fork signal: \"oh-my-pi\"",
+		"blacklisted_at": "2026-12-20T01:59:43.216Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@kaushal1234/pinpoint",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-20T01:59:43.232Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/jperezg93-cloud/Wrbycker---PixelBoard-Theme-Creador",
+		"reason": "Not about Pi coding agent (pi.dev): about PixelBoard/Gboard theme generation for Android keyboards, unrelated to pi.dev ecosystem",
+		"blacklisted_at": "2026-12-20T02:03:55.668Z",
+		"source": "manual"
 	}
 ]

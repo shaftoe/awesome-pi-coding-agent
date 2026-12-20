@@ -1,0 +1,29 @@
+{
+  "id": "@k03mad/pi-ui-rounded",
+  "name": "@k03mad/pi-ui-rounded",
+  "url": "https://www.npmjs.com/package/@k03mad/pi-ui-rounded",
+  "source": "npm-search",
+  "description": "Round the corners of messages and tool output in Pi’s fullscreen transcript",
+  "metadata": {
+    "github_url": "https://github.com/k03mad/pi-ui-rounded",
+    "npm_name": "@k03mad/pi-ui-rounded",
+    "description": "Round the corners of messages and tool output in Pi’s fullscreen transcript",
+    "keywords": [
+      "kitty-graphics",
+      "pi-extension",
+      "pi-package",
+      "rounded-corners",
+      "tui"
+    ],
+    "version": "0.2.4",
+    "published_at": "2026-12-19T22:29:26.324Z",
+    "npm_downloads_monthly": 460,
+    "npm_downloads_weekly": 460,
+    "npm_score_final": 17.070068,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

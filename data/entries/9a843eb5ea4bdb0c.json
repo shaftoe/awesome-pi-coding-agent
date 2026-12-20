@@ -1,0 +1,29 @@
+{
+  "id": "@k03mad/pi-config-backup",
+  "name": "@k03mad/pi-config-backup",
+  "url": "https://www.npmjs.com/package/@k03mad/pi-config-backup",
+  "source": "npm-search",
+  "description": "Back up Pi configuration to ZIP files on session start or with /backup, with custom exclusions and automatic rotation",
+  "metadata": {
+    "github_url": "https://github.com/k03mad/pi-config-backup",
+    "npm_name": "@k03mad/pi-config-backup",
+    "description": "Back up Pi configuration to ZIP files on session start or with /backup, with custom exclusions and automatic rotation",
+    "keywords": [
+      "backup",
+      "config",
+      "pi-extension",
+      "pi-package",
+      "zip"
+    ],
+    "version": "0.1.7",
+    "published_at": "2026-12-19T23:49:51.210Z",
+    "npm_downloads_monthly": 941,
+    "npm_downloads_weekly": 941,
+    "npm_score_final": 19.424929,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

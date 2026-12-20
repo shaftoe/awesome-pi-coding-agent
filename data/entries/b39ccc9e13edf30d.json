@@ -1,0 +1,33 @@
+{
+  "id": "@99percentpeople/pi-computer-use",
+  "name": "@99percentpeople/pi-computer-use",
+  "url": "https://www.npmjs.com/package/@99percentpeople/pi-computer-use",
+  "source": "npm-search",
+  "description": "Screen coordinates, screenshots, mouse and keyboard input, focus and UI inspection on local or SSH Remote desktops",
+  "metadata": {
+    "github_url": "https://github.com/99percentpeople/pi-extensions",
+    "npm_name": "@99percentpeople/pi-computer-use",
+    "description": "Screen coordinates, screenshots, mouse and keyboard input, focus and UI inspection on local or SSH Remote desktops",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "coding-agent",
+      "computer-use",
+      "desktop",
+      "mouse",
+      "keyboard",
+      "screenshot",
+      "automation"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-19T11:21:35.258Z",
+    "npm_downloads_monthly": 602,
+    "npm_downloads_weekly": 602,
+    "npm_score_final": 18.16301,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -8,7 +8,7 @@
     "github_url": "https://github.com/shaftoe/pi-coding-agent-action",
     "repo_full_name": "shaftoe/pi-coding-agent-action",
     "description": "GitHub action to integrate https://pi.dev/ coding agent with GitHub-compatible CI/CD, issues and PRs",
-    "stars": 82,
+    "stars": 83,
     "forks": 27,
     "open_issues": 6,
     "topics": [
@@ -22,7 +22,7 @@
     "archived": false,
     "created_at": "2026-03-21T21:59:59Z",
     "pushed_at": "2026-12-11T21:45:56Z",
-    "updated_at": "2026-12-09T09:57:49Z",
+    "updated_at": "2026-12-19T23:17:33Z",
     "size": 228254,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
