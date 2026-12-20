@@ -18,10 +18,10 @@
       "pi"
     ],
     "language": "TypeScript",
-    "archived": false,
+    "archived": true,
     "created_at": "2026-10-19T19:43:16Z",
     "pushed_at": "2026-10-23T09:24:14Z",
-    "updated_at": "2026-10-23T09:24:15Z",
+    "updated_at": "2026-12-19T21:42:28Z",
     "size": 22,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-theme language:TypeScript"

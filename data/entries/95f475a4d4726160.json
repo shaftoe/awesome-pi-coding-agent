@@ -9,7 +9,7 @@
     "repo_full_name": "RexVane/PiWeb",
     "description": "Self-hosted desktop & mobile web UI for Pi Coding Agent — AI coding chat, file diffs, Git growth tree, MCP, session import (Claude Code, Codex, OpenCode), and Cloudflare QR tunnel.",
     "stars": 10,
-    "forks": 5,
+    "forks": 6,
     "open_issues": 0,
     "topics": [
       "ai-agent",

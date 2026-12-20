@@ -1,0 +1,29 @@
+{
+  "id": "pi-auto-bg",
+  "name": "pi-auto-bg",
+  "url": "https://www.npmjs.com/package/pi-auto-bg",
+  "source": "npm-search",
+  "description": "Background command plugin extracted from pi-auto: registers auto_bg (run/list/tail/cancel) that wakes the owning session when a detached command finishes, with timeout kill fallback and bg/.json ownership. Depends on pi-auto-core / pi-session-inject",
+  "metadata": {
+    "github_url": "https://github.com/xiaquwan1001/pi-plugins-src",
+    "npm_name": "pi-auto-bg",
+    "description": "Background command plugin extracted from pi-auto: registers auto_bg (run/list/tail/cancel) that wakes the owning session when a detached command finishes, with timeout kill fallback and bg/<pid>.json ownership. Depends on pi-auto-core / pi-session-inject ",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "auto",
+      "background"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-19T11:50:28.257Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

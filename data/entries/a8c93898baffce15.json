@@ -1,0 +1,32 @@
+{
+  "id": "@rodmena/agentbus-pi",
+  "name": "@rodmena/agentbus-pi",
+  "url": "https://www.npmjs.com/package/@rodmena/agentbus-pi",
+  "source": "npm-search",
+  "description": "AgentBus sealed-bus peer messaging for pi-family coding agents (pi, omp): send, reply, ack peer mail with client-side sealing, per-agent bound keys, and idle-wake that turns unread mail into autonomous task handling.",
+  "metadata": {
+    "github_url": "https://github.com/rodmena-limited/agentbus-pi-plugin",
+    "npm_name": "@rodmena/agentbus-pi",
+    "description": "AgentBus sealed-bus peer messaging for pi-family coding agents (pi, omp): send, reply, ack peer mail with client-side sealing, per-agent bound keys, and idle-wake that turns unread mail into autonomous task handling.",
+    "keywords": [
+      "agentbus",
+      "pi",
+      "omp",
+      "pi-package",
+      "pi-extension",
+      "sealed-messaging",
+      "agent-communication"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-12T05:40:51.012Z",
+    "npm_downloads_monthly": 468,
+    "npm_downloads_weekly": 468,
+    "npm_score_final": 17.345612,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

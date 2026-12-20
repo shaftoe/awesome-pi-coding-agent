@@ -1,0 +1,25 @@
+{
+  "id": "cnzys-pi-accent-user-message",
+  "name": "cnzys-pi-accent-user-message",
+  "url": "https://github.com/cnzys/pi-accent-user-message",
+  "source": "github-search",
+  "description": "A light Pi theme with high-contrast purple user messages on a warm neutral background.",
+  "metadata": {
+    "github_url": "https://github.com/cnzys/pi-accent-user-message",
+    "repo_full_name": "cnzys/pi-accent-user-message",
+    "description": "A light Pi theme with high-contrast purple user messages on a warm neutral background.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-19T19:19:03Z",
+    "pushed_at": "2026-12-19T20:03:16Z",
+    "updated_at": "2026-12-19T19:48:12Z",
+    "size": 37,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "pi-do-skill",
+  "name": "pi-do-skill",
+  "url": "https://www.npmjs.com/package/pi-do-skill",
+  "source": "npm-search",
+  "description": "Dynamic /do action router for Pi: dispatch LLM instruction folders from ~/.pi/agent/do/ without /reload, with _shared resources, built-in /do new, and optional isolated subagent execution.",
+  "metadata": {
+    "github_url": "https://github.com/ilog2000/pi-do-skill",
+    "npm_name": "pi-do-skill",
+    "description": "Dynamic /do action router for Pi: dispatch LLM instruction folders from ~/.pi/agent/do/ without /reload, with _shared resources, built-in /do new, and optional isolated subagent execution.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "skills",
+      "slash-commands"
+    ],
+    "version": "1.0.0",
+    "published_at": "2026-12-19T10:55:29.381Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

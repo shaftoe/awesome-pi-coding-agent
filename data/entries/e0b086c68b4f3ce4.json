@@ -1,0 +1,28 @@
+{
+  "id": "@taylorcjensen/pi-automations",
+  "name": "@taylorcjensen/pi-automations",
+  "url": "https://www.npmjs.com/package/@taylorcjensen/pi-automations",
+  "source": "npm-search",
+  "description": "Store and run prompt jobs in Pi, with optional macOS launchd scheduling and Discord notifications.",
+  "metadata": {
+    "github_url": "https://github.com/taylorcjensen/pi-toolkit",
+    "npm_name": "@taylorcjensen/pi-automations",
+    "description": "Store and run prompt jobs in Pi, with optional macOS launchd scheduling and Discord notifications.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-toolkit",
+      "automations"
+    ],
+    "version": "1.0.1",
+    "published_at": "2026-12-12T22:07:48.163Z",
+    "npm_downloads_monthly": 546,
+    "npm_downloads_weekly": 546,
+    "npm_score_final": 17.853533,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

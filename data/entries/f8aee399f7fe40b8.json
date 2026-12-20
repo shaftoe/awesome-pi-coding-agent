@@ -1,0 +1,28 @@
+{
+  "id": "@k03mad/pi-session-name",
+  "name": "@k03mad/pi-session-name",
+  "url": "https://www.npmjs.com/package/@k03mad/pi-session-name",
+  "source": "npm-search",
+  "description": "Automatically name Pi sessions and update their titles as the conversation evolves",
+  "metadata": {
+    "github_url": "https://github.com/k03mad/pi-session-name",
+    "npm_name": "@k03mad/pi-session-name",
+    "description": "Automatically name Pi sessions and update their titles as the conversation evolves",
+    "keywords": [
+      "pi-extension",
+      "pi-package",
+      "session",
+      "title"
+    ],
+    "version": "0.1.8",
+    "published_at": "2026-12-19T23:48:32.542Z",
+    "npm_downloads_monthly": 955,
+    "npm_downloads_weekly": 955,
+    "npm_score_final": 19.357283,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
