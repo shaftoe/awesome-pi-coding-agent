@@ -10,7 +10,7 @@
     "description": "Everyday session tools, prompt shortcuts, and a guided setup for the Pi coding agent.",
     "stars": 10,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [
       "agents",
       "pi",
@@ -22,9 +22,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-04-13T16:44:51Z",
-    "pushed_at": "2026-12-18T20:03:15Z",
+    "pushed_at": "2026-12-21T01:39:39Z",
     "updated_at": "2026-12-18T08:26:30Z",
-    "size": 4359,
+    "size": 4476,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

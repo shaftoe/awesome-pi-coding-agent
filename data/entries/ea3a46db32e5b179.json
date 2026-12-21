@@ -1,0 +1,28 @@
+{
+  "id": "@yinheli/pi-web-search",
+  "name": "@yinheli/pi-web-search",
+  "url": "https://www.npmjs.com/package/@yinheli/pi-web-search",
+  "source": "npm-search",
+  "description": "Free web search and page fetch for pi, through Keenable's keyless public endpoints",
+  "metadata": {
+    "github_url": "https://github.com/yinheli/pi-web-search",
+    "npm_name": "@yinheli/pi-web-search",
+    "description": "Free web search and page fetch for pi, through Keenable's keyless public endpoints",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "web-search",
+      "keenable"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-13T19:24:00.556Z",
+    "npm_downloads_monthly": 475,
+    "npm_downloads_weekly": 475,
+    "npm_score_final": 16.974161,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

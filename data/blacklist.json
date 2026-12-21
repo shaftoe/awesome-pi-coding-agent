@@ -76977,5 +76977,145 @@
 		"reason": "Not about Pi coding agent (pi.dev): about PixelBoard/Gboard theme generation for Android keyboards, unrelated to pi.dev ecosystem",
 		"blacklisted_at": "2026-12-20T02:03:55.668Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=K6VffzPr13U",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-21T02:08:49.79Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/PinoyQ8/bazaar-republic-alpha",
+		"reason": "pi network crypto signal: \"pi network\"",
+		"blacklisted_at": "2026-12-21T02:08:49.878Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=C4M12ohGcI0",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-21T02:08:49.905Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Y3rM6CWq1fU",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-21T02:08:49.92Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=0r2hLdZgIEI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-21T02:08:50.109Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=3YezH5qc4_8",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-21T02:08:50.162Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=7OKj6UXUFwg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-21T02:08:50.232Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=MZfw8dYJeU8",
+		"reason": "pop culture pi signal: \"magnum p.i\"",
+		"blacklisted_at": "2026-12-21T02:08:50.278Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=okyGCmCdwzA",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-21T02:08:50.298Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/Echokovo/pi-share",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-21T02:08:50.342Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=lt9citf50BA",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-21T02:08:50.355Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-advisor-flow",
+		"reason": "Duplicate entry - same URL and npm identifier as existing entry 6e25f03ad0c1dc8d.json which has higher/equal popularity",
+		"blacklisted_at": "2026-12-21T02:12:40.583Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@aoshizuku/pi-provider",
+		"reason": "Duplicate entry - same URL and npm identifier as existing entry 84b9eb7380ba1b3c.json which has higher/equal popularity",
+		"blacklisted_at": "2026-12-21T02:12:44.522Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@nilskluewer/pi-gcp-agent-platform",
+		"reason": "Duplicate entry - same URL and npm identifier as existing entry 87be9a141ad69263.json which has higher/equal popularity",
+		"blacklisted_at": "2026-12-21T02:12:46.352Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-insomnia",
+		"reason": "Duplicate entry - same URL and npm identifier as existing entry 995bbc62ca138727.json which has higher/equal popularity",
+		"blacklisted_at": "2026-12-21T02:12:48.147Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@nilskluewer/pi-cost-transparency-statusline",
+		"reason": "Duplicate entry - same URL and npm identifier as existing entry 8f35af25cbe4138b.json which has higher/equal popularity",
+		"blacklisted_at": "2026-12-21T02:12:49.723Z",
+		"source": "manual"
 	}
 ]

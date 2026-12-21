@@ -1,0 +1,30 @@
+{
+  "id": "pi-auto-lease",
+  "name": "pi-auto-lease",
+  "url": "https://www.npmjs.com/package/pi-auto-lease",
+  "source": "npm-search",
+  "description": "Hub lease heartbeat plugin extracted from pi-auto: while this hub-managed session has waiting work (pending timer or running bg job) and keepAlive is on, renews POST /v1/sessions/:id/lease so hub idle eviction does not stop the session. Depends on pi-auto",
+  "metadata": {
+    "github_url": "https://github.com/xiaquwan1001/pi-plugins-src",
+    "npm_name": "pi-auto-lease",
+    "description": "Hub lease heartbeat plugin extracted from pi-auto: while this hub-managed session has waiting work (pending timer or running bg job) and keepAlive is on, renews POST /v1/sessions/:id/lease so hub idle eviction does not stop the session. Depends on pi-auto",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "auto",
+      "lease",
+      "hub"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-12-20T08:37:17.927Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

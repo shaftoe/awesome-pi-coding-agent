@@ -8,9 +8,9 @@
     "github_url": "https://github.com/vercel-labs/durable-harness",
     "repo_full_name": "vercel-labs/durable-harness",
     "description": "Durable coding-agent harnesses (Claude Code, Codex, OpenCode, Pi, fx) on a Workflow SDK World",
-    "stars": 363,
-    "forks": 29,
-    "open_issues": 32,
+    "stars": 364,
+    "forks": 30,
+    "open_issues": 34,
     "topics": [
       "agents",
       "claude-code",
@@ -25,7 +25,7 @@
     "archived": false,
     "created_at": "2026-10-16T04:54:47Z",
     "pushed_at": "2026-12-01T17:39:06Z",
-    "updated_at": "2026-12-19T15:20:09Z",
+    "updated_at": "2026-12-20T16:59:32Z",
     "size": 2746,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
