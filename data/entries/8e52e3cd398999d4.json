@@ -1,0 +1,31 @@
+{
+  "id": "mistgc-pi-tier-models",
+  "name": "mistgc-pi-tier-models",
+  "url": "https://github.com/mistgc/pi-tier-models",
+  "source": "github-search",
+  "description": "Pi extension that exposes three virtual tier models (big, middle, small) routed to physical models, with an interactive /tier configurator.",
+  "metadata": {
+    "github_url": "https://github.com/mistgc/pi-tier-models",
+    "repo_full_name": "mistgc/pi-tier-models",
+    "description": "Pi extension that exposes three virtual tier models (big, middle, small) routed to physical models, with an interactive /tier configurator.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-agents",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "virtual-models"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-15T06:04:54Z",
+    "pushed_at": "2026-12-20T06:20:12Z",
+    "updated_at": "2026-12-20T03:24:59Z",
+    "size": 209,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

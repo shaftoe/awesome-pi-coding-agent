@@ -1,0 +1,43 @@
+{
+  "id": "agent-token-saver",
+  "name": "agent-token-saver",
+  "url": "https://www.npmjs.com/package/agent-token-saver",
+  "source": "npm-search",
+  "description": "Token Saver by Osaka Research — local context window engine for 11 coding agents. Sandboxed execution, SQLite FTS5 search, session continuity.",
+  "metadata": {
+    "github_url": "https://github.com/Osaka-Research/token-saver",
+    "npm_name": "agent-token-saver",
+    "description": "Token Saver by Osaka Research — local context window engine for 11 coding agents. Sandboxed execution, SQLite FTS5 search, session continuity.",
+    "keywords": [
+      "claude-code",
+      "codex",
+      "gemini-cli",
+      "qwen-code",
+      "copilot-cli",
+      "vscode",
+      "opencode",
+      "pi",
+      "kiro",
+      "zcode",
+      "omp",
+      "mcp",
+      "context-window",
+      "token-saver",
+      "osaka-research",
+      "sandbox",
+      "fts5",
+      "pi-package"
+    ],
+    "version": "1.0.1",
+    "published_at": "2026-12-13T13:09:30.862Z",
+    "npm_downloads_monthly": 577,
+    "npm_downloads_weekly": 577,
+    "npm_score_final": 18.215166,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

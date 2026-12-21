@@ -8,9 +8,9 @@
     "github_url": "https://github.com/Andy8647/pi-tidy",
     "repo_full_name": "Andy8647/pi-tidy",
     "description": "Claude Code-style tool folding for the pi coding agent — a reply's tool calls collapse to one clickable line",
-    "stars": 99,
-    "forks": 17,
-    "open_issues": 4,
+    "stars": 100,
+    "forks": 16,
+    "open_issues": 5,
     "topics": [
       "pi-coding-agent",
       "pi-extension",
@@ -21,7 +21,7 @@
     "archived": false,
     "created_at": "2026-07-18T05:59:01Z",
     "pushed_at": "2026-12-15T09:51:49Z",
-    "updated_at": "2026-12-18T22:18:50Z",
+    "updated_at": "2026-12-20T14:08:19Z",
     "size": 8085,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"

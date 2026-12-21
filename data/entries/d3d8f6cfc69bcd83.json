@@ -1,0 +1,38 @@
+{
+  "id": "ExaDev-agent-permissions",
+  "name": "ExaDev-agent-permissions",
+  "url": "https://github.com/ExaDev/agent-permissions",
+  "source": "github-search",
+  "description": "Vendor-neutral permission policy for AI coding agents, with a CLI, codecs, an evaluator and an MCP sync daemon applying .agents/permissions.json across Claude Code, Codex, OpenCode, Crush and Oh My Pi",
+  "metadata": {
+    "github_url": "https://github.com/ExaDev/agent-permissions",
+    "repo_full_name": "ExaDev/agent-permissions",
+    "description": "Vendor-neutral permission policy for AI coding agents, with a CLI, codecs, an evaluator and an MCP sync daemon applying .agents/permissions.json across Claude Code, Codex, OpenCode, Crush and Oh My Pi",
+    "stars": 4,
+    "forks": 1,
+    "open_issues": 43,
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "json-schema",
+      "mcp-server",
+      "oh-my-pi",
+      "opencode",
+      "permissions",
+      "policy",
+      "rust",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-05-10T07:57:04Z",
+    "pushed_at": "2026-12-17T12:23:42Z",
+    "updated_at": "2026-12-20T22:44:27Z",
+    "size": 1502,
+    "license": "Apache-2.0",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "misc"
+}

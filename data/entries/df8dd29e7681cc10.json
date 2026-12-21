@@ -9,7 +9,7 @@
     "repo_full_name": "rivet-dev/agents",
     "description": "A durable process per agent, with memory that survives restarts",
     "stars": 1678,
-    "forks": 156,
+    "forks": 155,
     "open_issues": 122,
     "topics": [
       "actor-model",

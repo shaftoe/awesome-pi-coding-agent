@@ -8,7 +8,7 @@
     "title": "pi-agent-browser-native · Packages · Pi",
     "name": "pi-agent-browser-native · Packages · Pi",
     "description": "Set EXA_API_KEY or BRAVE_API_KEY and restart Pi to enable agent_browser_web_search. For provider-neutral requests when both keys are set, Pi prefers Exa unless you change the preference or choose a provider; provider-specific parameters route directly to the matching provider.",
-    "published_at": "2026-12-12T15:33:52",
+    "published_at": "2026-12-18T23:43:25",
     "source_site": "Pi",
     "source_url": "https://pi.dev/packages/pi-agent-browser-native",
     "discovery_hint": "brave:pi-agent"

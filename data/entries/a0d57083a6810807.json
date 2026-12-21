@@ -3,15 +3,15 @@
   "name": "Pi Coding Agent: What It Is and How It Compares",
   "url": "https://www.getmaxim.ai/articles/pi-coding-agent/",
   "source": "brave-web-search",
-  "description": "The Pi coding agent is a minimal, open-source terminal coding agent that gives a model four tools (read, write, edit, and bash) and…",
+  "description": "The Pi coding agent is an open-source terminal coding agent built around four tools and a TypeScript extension system. This guide explains how Pi works, how Pi compares with OpenCode and Claude Code, and how teams run Pi with shared budgets, model access, and logs.",
   "metadata": {
     "title": "Pi Coding Agent: What It Is and How It Compares",
     "name": "Pi Coding Agent: What It Is and How It Compares",
-    "description": "The Pi coding agent is a minimal, open-source terminal coding agent that gives a model four tools (read, write, edit, and bash) and…",
+    "description": "The Pi coding agent is an open-source terminal coding agent built around four tools and a TypeScript extension system. This guide explains how Pi works, how Pi compares with OpenCode and Claude Code, and how teams run Pi with shared budgets, model access, and logs.",
     "published_at": "2026-12-16T15:21:29",
     "source_site": "Maxim Articles",
     "source_url": "https://www.getmaxim.ai/articles/pi-coding-agent/",
-    "discovery_hint": "brave:pi-coding-agent"
+    "discovery_hint": "brave:pi-agent"
   },
   "category": "article"
 }

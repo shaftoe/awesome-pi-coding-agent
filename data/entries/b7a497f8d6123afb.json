@@ -9,7 +9,7 @@
     "repo_full_name": "Randomblock1/pi-vibe-attribution",
     "description": "Let Pi use your Mistral Vibe subscription quota instead of API quota",
     "stars": 2,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 0,
     "topics": [
       "mistral",

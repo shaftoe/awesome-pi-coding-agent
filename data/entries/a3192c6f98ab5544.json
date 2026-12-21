@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Structured output tool for Pi — workflow schema enforcement via pi's parameter layer; interactive mode validates self-reported schemas with Ajv",
   "metadata": {
-    "github_url": null,
+    "github_url": "https://github.com/zhushanwen321/tai-ji",
     "npm_name": "@zhushanwen/pi-structured-output",
     "description": "Structured output tool for Pi — workflow schema enforcement via pi's parameter layer; interactive mode validates self-reported schemas with Ajv",
     "keywords": [
@@ -14,11 +14,11 @@
       "structured-output",
       "json-schema"
     ],
-    "version": "6.5.0",
-    "published_at": "2026-12-17T09:54:25.868Z",
-    "npm_downloads_monthly": 1902,
-    "npm_downloads_weekly": 606,
-    "npm_score_final": 21.515245,
+    "version": "6.5.2",
+    "published_at": "2026-12-20T14:56:35.373Z",
+    "npm_downloads_monthly": 2281,
+    "npm_downloads_weekly": 691,
+    "npm_score_final": 21.908821,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

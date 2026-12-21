@@ -19,9 +19,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-04T08:20:23Z",
-    "pushed_at": "2026-12-13T09:09:13Z",
+    "pushed_at": "2026-12-20T11:00:33Z",
     "updated_at": "2026-12-19T02:20:53Z",
-    "size": 19188,
+    "size": 20715,
     "license": "MPL-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

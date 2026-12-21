@@ -1,0 +1,40 @@
+{
+  "id": "michael-berardi-ultracompress",
+  "name": "michael-berardi-ultracompress",
+  "url": "https://github.com/michael-berardi/ultracompress",
+  "source": "github-search",
+  "description": "Deterministic local context compaction built in Clack for Gauss, Claude Code, Carl, and AI coding agents: VCC briefs, snap frames, and lossless recall.",
+  "metadata": {
+    "github_url": "https://github.com/michael-berardi/ultracompress",
+    "repo_full_name": "michael-berardi/ultracompress",
+    "description": "Deterministic local context compaction built in Clack for Gauss, Claude Code, Carl, and AI coding agents: VCC briefs, snap frames, and lossless recall.",
+    "stars": 4,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-agents",
+      "clack",
+      "claude-code",
+      "claude-code-plugin",
+      "cli",
+      "coding-agent",
+      "compaction",
+      "context-window",
+      "developer-tools",
+      "hermes-agent",
+      "llm",
+      "pi",
+      "pi-coding-agent",
+      "token-optimization"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-09-04T15:42:05Z",
+    "pushed_at": "2026-12-20T08:17:49Z",
+    "updated_at": "2026-12-20T07:05:35Z",
+    "size": 894,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "misc"
+}
