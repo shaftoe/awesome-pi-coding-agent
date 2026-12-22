@@ -8,7 +8,7 @@
     "github_url": "https://github.com/Qihuanxishini/pi-model-manager",
     "repo_full_name": "Qihuanxishini/pi-model-manager",
     "description": "Manage Pi providers and models from a TUI with native models.json persistence, header profiles, proxy routing, and protocol compatibility.",
-    "stars": 26,
+    "stars": 25,
     "forks": 7,
     "open_issues": 2,
     "topics": [
@@ -23,9 +23,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-07-26T02:22:31Z",
-    "pushed_at": "2026-12-18T06:25:40Z",
-    "updated_at": "2026-11-10T23:03:53Z",
-    "size": 1037,
+    "pushed_at": "2026-12-21T17:06:23Z",
+    "updated_at": "2026-12-21T05:12:49Z",
+    "size": 1142,
     "license": "AGPL-3.0",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

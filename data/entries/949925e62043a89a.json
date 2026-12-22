@@ -1,0 +1,29 @@
+{
+  "id": "pi-mlflow",
+  "name": "pi-mlflow",
+  "url": "https://www.npmjs.com/package/pi-mlflow",
+  "source": "npm-search",
+  "description": "Send OpenTelemetry traces from Pi to mlflow.",
+  "metadata": {
+    "github_url": "https://github.com/hutchinson/pi-mlflow",
+    "npm_name": "pi-mlflow",
+    "description": "Send OpenTelemetry traces from Pi to mlflow.",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-extension",
+      "mlflow",
+      "OpenTelemetry"
+    ],
+    "version": "0.5.0",
+    "published_at": "2026-12-21T13:43:46.269Z",
+    "npm_downloads_monthly": 614,
+    "npm_downloads_weekly": 614,
+    "npm_score_final": 17.847462,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

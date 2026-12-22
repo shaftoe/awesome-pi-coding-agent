@@ -37,7 +37,7 @@
     "updated_at": "2026-11-09T17:25:03Z",
     "size": 2097,
     "license": null,
-    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },
   "category": "misc"
 }

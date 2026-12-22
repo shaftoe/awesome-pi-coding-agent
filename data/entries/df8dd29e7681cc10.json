@@ -10,7 +10,7 @@
     "description": "A durable process per agent, with memory that survives restarts",
     "stars": 1678,
     "forks": 155,
-    "open_issues": 122,
+    "open_issues": 119,
     "topics": [
       "actor-model",
       "agent-sdk",
@@ -29,9 +29,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-01-25T10:03:02Z",
-    "pushed_at": "2026-12-18T19:46:38Z",
+    "pushed_at": "2026-12-21T21:26:46Z",
     "updated_at": "2026-12-18T16:57:09Z",
-    "size": 69004,
+    "size": 69163,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

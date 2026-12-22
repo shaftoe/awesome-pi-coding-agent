@@ -1,0 +1,32 @@
+{
+  "id": "PetarBrajkovic-pi-terminal-visuals",
+  "name": "PetarBrajkovic-pi-terminal-visuals",
+  "url": "https://github.com/PetarBrajkovic/pi-terminal-visuals",
+  "source": "github-search",
+  "description": "Show inline PNGs and themed data structure diagrams in Pi conversations.",
+  "metadata": {
+    "github_url": "https://github.com/PetarBrajkovic/pi-terminal-visuals",
+    "repo_full_name": "PetarBrajkovic/pi-terminal-visuals",
+    "description": "Show inline PNGs and themed data structure diagrams in Pi conversations.",
+    "stars": 2,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "data-visualization",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "sixel",
+      "terminal-graphics"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-21T14:22:15Z",
+    "pushed_at": "2026-12-21T14:44:10Z",
+    "updated_at": "2026-12-21T18:41:10Z",
+    "size": 164,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "theme"
+}

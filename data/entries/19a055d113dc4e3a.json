@@ -1,0 +1,29 @@
+{
+  "id": "@efrence/pi-agy-supervisor",
+  "name": "@efrence/pi-agy-supervisor",
+  "url": "https://www.npmjs.com/package/@efrence/pi-agy-supervisor",
+  "source": "npm-search",
+  "description": "Supervise Antigravity (agy) workers from Pi — spawn, steer, approve and trace independent ACP coding agents from a live TUI roster",
+  "metadata": {
+    "github_url": "https://github.com/efrence/pi-agy-acp-supervisor",
+    "npm_name": "@efrence/pi-agy-supervisor",
+    "description": "Supervise Antigravity (agy) workers from Pi — spawn, steer, approve and trace independent ACP coding agents from a live TUI roster",
+    "keywords": [
+      "acp",
+      "agents",
+      "antigravity",
+      "pi-extension",
+      "pi-package"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-02T23:54:59.184Z",
+    "npm_downloads_monthly": 333,
+    "npm_downloads_weekly": 57,
+    "npm_score_final": 17.632267,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

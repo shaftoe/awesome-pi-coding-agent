@@ -5,21 +5,21 @@
   "source": "npm-search",
   "description": "Lets cx keep working while long commands run.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/comchatx/cx-background",
     "npm_name": "@comchatx/cx-background",
     "description": "Lets cx keep working while long commands run.",
     "keywords": [
       "pi-package"
     ],
-    "version": "0.2.0",
-    "published_at": "2026-12-12T12:44:19.240Z",
-    "npm_downloads_monthly": 1034,
-    "npm_downloads_weekly": 408,
-    "npm_score_final": 20.0849,
+    "version": "0.2.2",
+    "published_at": "2026-12-22T01:29:11.246Z",
+    "npm_downloads_monthly": 1046,
+    "npm_downloads_weekly": 196,
+    "npm_score_final": 19.82214,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

@@ -10,7 +10,7 @@
     "description": "Desktop app for the pi coding agent, styled after Claude desktop: Code mode with git worktrees, diff and PR/CI status, Work mode for knowledge tasks. Electron + React + pi SDK.",
     "stars": 8,
     "forks": 2,
-    "open_issues": 2,
+    "open_issues": 3,
     "topics": [
       "ai-agent",
       "claude-desktop-alternative",
