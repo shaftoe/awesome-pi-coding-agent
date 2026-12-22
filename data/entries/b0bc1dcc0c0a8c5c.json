@@ -1,0 +1,42 @@
+{
+  "id": "oborchers-open-voice-harness",
+  "name": "oborchers-open-voice-harness",
+  "url": "https://github.com/oborchers/open-voice-harness",
+  "source": "github-search",
+  "description": "Vendor-neutral, local-first voice harness: talk with your own computer in full duplex and manage coding agents like Claude Code and Codex by voice.",
+  "metadata": {
+    "github_url": "https://github.com/oborchers/open-voice-harness",
+    "repo_full_name": "oborchers/open-voice-harness",
+    "description": "Vendor-neutral, local-first voice harness: talk with your own computer in full duplex and manage coding agents like Claude Code and Codex by voice.",
+    "stars": 4,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "agent-client-protocol",
+      "ai-agents",
+      "bun",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "full-duplex",
+      "local-first",
+      "mcp",
+      "openrouter",
+      "pi-coding-agent",
+      "realtime",
+      "typescript",
+      "voice",
+      "voice-assistant",
+      "webrtc"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-13T13:41:45Z",
+    "pushed_at": "2026-12-22T00:51:10Z",
+    "updated_at": "2026-12-21T09:16:23Z",
+    "size": 21357,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "extension"
+}

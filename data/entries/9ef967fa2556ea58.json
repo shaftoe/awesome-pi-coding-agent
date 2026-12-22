@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_lizard.build_pi-coding-agent",
+  "name": "Pi coding agent: setup, models and sandboxes · Lizard",
+  "url": "https://lizard.build/blog/pi-coding-agent",
+  "source": "brave-web-search",
+  "description": "The pi coding agent is a minimal, open-source terminal coding agent from Earendil Inc., started by Mario Zechner and released under the…",
+  "metadata": {
+    "title": "Pi coding agent: setup, models and sandboxes · Lizard",
+    "name": "Pi coding agent: setup, models and sandboxes · Lizard",
+    "description": "The pi coding agent is a minimal, open-source terminal coding agent from Earendil Inc., started by Mario Zechner and released under the…",
+    "published_at": "2026-12-19T15:14:15",
+    "source_site": "Lizard",
+    "source_url": "https://lizard.build/blog/pi-coding-agent",
+    "discovery_hint": "brave:pi-coding-agent"
+  },
+  "category": "article"
+}

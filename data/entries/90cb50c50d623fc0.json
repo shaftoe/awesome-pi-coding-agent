@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "A persistent side-agent conversation for observing and steering your running Pi agent.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/gee666/pi-watcher",
     "npm_name": "oira666_pi-watcher",
     "description": "A persistent side-agent conversation for observing and steering your running Pi agent.",
@@ -15,14 +14,15 @@
       "agent",
       "watcher"
     ],
-    "version": "0.0.19",
-    "published_at": "2026-12-12T02:07:38.833Z",
-    "npm_downloads_monthly": 1588,
-    "npm_downloads_weekly": 562,
-    "npm_score_final": 20.707258,
+    "version": "0.0.20",
+    "published_at": "2026-12-22T01:46:33.325Z",
+    "npm_downloads_monthly": 1631,
+    "npm_downloads_weekly": 262,
+    "npm_score_final": 20.636187,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

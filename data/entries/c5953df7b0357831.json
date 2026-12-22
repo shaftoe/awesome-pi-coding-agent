@@ -10,7 +10,7 @@
     "description": "Fold finished episodes out of pi's context, and recall, ask or fork them instead of compacting",
     "stars": 16,
     "forks": 1,
-    "open_issues": 0,
+    "open_issues": 3,
     "topics": [
       "agents",
       "context",
@@ -21,9 +21,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-12T20:06:43Z",
-    "pushed_at": "2026-12-18T10:49:59Z",
+    "pushed_at": "2026-12-21T07:48:52Z",
     "updated_at": "2026-12-20T14:56:39Z",
-    "size": 1147,
+    "size": 1265,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

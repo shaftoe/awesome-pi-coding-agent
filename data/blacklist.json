@@ -77117,5 +77117,175 @@
 		"reason": "Duplicate entry - same URL and npm identifier as existing entry 8f35af25cbe4138b.json which has higher/equal popularity",
 		"blacklisted_at": "2026-12-21T02:12:49.723Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://github.com/fujingzhai/youxia-pi-plugins",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-22T04:04:19.426Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=TrVV5m1etOo",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:19.481Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=5dk8POD6L_0",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:19.574Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=tFfCXT_sVKo",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:19.631Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://agentgid.com/agents/pi/",
+		"reason": "blocked name: pi",
+		"blacklisted_at": "2026-12-22T04:04:19.683Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=FTGCxyndWIg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:19.719Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Q2y7wN4h9XI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:19.966Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/OrdalieTech/orb",
+		"reason": "covered by dedicated source: github.com",
+		"blacklisted_at": "2026-12-22T04:04:19.994Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "hackernews",
+			"query": "hackernews:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/jwu/pi-herdr-agents",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:20.066Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=9tbpJfv4E-U",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-22T04:04:20.118Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://docs.pi.dev/latest/packages",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:20.229Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=kEDNVI7d4Ys",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:20.262Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@olierjs/fugue-runner",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-22T04:04:20.31Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-intelligence",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:20.508Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=IlqUqudDM0E",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-22T04:04:20.575Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/yansh/pinvim",
+		"reason": "covered by dedicated source: github.com",
+		"blacklisted_at": "2026-12-22T04:04:20.841Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "hackernews",
+			"query": "hackernews:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Y95czlyj63g",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-22T04:04:20.941Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
 	}
 ]

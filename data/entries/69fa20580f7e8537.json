@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Token Saver by Osaka Research — local context window engine for 11 coding agents. Sandboxed execution, SQLite FTS5 search, session continuity.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/Osaka-Research/token-saver",
     "npm_name": "agent-token-saver",
     "description": "Token Saver by Osaka Research — local context window engine for 11 coding agents. Sandboxed execution, SQLite FTS5 search, session continuity.",
@@ -32,11 +33,10 @@
     "published_at": "2026-12-13T13:09:30.862Z",
     "npm_downloads_monthly": 577,
     "npm_downloads_weekly": 577,
-    "npm_score_final": 18.215166,
+    "npm_score_final": 17.943794,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

@@ -10,7 +10,7 @@
     "description": "A local-first, cross-platform Electron desktop workspace for Pi Coding Agent, with sessions, project files, browser tools, skills, plugins, and messaging integrations.",
     "stars": 382,
     "forks": 38,
-    "open_issues": 15,
+    "open_issues": 16,
     "topics": [
       "agentic-ai",
       "ai-agent",

@@ -8,7 +8,7 @@
     "github_url": "https://github.com/YeSho-cpp/pi-coding-agent",
     "repo_full_name": "YeSho-cpp/pi-coding-agent",
     "description": "VS Code extension for PI Coding Agent.",
-    "stars": 3,
+    "stars": 4,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-09-19T11:32:14Z",
     "pushed_at": "2026-12-11T10:20:32Z",
-    "updated_at": "2026-11-04T11:05:43Z",
+    "updated_at": "2026-12-21T09:40:31Z",
     "size": 5971,
     "license": "AGPL-3.0",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"

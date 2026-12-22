@@ -10,7 +10,7 @@
     "description": "Tattles on your coding agents: Claude Code, Codex and Pi sessions in Sentry agent tracing",
     "stars": 12,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [
       "tag-production"
     ],

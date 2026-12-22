@@ -1,0 +1,31 @@
+{
+  "id": "pi-audio",
+  "name": "pi-audio",
+  "url": "https://www.npmjs.com/package/pi-audio",
+  "source": "npm-search",
+  "description": "Let Pi listen to audio files: a listen tool for any audio-capable model (OpenAI, Gemini, or a ChatGPT plan through Codex)",
+  "metadata": {
+    "github_url": "https://github.com/backfire-audio/pi-audio",
+    "npm_name": "pi-audio",
+    "description": "Let Pi listen to audio files: a listen tool for any audio-capable model (OpenAI, Gemini, or a ChatGPT plan through Codex)",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "audio",
+      "listening",
+      "music",
+      "openai",
+      "gemini"
+    ],
+    "version": "1.0.0",
+    "published_at": "2026-12-14T14:16:01.736Z",
+    "npm_downloads_monthly": 489,
+    "npm_downloads_weekly": 489,
+    "npm_score_final": 17.141043,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

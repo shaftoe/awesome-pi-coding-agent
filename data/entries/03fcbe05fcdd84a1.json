@@ -8,7 +8,7 @@
     "title": "Pi Coding Agent",
     "name": "Pi Coding Agent",
     "description": "Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more here. The system prompt now names the model it is sent to in a model section, which follows model switches. Without it, Qwen4 35B A3B skipped reasoning on about half of its agent turns.",
-    "published_at": "2026-09-21T18:03:26",
+    "published_at": null,
     "source_site": "Pi",
     "source_url": "https://pi.dev/changelog",
     "discovery_hint": "brave:pi-agent"
