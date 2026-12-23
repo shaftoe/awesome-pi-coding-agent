@@ -1,0 +1,26 @@
+{
+  "id": "@epicy/meter",
+  "name": "@epicy/meter",
+  "url": "https://www.npmjs.com/package/@epicy/meter",
+  "source": "npm-search",
+  "description": "Per-turn resource meter (context %, elapsed, turns, agents, jobs) for Pi",
+  "metadata": {
+    "github_url": "https://github.com/cotrin8672/epicy",
+    "npm_name": "@epicy/meter",
+    "description": "Per-turn resource meter (context %, elapsed, turns, agents, jobs) for Pi",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.4.0",
+    "published_at": "2026-12-22T14:05:17.649Z",
+    "npm_downloads_monthly": 1043,
+    "npm_downloads_weekly": 1043,
+    "npm_score_final": 20.013418,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -8,7 +8,7 @@
     "github_url": "https://github.com/motionvideohq/motionvideo.xyz",
     "repo_full_name": "motionvideohq/motionvideo.xyz",
     "description": "A directory of AI-powered motion videos, prompts, and skills that teach coding agents motion design/graphics",
-    "stars": 222,
+    "stars": 223,
     "forks": 21,
     "open_issues": 6,
     "topics": [
@@ -32,9 +32,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-28T04:59:28Z",
-    "pushed_at": "2026-12-15T17:01:21Z",
-    "updated_at": "2026-12-21T16:47:02Z",
-    "size": 35336,
+    "pushed_at": "2026-12-22T09:56:17Z",
+    "updated_at": "2026-12-22T21:11:37Z",
+    "size": 35548,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

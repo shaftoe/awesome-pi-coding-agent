@@ -1,0 +1,28 @@
+{
+  "id": "@icookie123/pi-llama-swap",
+  "name": "@icookie123/pi-llama-swap",
+  "url": "https://www.npmjs.com/package/@icookie123/pi-llama-swap",
+  "source": "npm-search",
+  "description": "Pi extension for llama-swap integration. Auto-registers all configured models with per-model configuration.",
+  "metadata": {
+    "github_url": "https://github.com/y-almannaee/pi-llama-swap",
+    "npm_name": "@icookie123/pi-llama-swap",
+    "description": "Pi extension for llama-swap integration. Auto-registers all configured models with per-model configuration.",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-extension",
+      "llama-swap"
+    ],
+    "version": "0.3.1",
+    "published_at": "2026-12-15T11:10:47.551Z",
+    "npm_downloads_monthly": 542,
+    "npm_downloads_weekly": 261,
+    "npm_score_final": 17.925875,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

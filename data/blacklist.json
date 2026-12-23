@@ -77287,5 +77287,215 @@
 			"sourceName": "youtube",
 			"query": "youtube:pi-package"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=YqnGmCbbTMY",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.121Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=jwgNqn9x7DM",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-23T03:26:21.147Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/prayer-timetable/prayer-timetable-node",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-23T03:26:21.177Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ZfdprvABVDE",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.249Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/xstatusline",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.27Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=bR16ePp74J0",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.285Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=DCkbmCcQECw",
+		"reason": "pi network crypto signal: \"pi network\"",
+		"blacklisted_at": "2026-12-23T03:26:21.307Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/hostdog",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.381Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=BbvVshY6hfw",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.461Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=xVKBYydZzRs",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.473Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=A5_Ro7kFa60",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.491Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=nWRcWSbaF0s",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.573Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/jonasotoaguilar/pi-gentle-weave",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.594Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=HuCsrShKuEc",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.691Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://docs.pi.dev/latest/themes",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.727Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-theme"
+		}
+	},
+	{
+		"url": "https://github.com/badlogic/pi-roam-gondolin",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.858Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/develop7/omp-agency",
+		"reason": "non-compatible fork signal: \"oh-my-pi\"",
+		"blacklisted_at": "2026-12-23T03:26:21.886Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/PyModel/react-frontend-skills",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.902Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=GQGvujgoalI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:21.924Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://docs.earendil.com/pi/latest/themes",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:22Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-theme"
+		}
+	},
+	{
+		"url": "https://docs.pi.dev/latest/extensions",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-23T03:26:22.042Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-package"
+		}
 	}
 ]

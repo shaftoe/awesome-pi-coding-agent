@@ -1,0 +1,29 @@
+{
+  "id": "@shawn-svan/pi-resident-slim",
+  "name": "@shawn-svan/pi-resident-slim",
+  "url": "https://www.npmjs.com/package/@shawn-svan/pi-resident-slim",
+  "source": "npm-search",
+  "description": "Keep Pi's built-in documentation guidance out of the system prompt unless you ask for it with /pi. Fork of pi-slim, updated for Pi 0.87.1+ (tested through 1.5).",
+  "metadata": {
+    "github_url": "https://github.com/SHAWNSVAN/pi-resident-slim",
+    "npm_name": "@shawn-svan/pi-resident-slim",
+    "description": "Keep Pi's built-in documentation guidance out of the system prompt unless you ask for it with /pi. Fork of pi-slim, updated for Pi 0.87.1+ (tested through 1.5).",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "prompt",
+      "token-efficient"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-22T13:11:00.795Z",
+    "npm_downloads_monthly": 613,
+    "npm_downloads_weekly": 613,
+    "npm_score_final": 17.763445,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

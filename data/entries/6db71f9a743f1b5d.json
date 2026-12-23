@@ -25,11 +25,11 @@
     "published_at": "2026-11-28T04:24:24.075Z",
     "npm_downloads_monthly": 462,
     "npm_downloads_weekly": 74,
-    "npm_score_final": 22.054544,
+    "npm_score_final": 17.702375,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "discovery_hint": "npm:keywords:pi-coding-agent"
+    "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
 }

@@ -1,0 +1,28 @@
+{
+  "id": "pi-qoder",
+  "name": "pi-qoder",
+  "url": "https://www.npmjs.com/package/pi-qoder",
+  "source": "npm-search",
+  "description": "Qoder subscription provider for Pi",
+  "metadata": {
+    "github_url": "https://github.com/sting-lon/pi-qoder",
+    "npm_name": "pi-qoder",
+    "description": "Qoder subscription provider for Pi",
+    "keywords": [
+      "pi-package",
+      "qoder",
+      "provider",
+      "oauth"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-11T02:08:50.731Z",
+    "npm_downloads_monthly": 362,
+    "npm_downloads_weekly": 362,
+    "npm_score_final": 17.514486,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

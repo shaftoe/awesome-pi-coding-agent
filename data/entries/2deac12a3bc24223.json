@@ -10,16 +10,31 @@
     "description": "Pi extension that keeps the engineering story of agent work (plan, findings, checks, decisions) in one binder per session, with a TUI viewer.",
     "stars": 62,
     "forks": 20,
-    "open_issues": 5,
-    "topics": [],
+    "open_issues": 2,
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "coding-agents",
+      "context-engineering",
+      "context-management",
+      "pi",
+      "pi-agent",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-extensions",
+      "pi-package",
+      "subagents",
+      "task-management",
+      "tui"
+    ],
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-12-17T13:57:00Z",
-    "pushed_at": "2026-12-21T22:58:24Z",
-    "updated_at": "2026-12-18T15:25:23Z",
-    "size": 5607,
+    "pushed_at": "2026-12-22T22:41:49Z",
+    "updated_at": "2026-12-22T17:02:28Z",
+    "size": 5865,
     "license": "MIT",
-    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
   },
   "category": "extension"
 }
