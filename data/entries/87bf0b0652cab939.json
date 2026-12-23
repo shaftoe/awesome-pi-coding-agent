@@ -1,0 +1,32 @@
+{
+  "id": "@adix7/pi-subagents",
+  "name": "@adix7/pi-subagents",
+  "url": "https://www.npmjs.com/package/@adix7/pi-subagents",
+  "source": "npm-search",
+  "description": "Unofficial pi-subagents fork with session-scoped model policies for native Pi children.",
+  "metadata": {
+    "github_url": "https://github.com/ADIX7/pi-subagents",
+    "npm_name": "@adix7/pi-subagents",
+    "description": "Unofficial pi-subagents fork with session-scoped model policies for native Pi children.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "extension",
+      "subagents",
+      "ai",
+      "agents",
+      "cli"
+    ],
+    "version": "0.91.0-adix.1",
+    "published_at": "2026-12-22T23:04:10.957Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

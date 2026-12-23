@@ -10,16 +10,16 @@
     "description": "Personal collection of BB plugins (Harbor, Antigravity Pro, Evolve, ChatGPT Skin, Spawn Target, Inline Mentions, CSS Snippets), Hermes Desktop themes, and Pi extensions.",
     "stars": 5,
     "forks": 1,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [
       "bb-plugin"
     ],
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-25T16:33:31Z",
-    "pushed_at": "2026-12-22T02:38:48Z",
+    "pushed_at": "2026-12-22T15:37:31Z",
     "updated_at": "2026-12-18T05:20:43Z",
-    "size": 22312,
+    "size": 18438,
     "license": null,
     "discovery_hint": "github-repo:pi-theme language:TypeScript"
   },

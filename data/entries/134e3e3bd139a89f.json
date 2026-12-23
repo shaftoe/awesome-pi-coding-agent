@@ -9,32 +9,27 @@
     "npm_name": "gentle-intercom",
     "description": "Federated agent-to-agent channel for Pi sessions: send, ask and reply across machines, with the broker, the CLI and the roster.",
     "keywords": [
-      "pi-package",
       "pi-extension",
-      "pi-coding-agent",
+      "intercom",
       "pi",
-      "remote-control",
-      "remote-agent",
       "companion",
       "gentle-shell",
       "gentle-pi",
-      "session-dashboard",
-      "developer-tools",
-      "mobile",
+      "gentle-shell-extension",
       "gentle-shell-package",
       "gentle-hub-project",
-      "gentle-shell-extension"
+      "pi-package"
     ],
-    "version": "0.20.7",
-    "published_at": "2026-12-21T17:26:13.507Z",
-    "npm_downloads_monthly": 333,
-    "npm_downloads_weekly": 333,
-    "npm_score_final": 20.735525,
+    "version": "0.20.9",
+    "published_at": "2026-12-23T02:25:37.899Z",
+    "npm_downloads_monthly": 511,
+    "npm_downloads_weekly": 511,
+    "npm_score_final": 18.028656,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
     "pi_declares_extension": true,
-    "discovery_hint": "npm:keywords:pi-coding-agent"
+    "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
 }

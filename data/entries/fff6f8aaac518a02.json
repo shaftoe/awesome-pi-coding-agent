@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "The simplest memory there is, for pi: your sessions stay the memory, Drex points to the ones a request needs, and your agent reads them itself.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/nace-ai/rings-a-bell",
     "npm_name": "@nace-ai/rings-a-bell",
     "description": "The simplest memory there is, for pi: your sessions stay the memory, Drex points to the ones a request needs, and your agent reads them itself.",
@@ -27,7 +28,6 @@
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-coding-agent"
   },
   "category": "extension"

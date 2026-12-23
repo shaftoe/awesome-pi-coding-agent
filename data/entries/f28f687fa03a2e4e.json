@@ -10,7 +10,7 @@
     "description": "Nested AGENTS.md context injection for pi-mono coding-agent — ported from omo (oh-my-openagent). Walks up from any read file, injects nearby AGENTS.md into the tool result, with TUI status line, optional widget, /nested-agents toggle, --no-nested-agents flag, realpath-based root containment, code-point-safe truncation.",
     "stars": 17,
     "forks": 3,
-    "open_issues": 5,
+    "open_issues": 0,
     "topics": [
       "agents-md",
       "claude-md",
@@ -27,9 +27,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-04-29T05:46:37Z",
-    "pushed_at": "2026-12-19T09:27:57Z",
+    "pushed_at": "2026-12-22T14:52:21Z",
     "updated_at": "2026-11-29T15:41:20Z",
-    "size": 649,
+    "size": 583,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_pi.dev_packages",
+  "name": "Package Catalog · Pi",
+  "url": "https://pi.dev/packages?page=34",
+  "source": "brave-web-search",
+  "description": "Also a Pi package.11m ago@cratis/piConfiguration-aware Cratis AI integration for Pi12m ago@comchatx/cx-subagentsLets cx hand off long jobs, with results on the board.20m ago@fitchmultz/pi-subagentsPi extension for subagent orchestration and local session coordination21m agocx-jev-tidyLets cx ...",
+  "metadata": {
+    "title": "Package Catalog · Pi",
+    "name": "Package Catalog · Pi",
+    "description": "Also a Pi package.11m ago@cratis/piConfiguration-aware Cratis AI integration for Pi12m ago@comchatx/cx-subagentsLets cx hand off long jobs, with results on the board.20m ago@fitchmultz/pi-subagentsPi extension for subagent orchestration and local session coordination21m agocx-jev-tidyLets cx ...",
+    "published_at": null,
+    "source_site": "Pi",
+    "source_url": "https://pi.dev/packages?page=34",
+    "discovery_hint": "brave:pi-package"
+  },
+  "category": "article"
+}

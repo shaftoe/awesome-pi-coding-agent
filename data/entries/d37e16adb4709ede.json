@@ -1,0 +1,27 @@
+{
+  "id": "@mac3/pi-auto-router",
+  "name": "@mac3/pi-auto-router",
+  "url": "https://www.npmjs.com/package/@mac3/pi-auto-router",
+  "source": "npm-search",
+  "description": "Automatically route Pi requests to the right model tier",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@mac3/pi-auto-router",
+    "description": "Automatically route Pi requests to the right model tier",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "model-routing"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-15T15:21:48.063Z",
+    "npm_downloads_monthly": 552,
+    "npm_downloads_weekly": 552,
+    "npm_score_final": 17.984123,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
