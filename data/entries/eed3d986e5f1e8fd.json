@@ -8,7 +8,7 @@
     "github_url": "https://github.com/overment/limen",
     "repo_full_name": "overment/limen",
     "description": "Turn GitHub issues into reviewed PRs on your own machines with sandboxed Pi agents. Personal setup shared as a snapshot for inspiration.",
-    "stars": 371,
+    "stars": 373,
     "forks": 55,
     "open_issues": 4,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-08-14T06:24:37Z",
     "pushed_at": "2026-12-19T21:57:23Z",
-    "updated_at": "2026-12-22T09:28:38Z",
+    "updated_at": "2026-12-23T23:00:57Z",
     "size": 42758,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

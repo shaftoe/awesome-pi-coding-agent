@@ -12,19 +12,18 @@
     "forks": 0,
     "open_issues": 0,
     "topics": [
-      "ai-agent",
       "context-editor",
-      "context-management",
       "llm-proxy",
-      "pi-package",
-      "typescript"
+      "pi-coding-agent",
+      "pi-extensions",
+      "pi-package"
     ],
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-19T07:34:07Z",
-    "pushed_at": "2026-12-22T01:06:59Z",
-    "updated_at": "2026-12-22T01:21:55Z",
-    "size": 4800,
+    "pushed_at": "2026-12-24T02:00:21Z",
+    "updated_at": "2026-12-23T07:11:31Z",
+    "size": 5801,
     "license": "NOASSERTION",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

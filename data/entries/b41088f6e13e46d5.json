@@ -1,0 +1,43 @@
+{
+  "id": "@patronus-protect/pi-security",
+  "name": "@patronus-protect/pi-security",
+  "url": "https://www.npmjs.com/package/@patronus-protect/pi-security",
+  "source": "npm-search",
+  "description": "Prompt injection and jailbreak protection for Pi: checks your messages and tool results, and blocks or asks about dangerous bash commands (rm -rf ~, curl | sh, force push, credential exfiltration) before they run. Local and offline, no API key.",
+  "metadata": {
+    "github_url": "https://github.com/patronus-protect/patronus-security",
+    "npm_name": "@patronus-protect/pi-security",
+    "description": "Prompt injection and jailbreak protection for Pi: checks your messages and tool results, and blocks or asks about dangerous bash commands (rm -rf ~, curl | sh, force push, credential exfiltration) before they run. Local and offline, no API key.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "pi-coding-agent",
+      "prompt-injection",
+      "jailbreak",
+      "tool-poisoning",
+      "bash",
+      "dangerous-commands",
+      "destructive-commands",
+      "permission",
+      "safety",
+      "security",
+      "agent-security",
+      "ai-security",
+      "llm-security",
+      "guardrails",
+      "offline",
+      "patronus"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-23T11:19:11.358Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

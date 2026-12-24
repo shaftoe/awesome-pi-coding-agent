@@ -77497,5 +77497,253 @@
 			"sourceName": "brave",
 			"query": "brave:pi-package"
 		}
+	},
+	{
+		"url": "https://github.com/Drafffffff/pi-omp-ui",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:36.906Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@nokeeffe/huebox",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:36.963Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/lux-tui",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-24T03:25:37.018Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/Jlan45/pi-cyber",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.061Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/badlogic/pi-roam-automation",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.108Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=4f5IDVTUNkg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.136Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=jU9of6gOKeA",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-24T03:25:37.178Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/badlogic/pi-roam-voice",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.207Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=KIadIqLawJs",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.224Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=jj0Q3ok8FUU",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-24T03:25:37.235Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@tyrantlucifer/axon-cli",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.264Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=_WzUqLoM_MQ",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.322Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@ai-workspace-lab/dsh-chat-import",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-24T03:25:37.41Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/badlogic/pi-roam-approvals",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.444Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/glasslink",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.515Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@ganziliang/pi-temp-mail",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-24T03:25:37.548Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=yKC14bOCCIY",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.563Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/rolandkakonyi/pi-roam-browser",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.577Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://docs.pi.dev/latest",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.628Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-agent"
+		}
+	},
+	{
+		"url": "https://github.com/omenlog/pi-hunk-agent",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.668Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://pi.dev/packages/@piagent/platform",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.722Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-agent"
+		}
+	},
+	{
+		"url": "https://github.com/sudoish/pi-themes",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.738Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=suKBw3RfHP8",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-24T03:25:37.754Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=XtjRA2zNT9s",
+		"reason": "Not about Pi coding agent - about medical demand packages",
+		"blacklisted_at": "2026-12-24T03:29:56.063Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=abMMSlg5ytQ",
+		"reason": "Not about Pi coding agent - about medical demand packages",
+		"blacklisted_at": "2026-12-24T03:30:12.654Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=KnbYAifiQ7Q",
+		"reason": "Not about Pi coding agent - TV show about Private Investigator, not Pi coding agent",
+		"blacklisted_at": "2026-12-24T03:30:16.006Z",
+		"source": "manual"
 	}
 ]

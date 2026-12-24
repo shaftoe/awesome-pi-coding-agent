@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_pi.dev_packages",
+  "name": "Packages · Pi",
+  "url": "https://pi.dev/packages?sort=downloads",
+  "source": "brave-web-search",
+  "description": "Extensions, skills, prompt templates and themes for Pi, published to npm. Install with pi install npm: .",
+  "metadata": {
+    "title": "Packages · Pi",
+    "name": "Packages · Pi",
+    "description": "Extensions, skills, prompt templates and themes for Pi, published to npm. Install with pi install npm: .",
+    "published_at": null,
+    "source_site": "Pi",
+    "source_url": "https://pi.dev/packages?sort=downloads",
+    "discovery_hint": "brave:pi-package"
+  },
+  "category": "article"
+}

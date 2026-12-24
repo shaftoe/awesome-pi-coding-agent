@@ -1,0 +1,29 @@
+{
+  "id": "doccker-value-audit",
+  "name": "doccker-value-audit",
+  "url": "https://github.com/doccker/value-audit",
+  "source": "github-search",
+  "description": "Before you write more code, find out why anyone would pay for it. A project value audit for the Pi coding agent.",
+  "metadata": {
+    "github_url": "https://github.com/doccker/value-audit",
+    "repo_full_name": "doccker/value-audit",
+    "description": "Before you write more code, find out why anyone would pay for it. A project value audit for the Pi coding agent.",
+    "stars": 2,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "coding-agent",
+      "indie-dev",
+      "pi-package"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-08-28T02:55:44Z",
+    "pushed_at": "2026-12-21T13:45:12Z",
+    "updated_at": "2026-12-24T02:12:03Z",
+    "size": 594,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}
