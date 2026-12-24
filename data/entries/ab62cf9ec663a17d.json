@@ -1,0 +1,29 @@
+{
+  "id": "@tao_k/pi-mcp-policy-extension",
+  "name": "@tao_k/pi-mcp-policy-extension",
+  "url": "https://www.npmjs.com/package/@tao_k/pi-mcp-policy-extension",
+  "source": "npm-search",
+  "description": "Pi extension that enforces pre-execution MCP tool routing policies from .pi/mcp-policy.yaml",
+  "metadata": {
+    "github_url": "https://github.com/taoke01/pi-mcp-policy-extension",
+    "npm_name": "@tao_k/pi-mcp-policy-extension",
+    "description": "Pi extension that enforces pre-execution MCP tool routing policies from .pi/mcp-policy.yaml",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "mcp",
+      "policy",
+      "tool-routing"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-23T14:32:16.635Z",
+    "npm_downloads_monthly": 501,
+    "npm_downloads_weekly": 501,
+    "npm_score_final": 17.872671,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

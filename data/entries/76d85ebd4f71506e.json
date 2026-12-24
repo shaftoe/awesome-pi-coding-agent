@@ -1,0 +1,38 @@
+{
+  "id": "shiftwork",
+  "name": "shiftwork",
+  "url": "https://www.npmjs.com/package/shiftwork",
+  "source": "npm-search",
+  "description": "Shiftwork: autonomous coding agents working in shifts - a fresh context per ticket, model handoff on budgets and provider limits (pi, Claude Code, Codex, OpenCode). The CLI, the pi extension and the core library in one package.",
+  "metadata": {
+    "github_url": "https://github.com/Ivlad003/shiftwork",
+    "npm_name": "shiftwork",
+    "description": "Shiftwork: autonomous coding agents working in shifts - a fresh context per ticket, model handoff on budgets and provider limits (pi, Claude Code, Codex, OpenCode). The CLI, the pi extension and the core library in one package.",
+    "keywords": [
+      "shiftwork",
+      "agents",
+      "autonomous",
+      "cli",
+      "pi",
+      "opencode",
+      "claude-code",
+      "codex",
+      "openrouter",
+      "ralph-loop",
+      "pi-package",
+      "pi-coding-agent",
+      "tickets",
+      "llm"
+    ],
+    "version": "0.5.1",
+    "published_at": "2026-12-23T20:39:16.621Z",
+    "npm_downloads_monthly": 173,
+    "npm_downloads_weekly": 49,
+    "npm_score_final": 18.715065,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "T3-Venture-Labs-Limited-pi-roam-plugins",
+  "name": "T3-Venture-Labs-Limited-pi-roam-plugins",
+  "url": "https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins",
+  "source": "github-search",
+  "description": "Plugins for Pi Roam: studio, generative UI, automations, inbox, journal, memory, Langfuse, OpenSpec, secrets and Omarchy theme",
+  "metadata": {
+    "github_url": "https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins",
+    "repo_full_name": "T3-Venture-Labs-Limited/pi-roam-plugins",
+    "description": "Plugins for Pi Roam: studio, generative UI, automations, inbox, journal, memory, Langfuse, OpenSpec, secrets and Omarchy theme",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-agents",
+      "omarchy",
+      "pi",
+      "pi-roam",
+      "plugins"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-23T13:17:53Z",
+    "pushed_at": "2026-12-23T13:18:10Z",
+    "updated_at": "2026-12-23T13:18:31Z",
+    "size": 141780,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "extension"
+}

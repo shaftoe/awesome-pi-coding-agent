@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "Persistent architectural memory and structural cognition for AI coding agents.",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/clay-good/openlore",
     "npm_name": "openlore",
     "description": "Persistent architectural memory and structural cognition for AI coding agents.",
@@ -20,14 +19,15 @@
       "cli",
       "pi-package"
     ],
-    "version": "3.11.1",
-    "published_at": "2026-12-21T21:05:21.226Z",
-    "npm_downloads_monthly": 13053,
-    "npm_downloads_weekly": 3324,
-    "npm_score_final": 29.560871,
+    "version": "3.11.2",
+    "published_at": "2026-12-23T03:37:23.168Z",
+    "npm_downloads_monthly": 13293,
+    "npm_downloads_weekly": 2966,
+    "npm_score_final": 28.460703,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

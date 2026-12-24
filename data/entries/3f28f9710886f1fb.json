@@ -17,7 +17,7 @@
     "created_at": "2026-07-11T17:44:58Z",
     "pushed_at": "2026-12-23T02:41:55Z",
     "updated_at": "2026-10-23T14:25:33Z",
-    "size": 46714,
+    "size": 46715,
     "license": "BSD-3-Clause",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

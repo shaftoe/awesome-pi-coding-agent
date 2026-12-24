@@ -10,7 +10,7 @@
     "description": "A coding agent for the terminal: one daemon keeps your sessions, any terminal attaches. Native engine or Claude Code, Codex, ACP and pi behind one screen.",
     "stars": 8,
     "forks": 0,
-    "open_issues": 5,
+    "open_issues": 11,
     "topics": [
       "agent",
       "agents",
@@ -27,9 +27,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-29T00:11:22Z",
-    "pushed_at": "2026-12-23T02:56:45Z",
+    "pushed_at": "2026-12-24T01:05:39Z",
     "updated_at": "2026-12-11T04:12:07Z",
-    "size": 28562,
+    "size": 33254,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

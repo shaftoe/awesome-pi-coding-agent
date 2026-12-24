@@ -1,0 +1,30 @@
+{
+  "id": "miguelbacalhau-orca.pi",
+  "name": "miguelbacalhau-orca.pi",
+  "url": "https://github.com/miguelbacalhau/orca.pi",
+  "source": "github-search",
+  "description": "Vim-style modes, git worktrees, live subagents, and an autonomous feature workflow for the Pi Coding Agent",
+  "metadata": {
+    "github_url": "https://github.com/miguelbacalhau/orca.pi",
+    "repo_full_name": "miguelbacalhau/orca.pi",
+    "description": "Vim-style modes, git worktrees, live subagents, and an autonomous feature workflow for the Pi Coding Agent",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-agents",
+      "git-worktree",
+      "pi-coding-agent",
+      "pi-package"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-09-01T20:25:28Z",
+    "pushed_at": "2026-12-23T18:11:46Z",
+    "updated_at": "2026-12-23T17:19:25Z",
+    "size": 6545,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

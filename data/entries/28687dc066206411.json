@@ -1,0 +1,31 @@
+{
+  "id": "purowser",
+  "name": "purowser",
+  "url": "https://www.npmjs.com/package/purowser",
+  "source": "npm-search",
+  "description": "Drive the Purowser browser as an agent, from TypeScript: every protocol method typed, no dependencies",
+  "metadata": {
+    "github_url": "https://github.com/purowser/purowser",
+    "npm_name": "purowser",
+    "description": "Drive the Purowser browser as an agent, from TypeScript: every protocol method typed, no dependencies",
+    "keywords": [
+      "browser",
+      "agent",
+      "automation",
+      "webkit",
+      "macos",
+      "pi-package"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-23T14:47:57.469Z",
+    "npm_downloads_monthly": 479,
+    "npm_downloads_weekly": 436,
+    "npm_score_final": 17.939512,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

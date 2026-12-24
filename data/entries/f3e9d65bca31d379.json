@@ -1,0 +1,25 @@
+{
+  "id": "salmanfaris06-sikill",
+  "name": "salmanfaris06-sikill",
+  "url": "https://github.com/salmanfaris06/sikill",
+  "source": "github-search",
+  "description": "Track which skills AI coding agents load and compare task outcomes in a local terminal dashboard. Supports 66 clients, including Claude Code, Codex, OpenCode, and Oh My Pi.",
+  "metadata": {
+    "github_url": "https://github.com/salmanfaris06/sikill",
+    "repo_full_name": "salmanfaris06/sikill",
+    "description": "Track which skills AI coding agents load and compare task outcomes in a local terminal dashboard. Supports 66 clients, including Claude Code, Codex, OpenCode, and Oh My Pi.",
+    "stars": 4,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-12T16:34:23Z",
+    "pushed_at": "2026-12-14T22:32:54Z",
+    "updated_at": "2026-12-23T12:06:27Z",
+    "size": 8725,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "extension"
+}

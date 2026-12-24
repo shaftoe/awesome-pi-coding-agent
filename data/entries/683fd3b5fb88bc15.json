@@ -1,0 +1,32 @@
+{
+  "id": "nat-e-pi-extensions",
+  "name": "nat-e-pi-extensions",
+  "url": "https://github.com/nat-e/pi-extensions",
+  "source": "github-search",
+  "description": "Extensions for the Pi coding agent",
+  "metadata": {
+    "github_url": "https://github.com/nat-e/pi-extensions",
+    "repo_full_name": "nat-e/pi-extensions",
+    "description": "Extensions for the Pi coding agent",
+    "stars": 4,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "coding-agent",
+      "credentials",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "secrets"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-21T07:46:48Z",
+    "pushed_at": "2026-12-23T10:03:07Z",
+    "updated_at": "2026-12-23T09:46:51Z",
+    "size": 735,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}
