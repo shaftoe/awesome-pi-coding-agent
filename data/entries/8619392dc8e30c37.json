@@ -9,7 +9,7 @@
     "repo_full_name": "214140846/browser-hands",
     "description": "Give your AI agent hands in your own browser: Chrome extension + local MCP server. Logged-in, parallel, low CPU.",
     "stars": 61,
-    "forks": 18,
+    "forks": 19,
     "open_issues": 2,
     "topics": [
       "agentic-ai",
@@ -36,9 +36,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-11-12T15:03:59Z",
-    "pushed_at": "2026-12-21T02:47:35Z",
+    "pushed_at": "2026-12-24T09:32:08Z",
     "updated_at": "2026-12-22T11:52:32Z",
-    "size": 5539,
+    "size": 5152,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

@@ -1,0 +1,38 @@
+{
+  "id": "nethangabrielb-pi-vctx",
+  "name": "nethangabrielb-pi-vctx",
+  "url": "https://github.com/nethangabrielb/pi-vctx",
+  "source": "github-search",
+  "description": "Keeps long Pi and OMP coding sessions going: archives old tool output without breaking the prompt cache, and lets the model read it back when needed.",
+  "metadata": {
+    "github_url": "https://github.com/nethangabrielb/pi-vctx",
+    "repo_full_name": "nethangabrielb/pi-vctx",
+    "description": "Keeps long Pi and OMP coding sessions going: archives old tool output without breaking the prompt cache, and lets the model read it back when needed.",
+    "stars": 36,
+    "forks": 5,
+    "open_issues": 1,
+    "topics": [
+      "ai-agents",
+      "coding-agent",
+      "context-engineering",
+      "context-management",
+      "context-window",
+      "llm",
+      "local-llm",
+      "oh-my-pi",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "prompt-caching"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-21T04:54:32Z",
+    "pushed_at": "2026-12-24T12:42:55Z",
+    "updated_at": "2026-12-24T10:53:15Z",
+    "size": 2799,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

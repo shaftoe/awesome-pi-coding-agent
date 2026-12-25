@@ -5,17 +5,17 @@
   "source": "npm-search",
   "description": "Opens pi-subagents inspectors in an hc side terminal under Herdr desktop, on this machine or a remote hc machine.",
   "metadata": {
-    "github_url": "https://github.com/srobroek/harness-plugins",
+    "github_url": "https://github.com/sjors-agentic/pi-plugins",
     "npm_name": "@srobroek/pi-herdr-core",
     "description": "Opens pi-subagents inspectors in an hc side terminal under Herdr desktop, on this machine or a remote hc machine.",
     "keywords": [
       "pi-package"
     ],
-    "version": "1.1.3",
-    "published_at": "2026-12-10T07:30:45.068Z",
-    "npm_downloads_monthly": 1368,
-    "npm_downloads_weekly": 289,
-    "npm_score_final": 21.59983,
+    "version": "1.1.4",
+    "published_at": "2026-12-24T03:31:47.892Z",
+    "npm_downloads_monthly": 1454,
+    "npm_downloads_weekly": 86,
+    "npm_score_final": 21.534851,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

@@ -1,0 +1,37 @@
+{
+  "id": "@peterwwillis/pi-permission-modes",
+  "name": "@peterwwillis/pi-permission-modes",
+  "url": "https://www.npmjs.com/package/@peterwwillis/pi-permission-modes",
+  "source": "npm-search",
+  "description": "Switchable, user-definable permission modes for the pi coding agent. Each mode pairs an OS-level sandbox (bubblewrap, sandbox-exec, native Windows) with an allow / ask / deny policy for every tool. Default, Plan Mode, Build and YOLO ship; retune them or a",
+  "metadata": {
+    "github_url": "https://github.com/peterwwillis/pi-permission-modes",
+    "npm_name": "@peterwwillis/pi-permission-modes",
+    "description": "Switchable, user-definable permission modes for the pi coding agent. Each mode pairs an OS-level sandbox (bubblewrap, sandbox-exec, native Windows) with an allow / ask / deny policy for every tool. Default, Plan Mode, Build and YOLO ship; retune them or a",
+    "keywords": [
+      "pi",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "permission",
+      "permissions",
+      "sandbox",
+      "bubblewrap",
+      "security",
+      "plan-mode",
+      "tree-sitter",
+      "policy",
+      "opencode"
+    ],
+    "version": "2.8.0",
+    "published_at": "2026-12-24T07:16:07.334Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

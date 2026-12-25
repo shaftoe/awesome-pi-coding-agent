@@ -1,0 +1,37 @@
+{
+  "id": "GodJeam-conduit",
+  "name": "GodJeam-conduit",
+  "url": "https://github.com/GodJeam/conduit",
+  "source": "github-search",
+  "description": "Connect local AI CLI agents (Antigravity, OpenCode, Codex, Hermes, Pi) directly to your Obsidian vault.",
+  "metadata": {
+    "github_url": "https://github.com/GodJeam/conduit",
+    "repo_full_name": "GodJeam/conduit",
+    "description": "Connect local AI CLI agents (Antigravity, OpenCode, Codex, Hermes, Pi) directly to your Obsidian vault.",
+    "stars": 4,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "codex",
+      "conduit",
+      "hermes-agent",
+      "llm",
+      "multi-agent",
+      "obsidian",
+      "obsidian-plugin",
+      "opencode",
+      "pi-coding-agent"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-10-03T22:29:15Z",
+    "pushed_at": "2026-12-24T21:43:28Z",
+    "updated_at": "2026-12-24T21:59:47Z",
+    "size": 1350,
+    "license": "GPL-3.0",
+    "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
+  },
+  "category": "misc"
+}

@@ -10,7 +10,7 @@
     "description": "Claude Code leads; Codex, Gemini (Antigravity), OpenCode, Muse and pi do the work as native subagents on your own login, each on the model and effort you pick.",
     "stars": 8,
     "forks": 5,
-    "open_issues": 8,
+    "open_issues": 9,
     "topics": [
       "acp",
       "agent-client-protocol",
