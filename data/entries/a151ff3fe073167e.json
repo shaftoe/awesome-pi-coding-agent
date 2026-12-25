@@ -1,0 +1,25 @@
+{
+  "id": "@celljs/ta-canvas",
+  "name": "@celljs/ta-canvas",
+  "url": "https://www.npmjs.com/package/@celljs/ta-canvas",
+  "source": "npm-search",
+  "description": "A pi package for Ta: what is running right now (goals at work, conversations, what waits for a decision) as a live card in the reply, unfolded into a canvas of goals and the conversations they opened",
+  "metadata": {
+    "github_url": "https://github.com/cellbang/cell",
+    "npm_name": "@celljs/ta-canvas",
+    "description": "A pi package for Ta: what is running right now (goals at work, conversations, what waits for a decision) as a live card in the reply, unfolded into a canvas of goals and the conversations they opened",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "4.76.1",
+    "published_at": "2026-12-25T00:07:46.006Z",
+    "npm_downloads_monthly": 894,
+    "npm_downloads_weekly": 894,
+    "npm_score_final": 19.608574,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

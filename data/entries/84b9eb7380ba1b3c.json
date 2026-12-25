@@ -20,15 +20,15 @@
       "codemode",
       "child-process"
     ],
-    "version": "0.12.2",
-    "published_at": "2026-12-20T06:18:09.677Z",
-    "npm_downloads_monthly": 362,
-    "npm_downloads_weekly": 141,
-    "npm_score_final": 22.109396,
+    "version": "0.12.3",
+    "published_at": "2026-12-24T09:20:36.062Z",
+    "npm_downloads_monthly": 736,
+    "npm_downloads_weekly": 489,
+    "npm_score_final": 18.806526,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "discovery_hint": "npm:keywords:pi-coding-agent"
+    "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"
 }

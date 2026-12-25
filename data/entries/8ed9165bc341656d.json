@@ -9,7 +9,7 @@
     "repo_full_name": "huaxel/pi-vibe-acp",
     "description": "Mistral Vibe delegation for Pi: run Vibe's own agent over ACP (vibe-acp) from a tool, with streaming, permission control, and token accounting.",
     "stars": 4,
-    "forks": 6,
+    "forks": 7,
     "open_issues": 0,
     "topics": [
       "acp",

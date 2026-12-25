@@ -77745,5 +77745,105 @@
 		"reason": "Not about Pi coding agent - TV show about Private Investigator, not Pi coding agent",
 		"blacklisted_at": "2026-12-24T03:30:16.006Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=wdlO0cY6heU",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-25T03:18:22.96Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=GCrbxjzgS5s",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-25T03:18:23.023Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Nbg1yTXr4iI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-25T03:18:23.067Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/AlucarDWeb/pi-tern-look",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-25T03:18:23.352Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=4fBlLhchMBs",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-25T03:18:23.542Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=T2AOlZRkZoA",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-25T03:18:23.587Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=5IgVgClKkyA",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-25T03:18:23.618Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=cPfzqJVI07M",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-25T03:18:23.693Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/inclusionAI/Ling-Harness",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-25T03:18:23.91Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/nonllis",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-25T03:18:24.248Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
 	}
 ]

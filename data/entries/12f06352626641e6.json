@@ -10,7 +10,7 @@
     "description": "Extensions for the Pi coding agent",
     "stars": 1,
     "forks": 0,
-    "open_issues": 5,
+    "open_issues": 3,
     "topics": [
       "pi-coding-agent",
       "pi-extension",
@@ -19,9 +19,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-10-15T23:08:04Z",
-    "pushed_at": "2026-12-23T17:03:14Z",
+    "pushed_at": "2026-12-24T03:17:27Z",
     "updated_at": "2026-12-07T08:00:55Z",
-    "size": 415,
+    "size": 478,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

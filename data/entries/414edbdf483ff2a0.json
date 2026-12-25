@@ -1,0 +1,31 @@
+{
+  "id": "yazdipour-provider-sync-pi",
+  "name": "yazdipour-provider-sync-pi",
+  "url": "https://github.com/yazdipour/provider-sync-pi",
+  "source": "github-search",
+  "description": "Interactive /provider-sync command for pi: manage providers and model lists in models.json with a timestamped backup and git-style diff for every edit.",
+  "metadata": {
+    "github_url": "https://github.com/yazdipour/provider-sync-pi",
+    "repo_full_name": "yazdipour/provider-sync-pi",
+    "description": "Interactive /provider-sync command for pi: manage providers and model lists in models.json with a timestamped backup and git-style diff for every edit.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "models-json",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "providers"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-06T19:47:30Z",
+    "pushed_at": "2026-12-06T19:47:36Z",
+    "updated_at": "2026-12-25T00:10:32Z",
+    "size": 21,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

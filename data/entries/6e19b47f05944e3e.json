@@ -1,0 +1,30 @@
+{
+  "id": "pi-skills-defer",
+  "name": "pi-skills-defer",
+  "url": "https://www.npmjs.com/package/pi-skills-defer",
+  "source": "npm-search",
+  "description": "Deferred skill catalog for pi: keep most skills name-only in the prompt and surface their descriptions on demand via a skills_search tool.",
+  "metadata": {
+    "github_url": "https://github.com/LoopyBrainie/pi-deferred-skills",
+    "npm_name": "pi-skills-defer",
+    "description": "Deferred skill catalog for pi: keep most skills name-only in the prompt and surface their descriptions on demand via a skills_search tool.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "skills",
+      "agent-skills",
+      "context-budget"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-24T18:11:09.081Z",
+    "npm_downloads_monthly": 524,
+    "npm_downloads_weekly": 524,
+    "npm_score_final": 17.729057,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

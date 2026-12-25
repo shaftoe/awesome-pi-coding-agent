@@ -1,0 +1,35 @@
+{
+  "id": "@az-zephyr/slate",
+  "name": "@az-zephyr/slate",
+  "url": "https://www.npmjs.com/package/@az-zephyr/slate",
+  "source": "npm-search",
+  "description": "Freeform card wall to swarm Codex, Claude Code, Antigravity & Pi Agent — with autonomous @-collaboration, isolated Git worktrees, and human-in-the-loop decisions",
+  "metadata": {
+    "github_url": "https://github.com/az-zephyr/slate",
+    "npm_name": "@az-zephyr/slate",
+    "description": "Freeform card wall to swarm Codex, Claude Code, Antigravity & Pi Agent — with autonomous @-collaboration, isolated Git worktrees, and human-in-the-loop decisions",
+    "keywords": [
+      "kanban",
+      "ai-agent",
+      "multi-agent",
+      "agent-swarm",
+      "codex",
+      "claude-code",
+      "antigravity",
+      "pi-agent",
+      "git-worktree",
+      "cli"
+    ],
+    "version": "0.5.0",
+    "published_at": "2026-12-24T14:50:08.101Z",
+    "npm_downloads_monthly": 2063,
+    "npm_downloads_weekly": 1037,
+    "npm_score_final": 40.20517,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": false,
+    "discovery_hint": "npm:keywords:pi-agent"
+  },
+  "category": "misc"
+}

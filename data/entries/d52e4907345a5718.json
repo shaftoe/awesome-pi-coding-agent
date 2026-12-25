@@ -1,0 +1,25 @@
+{
+  "id": "@celljs/ta-support",
+  "name": "@celljs/ta-support",
+  "url": "https://www.npmjs.com/package/@celljs/ta-support",
+  "source": "npm-search",
+  "description": "A pi package for Ta: make a read-only diagnosis link that lets someone you choose look at what you picked (environment, logs, errors) until it expires, never change anything",
+  "metadata": {
+    "github_url": "https://github.com/cellbang/cell",
+    "npm_name": "@celljs/ta-support",
+    "description": "A pi package for Ta: make a read-only diagnosis link that lets someone you choose look at what you picked (environment, logs, errors) until it expires, never change anything",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "4.76.1",
+    "published_at": "2026-12-25T00:08:29.134Z",
+    "npm_downloads_monthly": 515,
+    "npm_downloads_weekly": 515,
+    "npm_score_final": 17.943913,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

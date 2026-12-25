@@ -9,8 +9,8 @@
     "repo_full_name": "tmustier/pine-of-glass",
     "description": "Small observability and context management extensions for the Pi coding agent",
     "stars": 68,
-    "forks": 14,
-    "open_issues": 4,
+    "forks": 15,
+    "open_issues": 5,
     "topics": [
       "context-management",
       "context-window",

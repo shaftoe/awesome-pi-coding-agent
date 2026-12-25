@@ -1,0 +1,29 @@
+{
+  "id": "@luxass/pi-insights",
+  "name": "@luxass/pi-insights",
+  "url": "https://www.npmjs.com/package/@luxass/pi-insights",
+  "source": "npm-search",
+  "description": "Explore local Pi session history.",
+  "metadata": {
+    "github_url": "https://github.com/luxass/agent-extensions",
+    "npm_name": "@luxass/pi-insights",
+    "description": "Explore local Pi session history.",
+    "keywords": [
+      "analytics",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "sessions"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-17T04:37:21.340Z",
+    "npm_downloads_monthly": 552,
+    "npm_downloads_weekly": 552,
+    "npm_score_final": 17.984339,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
