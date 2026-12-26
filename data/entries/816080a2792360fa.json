@@ -1,0 +1,27 @@
+{
+  "id": "@nyx.tools/nyxtools-pi",
+  "name": "@nyx.tools/nyxtools-pi",
+  "url": "https://www.npmjs.com/package/@nyx.tools/nyxtools-pi",
+  "source": "npm-search",
+  "description": "NyxTools Base for Pi: choose extensions, resume sessions and inspect context and tool use.",
+  "metadata": {
+    "github_url": "https://github.com/nyxtools-inc/nyxtools",
+    "npm_name": "@nyx.tools/nyxtools-pi",
+    "description": "NyxTools Base for Pi: choose extensions, resume sessions and inspect context and tool use.",
+    "keywords": [
+      "pi-package",
+      "nyxtools",
+      "nyx-pi"
+    ],
+    "version": "1.0.222",
+    "published_at": "2026-12-25T09:17:34.753Z",
+    "npm_downloads_monthly": 715,
+    "npm_downloads_weekly": 715,
+    "npm_score_final": 18.563076,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

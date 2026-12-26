@@ -77845,5 +77845,155 @@
 			"sourceName": "npm",
 			"query": "npm:keywords:pi-package"
 		}
+	},
+	{
+		"url": "https://github.com/konnga/kona",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-26T03:09:13.843Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/QuangThai/pi-roam-theme",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:13.87Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ygM2GelmILE",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:13.891Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=I_YU8_iBPfI",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:13.966Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=vW8UWpheRMM",
+		"reason": "pi network crypto signal: \"pi network\"",
+		"blacklisted_at": "2026-12-26T03:09:14.034Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=rA_sHsYJaOs",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:14.047Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=hbJCOSmcXzk",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-26T03:09:14.082Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=QSohpFLxnfY",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:14.134Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/TonyBuilder/pixel-themes",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:14.158Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@starlight0798/pi-keep-going",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-26T03:09:14.259Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/jwitmann/vcc-brain",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:14.277Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=dvw9ly4QDzQ",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:14.439Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/andykog/lease-please",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:14.458Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=6A-rxp8au8I",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:14.49Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/daya0576/pi-imessage",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-26T03:09:14.534Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
 	}
 ]

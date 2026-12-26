@@ -8,7 +8,7 @@
     "github_url": "https://github.com/andykog/pi-binder",
     "repo_full_name": "andykog/pi-binder",
     "description": "Never lose track of what your coding agent is doing. Persistent plans, progress, decisions, findings, and verification evidence for each Pi session.",
-    "stars": 62,
+    "stars": 63,
     "forks": 20,
     "open_issues": 2,
     "topics": [
@@ -29,7 +29,7 @@
     "archived": false,
     "created_at": "2026-12-17T13:57:00Z",
     "pushed_at": "2026-12-24T15:06:30Z",
-    "updated_at": "2026-12-23T19:07:23Z",
+    "updated_at": "2026-12-25T14:13:58Z",
     "size": 5170,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"

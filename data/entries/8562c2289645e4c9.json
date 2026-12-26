@@ -3,21 +3,22 @@
   "name": "pi-last-report",
   "url": "https://www.npmjs.com/package/pi-last-report",
   "source": "npm-search",
-  "description": "Read-only CLI + library that extracts the last formal assistant report from a pi session JSONL (active branch, stopReason=stop, non-empty text blocks); no writes, no pi process, no progress docs.",
+  "description": "Read-only pi plugin: registers the deferred last_report tool that extracts the last formal assistant report from ANOTHER pi session JSONL (active branch, stopReason=stop, non-empty text blocks); self session is always excluded; no writes, no progress docs",
   "metadata": {
     "github_url": "https://github.com/xiaquwan1001/pi-plugins-src",
     "npm_name": "pi-last-report",
-    "description": "Read-only CLI + library that extracts the last formal assistant report from a pi session JSONL (active branch, stopReason=stop, non-empty text blocks); no writes, no pi process, no progress docs.",
+    "description": "Read-only pi plugin: registers the deferred last_report tool that extracts the last formal assistant report from ANOTHER pi session JSONL (active branch, stopReason=stop, non-empty text blocks); self session is always excluded; no writes, no progress docs",
     "keywords": [
       "pi",
       "pi-package",
+      "pi-extension",
       "pi-coding-agent",
       "session",
       "report",
-      "cli"
+      "handoff"
     ],
-    "version": "0.1.0",
-    "published_at": "2026-12-25T01:33:59.885Z",
+    "version": "0.2.0",
+    "published_at": "2026-12-25T02:54:54.285Z",
     "npm_downloads_monthly": 0,
     "npm_downloads_weekly": 0,
     "npm_score_final": 0,

@@ -10,7 +10,7 @@
     "description": "Prevent accidental Escape from aborting the LLM — requires double-press to interrupt while streaming",
     "stars": 8,
     "forks": 1,
-    "open_issues": 0,
+    "open_issues": 2,
     "topics": [
       "debounce",
       "double-escape",

@@ -1,0 +1,33 @@
+{
+  "id": "Mayhopar-i-need-to-pi",
+  "name": "Mayhopar-i-need-to-pi",
+  "url": "https://github.com/Mayhopar/i-need-to-pi",
+  "source": "github-search",
+  "description": "A calm, clean look for Pi Roam, plus what you want beside a chat: Claude and Codex limits, a task board, a live agent graph and a panel that watches pipeline runs. One install.",
+  "metadata": {
+    "github_url": "https://github.com/Mayhopar/i-need-to-pi",
+    "repo_full_name": "Mayhopar/i-need-to-pi",
+    "description": "A calm, clean look for Pi Roam, plus what you want beside a chat: Claude and Codex limits, a task board, a live agent graph and a panel that watches pipeline runs. One install.",
+    "stars": 9,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "agents",
+      "claude",
+      "codex",
+      "kanban",
+      "pi-roam",
+      "plugin",
+      "theme"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-23T21:22:40Z",
+    "pushed_at": "2026-12-25T23:12:33Z",
+    "updated_at": "2026-12-26T02:08:10Z",
+    "size": 18569,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "misc"
+}
