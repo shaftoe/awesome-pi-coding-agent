@@ -1,0 +1,33 @@
+{
+  "id": "@firstpick/pi-skill-hyprland-quickshell-app",
+  "name": "@firstpick/pi-skill-hyprland-quickshell-app",
+  "url": "https://www.npmjs.com/package/@firstpick/pi-skill-hyprland-quickshell-app",
+  "source": "npm-search",
+  "description": "Plan, build, review, tune and document a Quickshell app for Hyprland that matches your current desktop design, with separate worker and reviewer agents.",
+  "metadata": {
+    "github_url": "https://github.com/Firstp1ck/pi-coding-agent-forge",
+    "npm_name": "@firstpick/pi-skill-hyprland-quickshell-app",
+    "description": "Plan, build, review, tune and document a Quickshell app for Hyprland that matches your current desktop design, with separate worker and reviewer agents.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-coding-agent",
+      "skill",
+      "agent-skill",
+      "hyprland",
+      "quickshell",
+      "qml",
+      "desktop"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-25T23:26:12.160Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

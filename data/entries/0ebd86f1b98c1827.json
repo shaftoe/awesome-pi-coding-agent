@@ -1,0 +1,25 @@
+{
+  "id": "@akichase/my-pi-preset",
+  "name": "@akichase/my-pi-preset",
+  "url": "https://www.npmjs.com/package/@akichase/my-pi-preset",
+  "source": "npm-search",
+  "description": "My personal pi preset: packages manifest, sync script and extensions",
+  "metadata": {
+    "github_url": "https://github.com/AkiChase/my-pi-preset",
+    "npm_name": "@akichase/my-pi-preset",
+    "description": "My personal pi preset: packages manifest, sync script and extensions",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.2.5",
+    "published_at": "2026-12-25T12:27:12.446Z",
+    "npm_downloads_monthly": 1069,
+    "npm_downloads_weekly": 1069,
+    "npm_score_final": 20.24903,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

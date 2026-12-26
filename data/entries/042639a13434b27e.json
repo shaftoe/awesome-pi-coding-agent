@@ -8,8 +8,8 @@
     "github_url": "https://github.com/CryogenicPlanet/agent-compress",
     "repo_full_name": "CryogenicPlanet/agent-compress",
     "description": "Shrink old Codex, Claude Code, Pi and Antigravity chats by about 74% on macOS, without deleting any",
-    "stars": 8,
-    "forks": 0,
+    "stars": 9,
+    "forks": 1,
     "open_issues": 0,
     "topics": [
       "ai-agents",
@@ -31,7 +31,7 @@
     "archived": false,
     "created_at": "2026-12-21T04:02:12Z",
     "pushed_at": "2026-12-21T06:03:08Z",
-    "updated_at": "2026-12-24T04:56:05Z",
+    "updated_at": "2026-12-25T07:14:03Z",
     "size": 135,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"

@@ -1,0 +1,36 @@
+{
+  "id": "pi-clipboard",
+  "name": "pi-clipboard",
+  "url": "https://www.npmjs.com/package/pi-clipboard",
+  "source": "npm-search",
+  "description": "Native clipboard image paste for the pi coding agent: Windows clipboard (WSL bridge) with history, xclip/xsel/wl-paste on Linux, native on macOS/Windows. Attaches real images with an inline preview.",
+  "metadata": {
+    "github_url": "https://github.com/ZioTino/pi-clipboard",
+    "npm_name": "pi-clipboard",
+    "description": "Native clipboard image paste for the pi coding agent: Windows clipboard (WSL bridge) with history, xclip/xsel/wl-paste on Linux, native on macOS/Windows. Attaches real images with an inline preview.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "coding-agent",
+      "clipboard",
+      "image",
+      "paste",
+      "wsl",
+      "wayland",
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "version": "0.0.19",
+    "published_at": "2026-12-18T23:52:26.011Z",
+    "npm_downloads_monthly": 996,
+    "npm_downloads_weekly": 996,
+    "npm_score_final": 19.738476,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

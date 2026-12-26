@@ -1,0 +1,30 @@
+{
+  "id": "bottomash-pi-token-speed",
+  "name": "bottomash-pi-token-speed",
+  "url": "https://github.com/bottomash/pi-token-speed",
+  "source": "github-search",
+  "description": "Lightweight rainbow-colored token speed indicator for Pi Coding Agent",
+  "metadata": {
+    "github_url": "https://github.com/bottomash/pi-token-speed",
+    "repo_full_name": "bottomash/pi-token-speed",
+    "description": "Lightweight rainbow-colored token speed indicator for Pi Coding Agent",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "pi-extension",
+      "pi-package",
+      "token-speed",
+      "tokens-per-second"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-20T08:42:29Z",
+    "pushed_at": "2026-12-22T06:45:09Z",
+    "updated_at": "2026-12-25T18:49:15Z",
+    "size": 7,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

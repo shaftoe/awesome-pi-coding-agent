@@ -8,9 +8,9 @@
     "github_url": "https://github.com/KnowifyLab/Understand-Anything",
     "repo_full_name": "KnowifyLab/Understand-Anything",
     "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-    "stars": 97579,
-    "forks": 8272,
-    "open_issues": 336,
+    "stars": 97675,
+    "forks": 8283,
+    "open_issues": 339,
     "topics": [
       "antigravity-skills",
       "business-knowledge",
@@ -34,7 +34,7 @@
     "archived": false,
     "created_at": "2026-03-15T02:30:51Z",
     "pushed_at": "2026-12-23T15:38:47Z",
-    "updated_at": "2026-12-25T02:49:29Z",
+    "updated_at": "2026-12-26T02:41:32Z",
     "size": 37746,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

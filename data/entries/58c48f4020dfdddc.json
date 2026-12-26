@@ -1,0 +1,27 @@
+{
+  "id": "@nyx.tools/nyx-controlplane",
+  "name": "@nyx.tools/nyx-controlplane",
+  "url": "https://www.npmjs.com/package/@nyx.tools/nyx-controlplane",
+  "source": "npm-search",
+  "description": "NyxTools ControlPlane for Pi: model-specific guidance and reasoning skills for planning, implementation and review.",
+  "metadata": {
+    "github_url": "https://github.com/nyxtools-inc/nyxtools",
+    "npm_name": "@nyx.tools/nyx-controlplane",
+    "description": "NyxTools ControlPlane for Pi: model-specific guidance and reasoning skills for planning, implementation and review.",
+    "keywords": [
+      "pi-package",
+      "nyxtools",
+      "controlplane"
+    ],
+    "version": "2.0.10",
+    "published_at": "2026-12-25T09:17:34.378Z",
+    "npm_downloads_monthly": 561,
+    "npm_downloads_weekly": 561,
+    "npm_score_final": 18.210701,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

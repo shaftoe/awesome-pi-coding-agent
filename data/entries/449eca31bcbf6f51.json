@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "Advisor strategy pattern for pi-coding-agent with model fallback and subagents integration",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/ReStranger/repi-mono",
     "npm_name": "@restranger/repi-advisor",
     "description": "Advisor strategy pattern for pi-coding-agent with model fallback and subagents integration",
@@ -17,14 +16,15 @@
       "subagents",
       "tui"
     ],
-    "version": "0.0.1-9301d5d",
-    "published_at": "2026-12-22T05:35:59.145Z",
-    "npm_downloads_monthly": 2271,
-    "npm_downloads_weekly": 667,
-    "npm_score_final": 22.990292,
+    "version": "0.0.1-67e4a3b",
+    "published_at": "2026-12-26T01:48:12.446Z",
+    "npm_downloads_monthly": 2579,
+    "npm_downloads_weekly": 870,
+    "npm_score_final": 23.083687,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

@@ -1,0 +1,25 @@
+{
+  "id": "0mega24-my-pi",
+  "name": "0mega24-my-pi",
+  "url": "https://github.com/0mega24/my-pi",
+  "source": "github-search",
+  "description": "Personal Pi agent configuration for ~/.pi/agent with local extensions, skills and themes",
+  "metadata": {
+    "github_url": "https://github.com/0mega24/my-pi",
+    "repo_full_name": "0mega24/my-pi",
+    "description": "Personal Pi agent configuration for ~/.pi/agent with local extensions, skills and themes",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-07-26T15:50:00Z",
+    "pushed_at": "2026-07-29T16:06:17Z",
+    "updated_at": "2026-12-26T01:07:56Z",
+    "size": 370,
+    "license": null,
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "extension"
+}
