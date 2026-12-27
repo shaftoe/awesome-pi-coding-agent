@@ -1,0 +1,30 @@
+{
+  "id": "pi-scratchpad-sandbox",
+  "name": "pi-scratchpad-sandbox",
+  "url": "https://www.npmjs.com/package/pi-scratchpad-sandbox",
+  "source": "npm-search",
+  "description": "Pi extension: a per-session scratchpad where Pi can run throwaway code in a sandbox, without changing your normal workflow",
+  "metadata": {
+    "github_url": "https://github.com/cntunglam/pi-scratchpad-sandbox",
+    "npm_name": "pi-scratchpad-sandbox",
+    "description": "Pi extension: a per-session scratchpad where Pi can run throwaway code in a sandbox, without changing your normal workflow",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "scratchpad",
+      "sandbox",
+      "seatbelt"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-26T09:58:01.083Z",
+    "npm_downloads_monthly": 493,
+    "npm_downloads_weekly": 493,
+    "npm_score_final": 17.61301,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

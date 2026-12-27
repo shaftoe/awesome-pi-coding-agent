@@ -1,0 +1,32 @@
+{
+  "id": "@llm-artifacts/helix",
+  "name": "@llm-artifacts/helix",
+  "url": "https://www.npmjs.com/package/@llm-artifacts/helix",
+  "source": "npm-search",
+  "description": "Agentic dev workflows — code review, proposals, and specifications",
+  "metadata": {
+    "github_url": "https://github.com/samsul003/llm-artifacts",
+    "npm_name": "@llm-artifacts/helix",
+    "description": "Agentic dev workflows — code review, proposals, and specifications",
+    "keywords": [
+      "pi-package",
+      "claude-code",
+      "pi",
+      "skills",
+      "code-review",
+      "proposal",
+      "llm"
+    ],
+    "version": "0.3.2",
+    "published_at": "2026-12-26T14:34:43.634Z",
+    "npm_downloads_monthly": 1203,
+    "npm_downloads_weekly": 1203,
+    "npm_score_final": 20.167004,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

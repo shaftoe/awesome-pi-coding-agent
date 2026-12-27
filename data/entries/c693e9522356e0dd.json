@@ -1,0 +1,28 @@
+{
+  "id": "pi-outlook-services",
+  "name": "pi-outlook-services",
+  "url": "https://www.npmjs.com/package/pi-outlook-services",
+  "source": "npm-search",
+  "description": "Outlook Mail, Calendar, Contacts & OneDrive MCP server for Pi — 28 tools, login once via device code, manage your personal Microsoft account from your AI agent.",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "pi-outlook-services",
+    "description": "Outlook Mail, Calendar, Contacts & OneDrive MCP server for Pi — 28 tools, login once via device code, manage your personal Microsoft account from your AI agent.",
+    "keywords": [
+      "pi-package",
+      "outlook",
+      "microsoft-graph",
+      "mcp"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-12-19T14:21:26.069Z",
+    "npm_downloads_monthly": 844,
+    "npm_downloads_weekly": 844,
+    "npm_score_final": 19.325802,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -10,7 +10,7 @@
     "description": "Local browser UI for the pi coding agent, running on Bun with no Node.js toolchain",
     "stars": 8,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [],
     "language": "TypeScript",
     "archived": false,
