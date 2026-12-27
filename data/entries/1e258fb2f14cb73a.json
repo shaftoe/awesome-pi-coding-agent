@@ -10,7 +10,7 @@
     "description": "A Pi-native workspace for coding sessions on desktop. Run agent work. Keep control. Ship from anywhere. ",
     "stars": 212,
     "forks": 25,
-    "open_issues": 8,
+    "open_issues": 9,
     "topics": [
       "opensource",
       "pi-agent",
@@ -21,9 +21,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-08-10T15:52:29Z",
-    "pushed_at": "2026-12-25T16:33:13Z",
+    "pushed_at": "2026-12-26T21:19:49Z",
     "updated_at": "2026-12-25T18:04:24Z",
-    "size": 170469,
+    "size": 170519,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

@@ -77995,5 +77995,85 @@
 			"sourceName": "github",
 			"query": "github-repo:pi-agent language:TypeScript"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=yyqXtMdcsRM",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-27T02:35:07.217Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-roam-web-search",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-27T02:35:07.273Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=-S1qc0H_YgU",
+		"reason": "non-english language",
+		"blacklisted_at": "2026-12-27T02:35:07.385Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=oyAiLX3IIUg",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-27T02:35:07.427Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=i6nPJctui2c",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2026-12-27T02:35:07.454Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/meshwing",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-27T02:35:07.647Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/rcarmo/mushi",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-27T02:35:07.663Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/asus0827/pi-package-hub",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2026-12-27T02:35:07.728Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
 	}
 ]

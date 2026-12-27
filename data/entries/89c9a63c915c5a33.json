@@ -8,7 +8,7 @@
     "github_url": "https://github.com/langgenius/mosoo",
     "repo_full_name": "langgenius/mosoo",
     "description": "Open-source managed runtime for OpenAI Codex, Claude Agent SDK, OpenCode, and Pi Agent. Run coding agents through one Agents API with isolated cloud sandboxes, durable sessions, tool streaming, and managed files.",
-    "stars": 169,
+    "stars": 170,
     "forks": 28,
     "open_issues": 42,
     "topics": [
@@ -27,9 +27,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-06-13T02:18:02Z",
-    "pushed_at": "2026-12-19T06:45:29Z",
-    "updated_at": "2026-12-24T17:51:32Z",
-    "size": 21577,
+    "pushed_at": "2026-12-26T06:45:33Z",
+    "updated_at": "2026-12-26T17:31:47Z",
+    "size": 21575,
     "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

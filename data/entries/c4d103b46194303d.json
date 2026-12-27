@@ -8,7 +8,7 @@
     "github_url": "https://github.com/dennisonbertram/free-pi-cli",
     "repo_full_name": "dennisonbertram/free-pi-cli",
     "description": "Open-source terminal client for free-pi, a free AI coding agent. Sign in with GitHub and run npx free-pi-cli.",
-    "stars": 177,
+    "stars": 175,
     "forks": 42,
     "open_issues": 40,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-08-17T10:40:36Z",
     "pushed_at": "2026-12-25T21:54:56Z",
-    "updated_at": "2026-12-25T13:10:37Z",
+    "updated_at": "2026-12-26T10:18:10Z",
     "size": 2381,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

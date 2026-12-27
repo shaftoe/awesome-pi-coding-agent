@@ -1,0 +1,25 @@
+{
+  "id": "pi-models-fallback",
+  "name": "pi-models-fallback",
+  "url": "https://www.npmjs.com/package/pi-models-fallback",
+  "source": "npm-search",
+  "description": "Configure ordered fallback models per model or provider with /fallback in Pi.",
+  "metadata": {
+    "github_url": "https://github.com/Anthodev/pi-models-fallback",
+    "npm_name": "pi-models-fallback",
+    "description": "Configure ordered fallback models per model or provider with /fallback in Pi.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.1.3",
+    "published_at": "2026-12-19T17:10:07.856Z",
+    "npm_downloads_monthly": 745,
+    "npm_downloads_weekly": 745,
+    "npm_score_final": 18.518688,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

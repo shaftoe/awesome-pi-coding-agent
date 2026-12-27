@@ -8,8 +8,8 @@
     "github_url": "https://github.com/huaxel/pi-vibe-acp",
     "repo_full_name": "huaxel/pi-vibe-acp",
     "description": "Mistral Vibe delegation for Pi: run Vibe's own agent over ACP (vibe-acp) from a tool, with streaming, permission control, and token accounting.",
-    "stars": 4,
-    "forks": 7,
+    "stars": 5,
+    "forks": 8,
     "open_issues": 0,
     "topics": [
       "acp",
@@ -24,9 +24,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-11-25T10:08:02Z",
-    "pushed_at": "2026-12-23T16:22:03Z",
-    "updated_at": "2026-12-23T18:34:23Z",
-    "size": 1304,
+    "pushed_at": "2026-12-26T23:31:03Z",
+    "updated_at": "2026-12-26T18:42:28Z",
+    "size": 1060,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

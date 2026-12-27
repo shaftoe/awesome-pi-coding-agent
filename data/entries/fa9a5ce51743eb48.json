@@ -1,0 +1,31 @@
+{
+  "id": "domvox-pi-roam-theme-manager",
+  "name": "domvox-pi-roam-theme-manager",
+  "url": "https://github.com/domvox/pi-roam-theme-manager",
+  "source": "github-search",
+  "description": "24 illustrated themes for Pi Roam, a live palette editor and JSON import/export.",
+  "metadata": {
+    "github_url": "https://github.com/domvox/pi-roam-theme-manager",
+    "repo_full_name": "domvox/pi-roam-theme-manager",
+    "description": "24 illustrated themes for Pi Roam, a live palette editor and JSON import/export.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "pi-roam",
+      "pi-roam-plugin",
+      "theme-manager",
+      "themes",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-26T23:40:21Z",
+    "pushed_at": "2026-12-26T23:42:47Z",
+    "updated_at": "2026-12-26T23:42:49Z",
+    "size": 5201,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

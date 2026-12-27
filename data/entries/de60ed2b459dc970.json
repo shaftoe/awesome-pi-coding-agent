@@ -9,7 +9,7 @@
     "repo_full_name": "perminder-klair/locca",
     "description": "A TUI around llama.cpp for running, managing, and benchmarking local GGUF models and launching the pi coding agent against your local server.",
     "stars": 33,
-    "forks": 1,
+    "forks": 2,
     "open_issues": 7,
     "topics": [
       "coding-agent",

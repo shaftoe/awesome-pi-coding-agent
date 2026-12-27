@@ -1,0 +1,30 @@
+{
+  "id": "pi-judge",
+  "name": "pi-judge",
+  "url": "https://www.npmjs.com/package/pi-judge",
+  "source": "npm-search",
+  "description": "LLM-based authorizer-chain judge for @gotgenes/pi-permission-system — reviews bash asks with a plain-language verdict and summary, fail-safe defer on every miss",
+  "metadata": {
+    "github_url": "https://github.com/baegi/pi-judge",
+    "npm_name": "pi-judge",
+    "description": "LLM-based authorizer-chain judge for @gotgenes/pi-permission-system — reviews bash asks with a plain-language verdict and summary, fail-safe defer on every miss",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-permission-system",
+      "permissions",
+      "authorizer-chain",
+      "llm-judge"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-26T14:34:50.527Z",
+    "npm_downloads_monthly": 619,
+    "npm_downloads_weekly": 619,
+    "npm_score_final": 18.10156,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}
