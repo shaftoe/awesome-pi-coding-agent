@@ -1,0 +1,30 @@
+{
+  "id": "@ysjcqs/pi-tandem",
+  "name": "@ysjcqs/pi-tandem",
+  "url": "https://www.npmjs.com/package/@ysjcqs/pi-tandem",
+  "source": "npm-search",
+  "description": "Pi extension bridging WorkBuddy / MiniMax Code / Trae CN accounts into Pi — unified credentials, daily check-in, credits, multi-account model sessions",
+  "metadata": {
+    "github_url": "https://github.com/YSjcqs/pi-tandem",
+    "npm_name": "@ysjcqs/pi-tandem",
+    "description": "Pi extension bridging WorkBuddy / MiniMax Code / Trae CN accounts into Pi — unified credentials, daily check-in, credits, multi-account model sessions",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "workbuddy",
+      "minimax",
+      "trae",
+      "checkin"
+    ],
+    "version": "0.1.16",
+    "published_at": "2026-12-28T02:29:51.467Z",
+    "npm_downloads_monthly": 1348,
+    "npm_downloads_weekly": 1348,
+    "npm_score_final": 20.919445,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

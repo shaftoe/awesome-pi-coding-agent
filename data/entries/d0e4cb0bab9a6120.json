@@ -1,0 +1,33 @@
+{
+  "id": "pi-codepdf",
+  "name": "pi-codepdf",
+  "url": "https://www.npmjs.com/package/pi-codepdf",
+  "source": "npm-search",
+  "description": "Pi Coding Agent package for CodePDF: generate multi-page Flexbox PDF templates, compile standalone runnable code across 23 PDF libraries in 8 runtimes, and share zero-knowledge AES-GCM encrypted live PDF previews.",
+  "metadata": {
+    "github_url": "https://github.com/codepdflabs/pi-codepdf",
+    "npm_name": "pi-codepdf",
+    "description": "Pi Coding Agent package for CodePDF: generate multi-page Flexbox PDF templates, compile standalone runnable code across 23 PDF libraries in 8 runtimes, and share zero-knowledge AES-GCM encrypted live PDF previews.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pdf",
+      "codepdf",
+      "mcp",
+      "react-pdf",
+      "reportlab",
+      "weasyprint",
+      "templates"
+    ],
+    "version": "2.0.0",
+    "published_at": "2026-12-13T12:10:41.609Z",
+    "npm_downloads_monthly": 415,
+    "npm_downloads_weekly": 21,
+    "npm_score_final": 17.147121,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

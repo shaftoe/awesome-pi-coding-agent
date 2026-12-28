@@ -1,0 +1,25 @@
+{
+  "id": "RedxzSensei-pi-jarvis-theme",
+  "name": "RedxzSensei-pi-jarvis-theme",
+  "url": "https://github.com/RedxzSensei/pi-jarvis-theme",
+  "source": "github-search",
+  "description": "J.A.R.V.I.S. / Stark Industries HUD theme and TUI extension for the Pi coding agent.",
+  "metadata": {
+    "github_url": "https://github.com/RedxzSensei/pi-jarvis-theme",
+    "repo_full_name": "RedxzSensei/pi-jarvis-theme",
+    "description": "J.A.R.V.I.S. / Stark Industries HUD theme and TUI extension for the Pi coding agent.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-27T04:28:01Z",
+    "pushed_at": "2026-12-27T04:33:54Z",
+    "updated_at": "2026-12-27T05:05:07Z",
+    "size": 10,
+    "license": null,
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "extension"
+}

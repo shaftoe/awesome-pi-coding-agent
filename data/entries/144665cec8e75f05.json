@@ -1,0 +1,31 @@
+{
+  "id": "pi-notify-core",
+  "name": "pi-notify-core",
+  "url": "https://www.npmjs.com/package/pi-notify-core",
+  "source": "npm-search",
+  "description": "Unified notification core library: notification event contract/normalization, pure policy planning (deliver/queue/spawn/wake/reject/drop), mailbox-send argv construction and result mapping.",
+  "metadata": {
+    "github_url": "https://github.com/xiaquwan1001/pi-plugins-src",
+    "npm_name": "pi-notify-core",
+    "description": "Unified notification core library: notification event contract/normalization, pure policy planning (deliver/queue/spawn/wake/reject/drop), mailbox-send argv construction and result mapping.",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-coding-agent",
+      "notify",
+      "notification",
+      "mailbox",
+      "library"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-28T01:27:16.069Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}
