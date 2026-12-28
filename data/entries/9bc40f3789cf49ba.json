@@ -3,11 +3,11 @@
   "name": "What is Pi Agent | Yu's Cyber Desk",
   "url": "https://yudesk.dev/en/docs/notes/pi-agent/concept",
   "source": "brave-web-search",
-  "description": "This note clarifies the core positioning of Pi Agent: it's not a new model, nor a more feature-rich IDE, but a minimalist, transparent, and extensible coding agent harness.",
+  "description": "Second, Pi performs resource loading before requesting the model. The ResourceLoader organizes AGENTS.md, CLAUDE.md, skills, extensions, and prompt templates, then hands them over to the SystemPrompt Builder to assemble the context the model actually sees.",
   "metadata": {
     "title": "What is Pi Agent | Yu's Cyber Desk",
     "name": "What is Pi Agent | Yu's Cyber Desk",
-    "description": "This note clarifies the core positioning of Pi Agent: it's not a new model, nor a more feature-rich IDE, but a minimalist, transparent, and extensible coding agent harness.",
+    "description": "Second, Pi performs resource loading before requesting the model. The ResourceLoader organizes AGENTS.md, CLAUDE.md, skills, extensions, and prompt templates, then hands them over to the SystemPrompt Builder to assemble the context the model actually sees.",
     "published_at": null,
     "source_site": "Yu's Cyber Desk",
     "source_url": "https://yudesk.dev/en/docs/notes/pi-agent/concept",

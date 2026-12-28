@@ -1,0 +1,31 @@
+{
+  "id": "rolandkakonyi-pi-roam-themes",
+  "name": "rolandkakonyi-pi-roam-themes",
+  "url": "https://github.com/rolandkakonyi/pi-roam-themes",
+  "source": "github-search",
+  "description": "A collection of independently switchable themes and layouts for Pi Roam on desktop and mobile.",
+  "metadata": {
+    "github_url": "https://github.com/rolandkakonyi/pi-roam-themes",
+    "repo_full_name": "rolandkakonyi/pi-roam-themes",
+    "description": "A collection of independently switchable themes and layouts for Pi Roam on desktop and mobile.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 4,
+    "topics": [
+      "dark-mode",
+      "pi-roam",
+      "theme",
+      "themes",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-24T18:40:46Z",
+    "pushed_at": "2026-12-27T20:56:32Z",
+    "updated_at": "2026-12-27T21:56:34Z",
+    "size": 1405,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

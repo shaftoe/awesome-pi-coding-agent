@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "The QA system of record for an agent software factory",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/dawiddiwad/checkmate",
     "npm_name": "@xoxoai/checkmate",
     "description": "The QA system of record for an agent software factory",
@@ -20,14 +19,15 @@
       "software-factory",
       "test-automation"
     ],
-    "version": "1.0.2",
-    "published_at": "2026-12-19T18:48:14.850Z",
-    "npm_downloads_monthly": 2685,
-    "npm_downloads_weekly": 295,
-    "npm_score_final": 22.545069,
+    "version": "1.0.3",
+    "published_at": "2026-12-27T08:57:34.679Z",
+    "npm_downloads_monthly": 2375,
+    "npm_downloads_weekly": 115,
+    "npm_score_final": 21.950481,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

@@ -15,10 +15,10 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-08-11T19:55:18Z",
-    "pushed_at": "2026-12-13T11:49:18Z",
+    "pushed_at": "2026-12-28T00:44:46Z",
     "updated_at": "2026-12-07T13:22:29Z",
-    "size": 42194,
-    "license": "MIT",
+    "size": 43117,
+    "license": "Apache-2.0",
     "discovery_hint": "github-repo:pi-theme language:TypeScript"
   },
   "category": "extension"

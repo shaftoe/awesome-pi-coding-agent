@@ -1,0 +1,39 @@
+{
+  "id": "vandaimer-pi-threads",
+  "name": "vandaimer-pi-threads",
+  "url": "https://github.com/vandaimer/pi-threads",
+  "source": "github-search",
+  "description": "A Pi Roam plugin for threaded conversations with Pi. Branch from a message, explore a side question with the same AI coding agent, and retrieve earlier context on demand.",
+  "metadata": {
+    "github_url": "https://github.com/vandaimer/pi-threads",
+    "repo_full_name": "vandaimer/pi-threads",
+    "description": "A Pi Roam plugin for threaded conversations with Pi. Branch from a message, explore a side question with the same AI coding agent, and retrieve earlier context on demand.",
+    "stars": 12,
+    "forks": 0,
+    "open_issues": 2,
+    "topics": [
+      "ai-agents",
+      "ai-coding-assistant",
+      "chat-threads",
+      "context-management",
+      "conversation-branching",
+      "pi",
+      "pi-agent",
+      "pi-coding-agent",
+      "pi-plugins",
+      "pi-roam",
+      "pi-roam-plugin",
+      "threaded-conversations",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-26T21:17:07Z",
+    "pushed_at": "2026-12-27T22:05:47Z",
+    "updated_at": "2026-12-27T22:48:17Z",
+    "size": 3049,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "extension"
+}

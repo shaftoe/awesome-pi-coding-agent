@@ -1,0 +1,41 @@
+{
+  "id": "@oddlama/pi-herdr-subagents",
+  "name": "@oddlama/pi-herdr-subagents",
+  "url": "https://www.npmjs.com/package/@oddlama/pi-herdr-subagents",
+  "source": "npm-search",
+  "description": "Run interactive Pi subagents in Herdr. Supervise them from the parent session or take over any pane.",
+  "metadata": {
+    "github_url": "https://github.com/oddlama/pi-herdr-subagents",
+    "npm_name": "@oddlama/pi-herdr-subagents",
+    "description": "Run interactive Pi subagents in Herdr. Supervise them from the parent session or take over any pane.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "herdr",
+      "herdr-core",
+      "subagent",
+      "subagents",
+      "multi-agent",
+      "swarm",
+      "megaswarm",
+      "agent-swarm",
+      "parallel-agents",
+      "agent-orchestration",
+      "task-delegation",
+      "parallel",
+      "orchestration",
+      "worktrees"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-27T22:47:35.093Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}
