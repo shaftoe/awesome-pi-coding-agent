@@ -1,0 +1,29 @@
+{
+  "id": "pi-loop-redirect",
+  "name": "pi-loop-redirect",
+  "url": "https://www.npmjs.com/package/pi-loop-redirect",
+  "source": "npm-search",
+  "description": "Pi extension: detects loops (repeated tool calls, reasoning or answers) and redirects the agent instead of stopping it.",
+  "metadata": {
+    "github_url": "https://github.com/jpbraga/loop-redirect",
+    "npm_name": "pi-loop-redirect",
+    "description": "Pi extension: detects loops (repeated tool calls, reasoning or answers) and redirects the agent instead of stopping it.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "loop-detection",
+      "local-llm"
+    ],
+    "version": "0.0.2",
+    "published_at": "2026-12-19T12:53:45.717Z",
+    "npm_downloads_monthly": 378,
+    "npm_downloads_weekly": 378,
+    "npm_score_final": 17.98632,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ivanrvpereira-pi-roam-catalog",
+  "name": "ivanrvpereira-pi-roam-catalog",
+  "url": "https://github.com/ivanrvpereira/pi-roam-catalog",
+  "source": "github-search",
+  "description": "Unofficial, searchable catalogue of the public plugins, themes and projects for Pi Roam, and the plugin that updates it.",
+  "metadata": {
+    "github_url": "https://github.com/ivanrvpereira/pi-roam-catalog",
+    "repo_full_name": "ivanrvpereira/pi-roam-catalog",
+    "description": "Unofficial, searchable catalogue of the public plugins, themes and projects for Pi Roam, and the plugin that updates it.",
+    "stars": 0,
+    "forks": 1,
+    "open_issues": 4,
+    "topics": [
+      "awesome-list",
+      "catalogue",
+      "earendil",
+      "pi-roam",
+      "pi-roam-plugin",
+      "pi-roam-plugins",
+      "plugin-directory"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-28T14:23:04Z",
+    "pushed_at": "2026-12-28T15:38:39Z",
+    "updated_at": "2026-12-28T14:51:17Z",
+    "size": 20031,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "iamyuen951102-dotfiles",
+  "name": "iamyuen951102-dotfiles",
+  "url": "https://github.com/iamyuen951102/dotfiles",
+  "source": "github-search",
+  "description": "Windows dev environment backup: pi agent, Nushell, Windows Terminal, themes",
+  "metadata": {
+    "github_url": "https://github.com/iamyuen951102/dotfiles",
+    "repo_full_name": "iamyuen951102/dotfiles",
+    "description": "Windows dev environment backup: pi agent, Nushell, Windows Terminal, themes",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-01T08:03:59Z",
+    "pushed_at": "2026-12-28T09:42:50Z",
+    "updated_at": "2026-12-28T15:15:08Z",
+    "size": 279,
+    "license": null,
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

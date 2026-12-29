@@ -1,0 +1,36 @@
+{
+  "id": "pi-oathbreaker",
+  "name": "pi-oathbreaker",
+  "url": "https://www.npmjs.com/package/pi-oathbreaker",
+  "source": "npm-search",
+  "description": "Oathbreaker AI provider for the Pi coding agent: abliterated GLM, DeepSeek, Kimi and Qwen models with 1M context, images and live prices.",
+  "metadata": {
+    "github_url": "https://github.com/Oathbreaker-AI/pi-oathbreaker",
+    "npm_name": "pi-oathbreaker",
+    "description": "Oathbreaker AI provider for the Pi coding agent: abliterated GLM, DeepSeek, Kimi and Qwen models with 1M context, images and live prices.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-provider",
+      "pi",
+      "oathbreaker",
+      "abliterated",
+      "uncensored",
+      "glm",
+      "deepseek",
+      "kimi",
+      "qwen",
+      "llm"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-26T10:45:53.126Z",
+    "npm_downloads_monthly": 355,
+    "npm_downloads_weekly": 355,
+    "npm_score_final": 17.772297,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

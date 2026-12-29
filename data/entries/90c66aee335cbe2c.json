@@ -1,0 +1,25 @@
+{
+  "id": "pi-computer",
+  "name": "pi-computer",
+  "url": "https://www.npmjs.com/package/pi-computer",
+  "source": "npm-search",
+  "description": "Read-only archive checks and supervised release reports for Pi",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "pi-computer",
+    "description": "Read-only archive checks and supervised release reports for Pi",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-23T09:33:06.264Z",
+    "npm_downloads_monthly": 574,
+    "npm_downloads_weekly": 574,
+    "npm_score_final": 17.604412,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "pi-confinement",
+  "name": "pi-confinement",
+  "url": "https://www.npmjs.com/package/pi-confinement",
+  "source": "npm-search",
+  "description": "Confinement status line, /confine command, and tool_call guard for Pi. Depends on pi-confinement-core.",
+  "metadata": {
+    "github_url": "https://github.com/VadimAib/pi-confinement",
+    "npm_name": "pi-confinement",
+    "description": "Confinement status line, /confine command, and tool_call guard for Pi. Depends on pi-confinement-core.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "confinement",
+      "sandbox",
+      "status"
+    ],
+    "version": "0.4.1",
+    "published_at": "2026-12-28T16:29:55.420Z",
+    "npm_downloads_monthly": 982,
+    "npm_downloads_weekly": 982,
+    "npm_score_final": 19.228048,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

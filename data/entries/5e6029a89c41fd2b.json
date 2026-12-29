@@ -1,0 +1,38 @@
+{
+  "id": "sanmu-skills",
+  "name": "sanmu-skills",
+  "url": "https://www.npmjs.com/package/sanmu-skills",
+  "source": "npm-search",
+  "description": "Search literature, convert papers to Markdown and check evidence with three skills, 24 MCP tools and a workbench for DeepSeek Harness, Claude Code, Codex and Pi.",
+  "metadata": {
+    "github_url": "https://github.com/luffysolution-svg/sanmu-skills",
+    "npm_name": "sanmu-skills",
+    "description": "Search literature, convert papers to Markdown and check evidence with three skills, 24 MCP tools and a workbench for DeepSeek Harness, Claude Code, Codex and Pi.",
+    "keywords": [
+      "pi-package",
+      "agent-skills",
+      "mcp",
+      "research",
+      "dsh",
+      "dsh-plugin",
+      "dsh-bundle",
+      "deepseek-harness",
+      "literature",
+      "literature-search",
+      "citation-graph",
+      "pdf-to-markdown",
+      "zotero",
+      "mcp-server"
+    ],
+    "version": "1.13.1",
+    "published_at": "2026-12-27T12:22:34.430Z",
+    "npm_downloads_monthly": 1252,
+    "npm_downloads_weekly": 1252,
+    "npm_score_final": 19.823706,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "vantuh-pi-roam-plugins",
+  "name": "vantuh-pi-roam-plugins",
+  "url": "https://github.com/vantuh/pi-roam-plugins",
+  "source": "github-search",
+  "description": "Plugins for Pi Roam: kanban, projects, dictation, web search, usage limits, Catppuccin theme and more",
+  "metadata": {
+    "github_url": "https://github.com/vantuh/pi-roam-plugins",
+    "repo_full_name": "vantuh/pi-roam-plugins",
+    "description": "Plugins for Pi Roam: kanban, projects, dictation, web search, usage limits, Catppuccin theme and more",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "pi-roam",
+      "pi-roam-plugin",
+      "pi-roam-plugins"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-23T23:23:46Z",
+    "pushed_at": "2026-12-28T18:53:47Z",
+    "updated_at": "2026-12-28T16:00:59Z",
+    "size": 1068,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "extension"
+}
