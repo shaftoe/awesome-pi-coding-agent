@@ -1,0 +1,33 @@
+{
+  "id": "qi-subagents",
+  "name": "qi-subagents",
+  "url": "https://www.npmjs.com/package/qi-subagents",
+  "source": "npm-search",
+  "description": "A qi/pi extension bringing Claude Code-like sub-agents and workflow orchestration to qi (parallel execution, live widget, fleet view, custom agent types, mid-run steering, dynamic workflows, cross-extension RPC). qi-compatible fork of tintinweb/pi-subagen",
+  "metadata": {
+    "github_url": "https://github.com/bramburn/qi-subagents",
+    "npm_name": "qi-subagents",
+    "description": "A qi/pi extension bringing Claude Code-like sub-agents and workflow orchestration to qi (parallel execution, live widget, fleet view, custom agent types, mid-run steering, dynamic workflows, cross-extension RPC). qi-compatible fork of tintinweb/pi-subagen",
+    "keywords": [
+      "qi-package",
+      "qi",
+      "qi-extension",
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "subagent",
+      "agent",
+      "autonomous"
+    ],
+    "version": "0.19.5",
+    "published_at": "2026-12-21T17:06:33.987Z",
+    "npm_downloads_monthly": 537,
+    "npm_downloads_weekly": 537,
+    "npm_score_final": 17.40593,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

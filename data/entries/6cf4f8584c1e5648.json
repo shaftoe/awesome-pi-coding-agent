@@ -1,0 +1,30 @@
+{
+  "id": "forktheseguys-pig",
+  "name": "forktheseguys-pig",
+  "url": "https://github.com/forktheseguys/pig",
+  "source": "github-search",
+  "description": "Mini Figma in Pi. Short for Pigma. You and your agent sketch screens on one canvas.",
+  "metadata": {
+    "github_url": "https://github.com/forktheseguys/pig",
+    "repo_full_name": "forktheseguys/pig",
+    "description": "Mini Figma in Pi. Short for Pigma. You and your agent sketch screens on one canvas.",
+    "stars": 11,
+    "forks": 1,
+    "open_issues": 0,
+    "topics": [
+      "agents",
+      "design-tool",
+      "pi",
+      "pi-roam-plugin"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-28T10:19:47Z",
+    "pushed_at": "2026-12-28T12:12:17Z",
+    "updated_at": "2026-12-29T02:40:34Z",
+    "size": 2577,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "misc"
+}

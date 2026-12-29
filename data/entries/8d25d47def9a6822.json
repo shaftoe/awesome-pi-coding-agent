@@ -1,0 +1,25 @@
+{
+  "id": "bash-harness",
+  "name": "bash-harness",
+  "url": "https://www.npmjs.com/package/bash-harness",
+  "source": "npm-search",
+  "description": "2 tools. Fewer turns. A Pi extension with bash for commands and file edits and media for viewing local images. Write Bash directly in Freeform mode.",
+  "metadata": {
+    "github_url": "https://github.com/kmasa/bash-harness",
+    "npm_name": "bash-harness",
+    "description": "2 tools. Fewer turns. A Pi extension with bash for commands and file edits and media for viewing local images. Write Bash directly in Freeform mode.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.5.4",
+    "published_at": "2026-12-28T17:44:56.187Z",
+    "npm_downloads_monthly": 1080,
+    "npm_downloads_weekly": 1080,
+    "npm_score_final": 19.37261,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

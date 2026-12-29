@@ -1,0 +1,27 @@
+{
+  "id": "@mrsmithz/dstack",
+  "name": "@mrsmithz/dstack",
+  "url": "https://www.npmjs.com/package/@mrsmithz/dstack",
+  "source": "npm-search",
+  "description": "Engineering workflows for Pi with optional model-routed delegation through Legacy Herdr.",
+  "metadata": {
+    "github_url": "https://github.com/Mrsmithz/dstack",
+    "npm_name": "@mrsmithz/dstack",
+    "description": "Engineering workflows for Pi with optional model-routed delegation through Legacy Herdr.",
+    "keywords": [
+      "pi-package",
+      "herdr"
+    ],
+    "version": "0.4.1",
+    "published_at": "2026-12-27T14:48:06.497Z",
+    "npm_downloads_monthly": 1253,
+    "npm_downloads_weekly": 1253,
+    "npm_score_final": 19.826159,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

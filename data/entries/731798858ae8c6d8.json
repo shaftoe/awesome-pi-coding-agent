@@ -1,0 +1,27 @@
+{
+  "id": "freehands",
+  "name": "freehands",
+  "url": "https://www.npmjs.com/package/freehands",
+  "source": "npm-search",
+  "description": "Freehand-inspired minimal mode for the Pi coding agent",
+  "metadata": {
+    "github_url": "https://github.com/kevinboss/freehands",
+    "npm_name": "freehands",
+    "description": "Freehand-inspired minimal mode for the Pi coding agent",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "freehand"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-28T11:55:48.696Z",
+    "npm_downloads_monthly": 551,
+    "npm_downloads_weekly": 551,
+    "npm_score_final": 17.431767,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

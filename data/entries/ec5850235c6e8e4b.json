@@ -1,0 +1,28 @@
+{
+  "id": "@andornaut/pi-subagents",
+  "name": "@andornaut/pi-subagents",
+  "url": "https://www.npmjs.com/package/@andornaut/pi-subagents",
+  "source": "npm-search",
+  "description": "Pi extension that runs subagents in-process, with trusted project resources and bounded execution. Fork of @gotgenes/pi-subagents.",
+  "metadata": {
+    "github_url": "https://github.com/andornaut/pi-subagents",
+    "npm_name": "@andornaut/pi-subagents",
+    "description": "Pi extension that runs subagents in-process, with trusted project resources and bounded execution. Fork of @gotgenes/pi-subagents.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "subagents",
+      "agents"
+    ],
+    "version": "28.0.0",
+    "published_at": "2026-12-28T11:32:35.120Z",
+    "npm_downloads_monthly": 483,
+    "npm_downloads_weekly": 483,
+    "npm_score_final": 17.349026,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

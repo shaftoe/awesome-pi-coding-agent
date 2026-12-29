@@ -1,0 +1,29 @@
+{
+  "id": "pi-fluence",
+  "name": "pi-fluence",
+  "url": "https://www.npmjs.com/package/pi-fluence",
+  "source": "npm-search",
+  "description": "Fluence Inference for Pi: log in with your API key and pick from the live model list.",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "pi-fluence",
+    "description": "Fluence Inference for Pi: log in with your API key and pick from the live model list.",
+    "keywords": [
+      "pi-package",
+      "fluence",
+      "llm",
+      "inference",
+      "openai-compatible"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-15T11:51:45.596Z",
+    "npm_downloads_monthly": 390,
+    "npm_downloads_weekly": 390,
+    "npm_score_final": 18.092897,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

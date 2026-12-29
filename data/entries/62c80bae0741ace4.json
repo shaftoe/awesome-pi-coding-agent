@@ -10,7 +10,7 @@
     "description": "Deterministic, token efficient, capability-gated and fully configurable glass-box AI Harness + Governance Layer + Open Benchmarking, Evaluation & Auditing Protocol that runs on your models, in your repo, with configurations you version and audit like source. For those, who care about reliability, security and transparency in agentic development. ",
     "stars": 7,
     "forks": 1,
-    "open_issues": 25,
+    "open_issues": 26,
     "topics": [
       "agentic-ai",
       "agentic-coding",
@@ -36,9 +36,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-08-23T17:26:55Z",
-    "pushed_at": "2026-12-27T16:40:29Z",
+    "pushed_at": "2026-12-28T16:04:06Z",
     "updated_at": "2026-12-27T14:13:29Z",
-    "size": 72327,
+    "size": 72490,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-coding-agent language:TypeScript"
   },

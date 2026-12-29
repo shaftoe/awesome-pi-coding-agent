@@ -10,16 +10,18 @@
     "description": "Automatic model cycling when the pi agent gets stuck on errors",
     "stars": 3,
     "forks": 0,
-    "open_issues": 1,
-    "topics": [],
+    "open_issues": 9,
+    "topics": [
+      "pi-package"
+    ],
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-06-02T14:13:55Z",
-    "pushed_at": "2026-09-07T19:58:21Z",
-    "updated_at": "2026-09-07T19:58:38Z",
-    "size": 52,
+    "pushed_at": "2026-12-29T04:07:52Z",
+    "updated_at": "2026-12-28T23:35:20Z",
+    "size": 552,
     "license": null,
-    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
   },
   "category": "extension"
 }

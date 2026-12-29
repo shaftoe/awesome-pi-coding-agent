@@ -1,0 +1,25 @@
+{
+  "id": "zhaochunqi-pi-rex-theme-sync",
+  "name": "zhaochunqi-pi-rex-theme-sync",
+  "url": "https://github.com/zhaochunqi/pi-rex-theme-sync",
+  "source": "github-search",
+  "description": "Pi extension: sync pi light/dark theme pair with the Rex terminal's appearance",
+  "metadata": {
+    "github_url": "https://github.com/zhaochunqi/pi-rex-theme-sync",
+    "repo_full_name": "zhaochunqi/pi-rex-theme-sync",
+    "description": "Pi extension: sync pi light/dark theme pair with the Rex terminal's appearance",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-28T08:01:41Z",
+    "pushed_at": "2026-12-28T08:57:17Z",
+    "updated_at": "2026-12-28T08:04:10Z",
+    "size": 10,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "extension"
+}
