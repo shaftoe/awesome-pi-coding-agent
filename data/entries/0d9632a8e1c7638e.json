@@ -1,0 +1,35 @@
+{
+  "id": "phone-cli",
+  "name": "phone-cli",
+  "url": "https://www.npmjs.com/package/phone-cli",
+  "source": "npm-search",
+  "description": "Unified zero-LLM-key CLI and MCP server for controlling real iPhones and Android devices locally or on Lusor Cloud.",
+  "metadata": {
+    "github_url": "https://github.com/lusor-ai/phone-cli",
+    "npm_name": "phone-cli",
+    "description": "Unified zero-LLM-key CLI and MCP server for controlling real iPhones and Android devices locally or on Lusor Cloud.",
+    "keywords": [
+      "pi-package",
+      "phone",
+      "phone-cli",
+      "ios",
+      "iphone",
+      "android",
+      "adb",
+      "mcp",
+      "cli",
+      "mobile-automation",
+      "ai-agents"
+    ],
+    "version": "0.7.1",
+    "published_at": "2026-12-29T18:06:29.947Z",
+    "npm_downloads_monthly": 64819,
+    "npm_downloads_weekly": 64819,
+    "npm_score_final": 33.639343,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -8,7 +8,7 @@
     "github_url": "https://github.com/earendil-works/explainer",
     "repo_full_name": "earendil-works/explainer",
     "description": "Markdown to book-style explainers and in-browser agent walkthroughs (a pi skill). 100% slop.",
-    "stars": 20,
+    "stars": 21,
     "forks": 5,
     "open_issues": 0,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-10-20T23:16:01Z",
     "pushed_at": "2026-10-21T21:12:29Z",
-    "updated_at": "2026-12-11T22:34:22Z",
+    "updated_at": "2026-12-29T09:11:22Z",
     "size": 2932,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

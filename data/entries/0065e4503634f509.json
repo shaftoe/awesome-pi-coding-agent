@@ -3,11 +3,11 @@
   "name": "proper-video",
   "url": "https://www.npmjs.com/package/proper-video",
   "source": "npm-search",
-  "description": "Ephemeral native video input for supported Gemini and CLIProxyAPI models in Pi",
+  "description": "Ask a video-capable model about a local video from any Pi session",
   "metadata": {
     "github_url": "https://github.com/sharaf-nassar/proper-pi-extensions",
     "npm_name": "proper-video",
-    "description": "Ephemeral native video input for supported Gemini and CLIProxyAPI models in Pi",
+    "description": "Ask a video-capable model about a local video from any Pi session",
     "keywords": [
       "pi-package",
       "pi",
@@ -16,8 +16,8 @@
       "video",
       "multimodal"
     ],
-    "version": "0.1.0",
-    "published_at": "2026-12-28T23:44:58.105Z",
+    "version": "0.2.0",
+    "published_at": "2026-12-29T07:15:36.298Z",
     "npm_downloads_monthly": 0,
     "npm_downloads_weekly": 0,
     "npm_score_final": 0,

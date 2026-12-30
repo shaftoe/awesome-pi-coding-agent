@@ -1,0 +1,26 @@
+{
+  "id": "conz-fde",
+  "name": "conz-fde",
+  "url": "https://www.npmjs.com/package/conz-fde",
+  "source": "npm-search",
+  "description": "Install and update Conz FDE skills for coding agents and review third-party skills with Skill Guard.",
+  "metadata": {
+    "github_url": "https://github.com/conzchung/conz-fde",
+    "npm_name": "conz-fde",
+    "description": "Install and update Conz FDE skills for coding agents and review third-party skills with Skill Guard.",
+    "keywords": [
+      "pi-package",
+      "skills"
+    ],
+    "version": "0.8.0",
+    "published_at": "2026-12-29T08:36:03.099Z",
+    "npm_downloads_monthly": 596,
+    "npm_downloads_weekly": 596,
+    "npm_score_final": 17.724356,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

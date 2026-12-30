@@ -1,0 +1,37 @@
+{
+  "id": "@ki-studio/pocket-agents",
+  "name": "@ki-studio/pocket-agents",
+  "url": "https://www.npmjs.com/package/@ki-studio/pocket-agents",
+  "source": "npm-search",
+  "description": "Self-hosted mobile command center for local CLI AI agents (Codex CLI, Claude Code, AGY CLI, OpenCode, Pi Agent)",
+  "metadata": {
+    "github_url": "https://github.com/willissong7/pocket-agents",
+    "npm_name": "@ki-studio/pocket-agents",
+    "description": "Self-hosted mobile command center for local CLI AI agents (Codex CLI, Claude Code, AGY CLI, OpenCode, Pi Agent)",
+    "keywords": [
+      "pocket-agent",
+      "pagt",
+      "ki-studio",
+      "ai-agent",
+      "cli",
+      "codex",
+      "claude-code",
+      "opencode",
+      "pi-agent",
+      "mobile",
+      "xterm",
+      "self-hosted"
+    ],
+    "version": "1.0.1",
+    "published_at": "2026-12-29T16:37:59.787Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": false,
+    "discovery_hint": "npm:keywords:pi-agent"
+  },
+  "category": "misc"
+}

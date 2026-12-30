@@ -1,0 +1,31 @@
+{
+  "id": "@giljae/pi-html-slides",
+  "name": "@giljae/pi-html-slides",
+  "url": "https://www.npmjs.com/package/@giljae/pi-html-slides",
+  "source": "npm-search",
+  "description": "Beautiful single-file HTML presentations for the Pi coding agent: 34 MIT templates (vendored from beautiful-html-templates) plus a live-presentation runtime and an easy template picker. Not affiliated with the template author.",
+  "metadata": {
+    "github_url": "https://github.com/giljae/pi-extensions",
+    "npm_name": "@giljae/pi-html-slides",
+    "description": "Beautiful single-file HTML presentations for the Pi coding agent: 34 MIT templates (vendored from beautiful-html-templates) plus a live-presentation runtime and an easy template picker. Not affiliated with the template author.",
+    "keywords": [
+      "pi-package",
+      "slides",
+      "presentation",
+      "html",
+      "deck",
+      "templates",
+      "keynote"
+    ],
+    "version": "0.0.1",
+    "published_at": "2026-12-17T10:49:24.625Z",
+    "npm_downloads_monthly": 478,
+    "npm_downloads_weekly": 478,
+    "npm_score_final": 17.665771,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

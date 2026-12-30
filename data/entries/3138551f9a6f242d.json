@@ -1,0 +1,30 @@
+{
+  "id": "smeidu-pi-roam-ux-reframe-themes",
+  "name": "smeidu-pi-roam-ux-reframe-themes",
+  "url": "https://github.com/smeidu/pi-roam-ux-reframe-themes",
+  "source": "github-search",
+  "description": "UX-reframe · UI Themes for Pi Roam — opinionated Elanor, E-ink, smeidu’s choice and Pineapple. Personal appearance, shared Pi.",
+  "metadata": {
+    "github_url": "https://github.com/smeidu/pi-roam-ux-reframe-themes",
+    "repo_full_name": "smeidu/pi-roam-ux-reframe-themes",
+    "description": "UX-reframe · UI Themes for Pi Roam — opinionated Elanor, E-ink, smeidu’s choice and Pineapple. Personal appearance, shared Pi.",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "pi-roam",
+      "pi-roam-plugin",
+      "pi-roam-ux-reframe",
+      "themes"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-29T15:30:05Z",
+    "pushed_at": "2026-12-30T00:29:00Z",
+    "updated_at": "2026-12-29T15:30:14Z",
+    "size": 2309,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

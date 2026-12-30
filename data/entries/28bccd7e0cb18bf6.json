@@ -1,0 +1,32 @@
+{
+  "id": "pi-promptconduit",
+  "name": "pi-promptconduit",
+  "url": "https://www.npmjs.com/package/pi-promptconduit",
+  "source": "npm-search",
+  "description": "One memory shared across Pi, Claude Code and Cursor: each Pi session starts with the decisions, facts and lessons you saved in any of them. Local, open source, with cost tracking.",
+  "metadata": {
+    "github_url": "https://github.com/promptconduit/cli",
+    "npm_name": "pi-promptconduit",
+    "description": "One memory shared across Pi, Claude Code and Cursor: each Pi session starts with the decisions, facts and lessons you saved in any of them. Local, open source, with cost tracking.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "memory",
+      "shared-memory",
+      "claude-code",
+      "cursor",
+      "mcp",
+      "cost"
+    ],
+    "version": "0.2.2",
+    "published_at": "2026-12-29T11:22:30.868Z",
+    "npm_downloads_monthly": 573,
+    "npm_downloads_weekly": 573,
+    "npm_score_final": 18.247849,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

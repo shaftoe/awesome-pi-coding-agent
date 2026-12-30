@@ -8,9 +8,9 @@
     "github_url": "https://github.com/pasevin/kurowire",
     "repo_full_name": "pasevin/kurowire",
     "description": "Break out of threads. An infinite grid for AI agents: a plugin for Pi Roam.",
-    "stars": 33,
-    "forks": 2,
-    "open_issues": 0,
+    "stars": 86,
+    "forks": 3,
+    "open_issues": 6,
     "topics": [
       "agent-orchestration",
       "ai-agents",
@@ -27,7 +27,7 @@
     "archived": false,
     "created_at": "2026-12-24T09:54:13Z",
     "pushed_at": "2026-12-29T01:12:37Z",
-    "updated_at": "2026-12-29T04:16:48Z",
+    "updated_at": "2026-12-30T02:13:16Z",
     "size": 181423,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

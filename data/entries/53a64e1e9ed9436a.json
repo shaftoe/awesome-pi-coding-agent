@@ -8,7 +8,7 @@
     "title": "Pi Durable | Earendil",
     "name": "Pi Durable | Earendil",
     "description": "Together with Pi 1.0, we are shipping an experimental new package called Pi Durable.",
-    "published_at": "2026-10-01T00:00:00",
+    "published_at": null,
     "source_site": "Earendil",
     "source_url": "https://earendil.com/posts/pi-durable/",
     "discovery_hint": "brave:pi-package"

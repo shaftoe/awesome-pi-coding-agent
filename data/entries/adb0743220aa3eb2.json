@@ -1,0 +1,33 @@
+{
+  "id": "@sarvamai/pi-provider",
+  "name": "@sarvamai/pi-provider",
+  "url": "https://www.npmjs.com/package/@sarvamai/pi-provider",
+  "source": "npm-search",
+  "description": "Sarvam AI model provider for Pi: Sarvam 105B and open-weight models served from India on Sarvam's Token Factory",
+  "metadata": {
+    "github_url": "https://github.com/sarvamai/pi-sarvam-provider",
+    "npm_name": "@sarvamai/pi-provider",
+    "description": "Sarvam AI model provider for Pi: Sarvam 105B and open-weight models served from India on Sarvam's Token Factory",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-provider",
+      "pi-extension",
+      "sarvam",
+      "sarvam-ai",
+      "provider",
+      "llm",
+      "india"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-22T11:15:32.612Z",
+    "npm_downloads_monthly": 396,
+    "npm_downloads_weekly": 396,
+    "npm_score_final": 17.749256,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

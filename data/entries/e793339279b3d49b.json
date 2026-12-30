@@ -1,0 +1,35 @@
+{
+  "id": "heinz-evil-inc-pi-roam-gallery-themes",
+  "name": "heinz-evil-inc-pi-roam-gallery-themes",
+  "url": "https://github.com/heinz-evil-inc/pi-roam-gallery-themes",
+  "source": "github-search",
+  "description": "Classic themes, museum art and your own images for Pi Roam. Import VS Code themes; new themes arrive without updating.",
+  "metadata": {
+    "github_url": "https://github.com/heinz-evil-inc/pi-roam-gallery-themes",
+    "repo_full_name": "heinz-evil-inc/pi-roam-gallery-themes",
+    "description": "Classic themes, museum art and your own images for Pi Roam. Import VS Code themes; new themes arrive without updating.",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "catppuccin",
+      "dracula",
+      "nord",
+      "pi-roam",
+      "pi-roam-plugin",
+      "theme",
+      "themes",
+      "vscode-theme",
+      "wallpaper"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-29T11:20:25Z",
+    "pushed_at": "2026-12-29T12:02:46Z",
+    "updated_at": "2026-12-29T18:03:49Z",
+    "size": 2110,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

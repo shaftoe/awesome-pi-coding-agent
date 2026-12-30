@@ -8,7 +8,7 @@
     "github_url": "https://github.com/seandavi/pi-freehand",
     "repo_full_name": "seandavi/pi-freehand",
     "description": "Freehand mode for pi: one bash tool, a minimal prompt, and a meter that rolls up usage from nested pi runs",
-    "stars": 72,
+    "stars": 73,
     "forks": 7,
     "open_issues": 2,
     "topics": [
@@ -22,7 +22,7 @@
     "archived": false,
     "created_at": "2026-12-05T16:57:48Z",
     "pushed_at": "2026-12-27T03:02:10Z",
-    "updated_at": "2026-12-28T00:07:14Z",
+    "updated_at": "2026-12-29T22:05:23Z",
     "size": 127,
     "license": "NOASSERTION",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
