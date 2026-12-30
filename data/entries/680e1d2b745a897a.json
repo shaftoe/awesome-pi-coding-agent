@@ -1,0 +1,29 @@
+{
+  "id": "@jsword/omp-split-editor-rex",
+  "name": "@jsword/omp-split-editor-rex",
+  "url": "https://www.npmjs.com/package/@jsword/omp-split-editor-rex",
+  "source": "npm-search",
+  "description": "Edit Pi prompts in a live Rex split.",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@jsword/omp-split-editor-rex",
+    "description": "Edit Pi prompts in a live Rex split.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "rex",
+      "editor"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-15T10:03:26.351Z",
+    "npm_downloads_monthly": 394,
+    "npm_downloads_weekly": 30,
+    "npm_score_final": 17.732363,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

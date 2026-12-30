@@ -1,0 +1,25 @@
+{
+  "id": "builtbyleo-pi-branches",
+  "name": "builtbyleo-pi-branches",
+  "url": "https://github.com/builtbyleo/pi-branches",
+  "source": "github-search",
+  "description": "A minimal alternative to tree view for pi agent",
+  "metadata": {
+    "github_url": "https://github.com/builtbyleo/pi-branches",
+    "repo_full_name": "builtbyleo/pi-branches",
+    "description": "A minimal alternative to tree view for pi agent",
+    "stars": 6,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-24T15:39:27Z",
+    "pushed_at": "2026-12-25T03:14:48Z",
+    "updated_at": "2026-12-29T13:04:44Z",
+    "size": 274,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "w3cj-pi-roam-themes",
+  "name": "w3cj-pi-roam-themes",
+  "url": "https://github.com/w3cj/pi-roam-themes",
+  "source": "github-search",
+  "description": "VS Code Color Themes for Pi Roam",
+  "metadata": {
+    "github_url": "https://github.com/w3cj/pi-roam-themes",
+    "repo_full_name": "w3cj/pi-roam-themes",
+    "description": "VS Code Color Themes for Pi Roam",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "color-scheme",
+      "color-schemes",
+      "color-theme",
+      "color-themes",
+      "dark-theme",
+      "dark-themes",
+      "pi-roam",
+      "pi-roam-plugin",
+      "pi-roam-plugins"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-29T23:35:18Z",
+    "pushed_at": "2026-12-30T00:09:40Z",
+    "updated_at": "2026-12-29T23:52:59Z",
+    "size": 11813,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

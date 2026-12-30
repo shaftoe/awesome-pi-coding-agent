@@ -1,0 +1,25 @@
+{
+  "id": "@criogaid/pi-openai-ws",
+  "name": "@criogaid/pi-openai-ws",
+  "url": "https://www.npmjs.com/package/@criogaid/pi-openai-ws",
+  "source": "npm-search",
+  "description": "Incremental WebSocket transport for OpenAI Responses gateways in Pi",
+  "metadata": {
+    "github_url": "https://github.com/Criogaid/pi-extensions",
+    "npm_name": "@criogaid/pi-openai-ws",
+    "description": "Incremental WebSocket transport for OpenAI Responses gateways in Pi",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-12-22T04:44:08.773Z",
+    "npm_downloads_monthly": 579,
+    "npm_downloads_weekly": 579,
+    "npm_score_final": 18.373566,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "@epicy/mode",
+  "name": "@epicy/mode",
+  "url": "https://www.npmjs.com/package/@epicy/mode",
+  "source": "npm-search",
+  "description": "Operational profile switching (/mode) for Pi: tools, prompt context, model, personas and guard profiles",
+  "metadata": {
+    "github_url": "https://github.com/cotrin8672/epicy",
+    "npm_name": "@epicy/mode",
+    "description": "Operational profile switching (/mode) for Pi: tools, prompt context, model, personas and guard profiles",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-22T14:05:23.093Z",
+    "npm_downloads_monthly": 550,
+    "npm_downloads_weekly": 550,
+    "npm_score_final": 17.976894,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

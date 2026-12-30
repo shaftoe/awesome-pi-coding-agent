@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "A pi extension adding a `suggest_next_steps` tool: when the agent finishes a turn it offers one-click next messages, sent with Alt+1…9 in the terminal and shown as chips in hosts such as ThinkRail, the agentic IDE built on pi.",
   "metadata": {
-    "github_url": "https://github.com/JetBrains/thinkrail",
+    "github_url": "https://github.com/thinkrail/thinkrail",
     "npm_name": "@thinkrail/pi-next-steps",
     "description": "A pi extension adding a `suggest_next_steps` tool: when the agent finishes a turn it offers one-click next messages, sent with Alt+1…9 in the terminal and shown as chips in hosts such as ThinkRail, the agentic IDE built on pi.",
     "keywords": [
@@ -17,15 +17,15 @@
       "next-steps",
       "quick-replies"
     ],
-    "version": "0.1.1",
-    "published_at": "2026-11-26T11:19:03.899Z",
-    "npm_downloads_monthly": 496,
-    "npm_downloads_weekly": 78,
-    "npm_score_final": 17.432598,
+    "version": "0.1.2",
+    "published_at": "2026-12-29T17:36:01.449Z",
+    "npm_downloads_monthly": 276,
+    "npm_downloads_weekly": 59,
+    "npm_score_final": 20.08713,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "discovery_hint": "npm:keywords:pi-package"
+    "discovery_hint": "npm:keywords:pi-coding-agent"
   },
   "category": "extension"
 }
