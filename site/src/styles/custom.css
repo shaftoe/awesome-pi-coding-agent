@@ -46,6 +46,10 @@ category-search {
 	flex-wrap: wrap;
 }
 
+.category-pages:empty {
+	display: none;
+}
+
 .category-pages button {
 	color: var(--sl-color-text-accent);
 	cursor: pointer;

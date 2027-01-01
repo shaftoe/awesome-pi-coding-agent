@@ -60,7 +60,8 @@ const { page, meta } = Astro.props;
 
 <script>
 	import type { CategoryCard } from "../../lib/category-cards";
-	import { createCategoryFilter, PAGE_SIZE } from "../../lib/category-filter";
+	import { createCategoryFilter } from "../../lib/category-filter";
+	import { paginateResults } from "../../lib/pagination";
 
 	// Build elements with text nodes so package descriptions never become HTML.
 	function element<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text = '') {
@@ -98,27 +99,6 @@ const { page, meta } = Astro.props;
 			let index: Promise<ReturnType<typeof createCategoryFilter>> | undefined;
 			let timer: number;
 
-			const show = (matches: CategoryCard[], page: number) => {
-				const start = page * PAGE_SIZE;
-				grid.replaceChildren(...matches.slice(start, start + PAGE_SIZE).map(renderCard));
-				nav.replaceChildren();
-				if (matches.length <= PAGE_SIZE) return;
-
-				const button = (label: string, target: number) => {
-					const control = element('button', '', label);
-					control.type = 'button';
-					control.onclick = () => {
-						show(matches, target);
-						input.focus();
-						input.scrollIntoView({ block: 'center' });
-					};
-					return control;
-				};
-				if (page > 0) nav.append(button('← Previous', page - 1));
-				nav.append(`Page ${page + 1} of ${Math.ceil(matches.length / PAGE_SIZE)}`);
-				if (start + PAGE_SIZE < matches.length) nav.append(button('Next →', page + 1));
-			};
-
 			const filter = async () => {
 				const query = input.value.trim();
 				const url = new URL(location.href);
@@ -145,7 +125,7 @@ const { page, meta } = Astro.props;
 					if (query !== input.value.trim()) return;
 					const matches = search(query);
 					count.textContent = `${matches.length} of ${this.dataset.total}`;
-					show(matches, 0);
+					paginateResults(matches, nav, input, (page) => grid.replaceChildren(...page.map(renderCard)));
 				} catch {
 					if (query === input.value.trim()) count.textContent = 'Search could not load. Please try again.';
 				}
