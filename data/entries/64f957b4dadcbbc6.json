@@ -1,0 +1,29 @@
+{
+  "id": "CesarLanderos-pi-model-scores",
+  "name": "CesarLanderos-pi-model-scores",
+  "url": "https://github.com/CesarLanderos/pi-model-scores",
+  "source": "github-search",
+  "description": "pi extension: search and rank your models by Artificial Analysis and Arena scores",
+  "metadata": {
+    "github_url": "https://github.com/CesarLanderos/pi-model-scores",
+    "repo_full_name": "CesarLanderos/pi-model-scores",
+    "description": "pi extension: search and rank your models by Artificial Analysis and Arena scores",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "pi",
+      "pi-extension",
+      "pi-package"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-24T04:59:44Z",
+    "pushed_at": "2026-12-24T21:05:07Z",
+    "updated_at": "2026-12-30T04:22:49Z",
+    "size": 245,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

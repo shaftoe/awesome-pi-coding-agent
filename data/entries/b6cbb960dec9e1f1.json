@@ -9,7 +9,7 @@
     "repo_full_name": "vercel-labs/durable-harness",
     "description": "Durable coding-agent harnesses (Claude Code, Codex, OpenCode, Pi, fx) on a Workflow SDK World",
     "stars": 373,
-    "forks": 31,
+    "forks": 32,
     "open_issues": 34,
     "topics": [
       "agents",

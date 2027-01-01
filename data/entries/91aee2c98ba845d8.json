@@ -1,0 +1,27 @@
+{
+  "id": "pi-dave",
+  "name": "pi-dave",
+  "url": "https://www.npmjs.com/package/pi-dave",
+  "source": "npm-search",
+  "description": "Persistent task boards, verification checks and configurable tool approvals with DAVE Core and Guard for Pi.",
+  "metadata": {
+    "github_url": "https://github.com/thesawdawg/agent-dave",
+    "npm_name": "pi-dave",
+    "description": "Persistent task boards, verification checks and configurable tool approvals with DAVE Core and Guard for Pi.",
+    "keywords": [
+      "pi-package",
+      "tasks",
+      "verification"
+    ],
+    "version": "0.2.0-alpha.9",
+    "published_at": "2026-12-30T21:06:32.110Z",
+    "npm_downloads_monthly": 992,
+    "npm_downloads_weekly": 326,
+    "npm_score_final": 20.231699,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

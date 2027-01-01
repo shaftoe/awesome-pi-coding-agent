@@ -10,7 +10,7 @@
     "description": "Token and cost reports for 17 AI coding agents (Claude Code, Codex, Gemini CLI, OpenCode, Copilot, pi and more), read from local session logs across all your machines",
     "stars": 39,
     "forks": 6,
-    "open_issues": 12,
+    "open_issues": 13,
     "topics": [
       "ai",
       "ai-coding",
@@ -36,9 +36,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-02-16T21:24:13Z",
-    "pushed_at": "2026-12-23T18:03:17Z",
+    "pushed_at": "2026-12-30T18:05:24Z",
     "updated_at": "2026-12-18T05:04:46Z",
-    "size": 17224,
+    "size": 17230,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

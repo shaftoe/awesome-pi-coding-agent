@@ -1,0 +1,31 @@
+{
+  "id": "@adamhl8/pi-session-learnings",
+  "name": "@adamhl8/pi-session-learnings",
+  "url": "https://www.npmjs.com/package/@adamhl8/pi-session-learnings",
+  "source": "npm-search",
+  "description": "Suggests rules for your AGENTS.md and skills from what you told Pi in a session, and you pick which ones to save",
+  "metadata": {
+    "github_url": "https://github.com/adamhl8/pi-extensions",
+    "npm_name": "@adamhl8/pi-session-learnings",
+    "description": "Suggests rules for your AGENTS.md and skills from what you told Pi in a session, and you pick which ones to save",
+    "keywords": [
+      "agents-md",
+      "memory",
+      "pi",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "skills"
+    ],
+    "version": "0.1.0",
+    "published_at": "2027-01-01T01:52:17.189Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

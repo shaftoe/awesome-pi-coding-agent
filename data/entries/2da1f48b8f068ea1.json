@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Pi mode for persistent agent goals, token budgets, and goal history.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-goal",
     "description": "Pi mode for persistent agent goals, token budgets, and goal history.",
     "keywords": [
@@ -20,11 +20,11 @@
       "po",
       "token-budget"
     ],
-    "version": "0.0.0-alpha.328",
-    "published_at": "2026-12-26T09:28:37.775Z",
-    "npm_downloads_monthly": 32972,
-    "npm_downloads_weekly": 11715,
-    "npm_score_final": 30.08928,
+    "version": "0.0.0-alpha.363",
+    "published_at": "2026-12-30T12:37:31.892Z",
+    "npm_downloads_monthly": 33176,
+    "npm_downloads_weekly": 12355,
+    "npm_score_final": 31.66087,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

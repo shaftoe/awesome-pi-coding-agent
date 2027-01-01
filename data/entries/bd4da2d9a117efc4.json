@@ -8,7 +8,7 @@
     "github_url": "https://github.com/minghinmatthewlam/pi-gui",
     "repo_full_name": "minghinmatthewlam/pi-gui",
     "description": "Electron GUI app for the pi coding agent runtime",
-    "stars": 1569,
+    "stars": 1571,
     "forks": 252,
     "open_issues": 56,
     "topics": [],
@@ -16,7 +16,7 @@
     "archived": false,
     "created_at": "2026-03-20T18:46:02Z",
     "pushed_at": "2026-11-02T16:26:34Z",
-    "updated_at": "2026-12-29T06:12:41Z",
+    "updated_at": "2026-12-30T23:11:13Z",
     "size": 20247,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

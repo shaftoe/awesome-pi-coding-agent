@@ -1,0 +1,30 @@
+{
+  "id": "skyler-developer-pibrowser",
+  "name": "skyler-developer-pibrowser",
+  "url": "https://github.com/skyler-developer/pibrowser",
+  "source": "github-search",
+  "description": "PI Browser is an open-source, AI-native browser built on the Pi agent SDK, with support for Pi extensions and skills. Describe a goal and the agent can work across websites using your existing sign-ins. In our evaluations, PI Browser outperformed other AI browsers on several tasks.",
+  "metadata": {
+    "github_url": "https://github.com/skyler-developer/pibrowser",
+    "repo_full_name": "skyler-developer/pibrowser",
+    "description": "PI Browser is an open-source, AI-native browser built on the Pi agent SDK, with support for Pi extensions and skills. Describe a goal and the agent can work across websites using your existing sign-ins. In our evaluations, PI Browser outperformed other AI browsers on several tasks.",
+    "stars": 8,
+    "forks": 2,
+    "open_issues": 0,
+    "topics": [
+      "ai-agents",
+      "ai-browser",
+      "browser-automation",
+      "pi"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-11-28T17:47:45Z",
+    "pushed_at": "2027-01-01T01:31:02Z",
+    "updated_at": "2026-12-31T13:48:38Z",
+    "size": 22691,
+    "license": "Apache-2.0",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "extension"
+}

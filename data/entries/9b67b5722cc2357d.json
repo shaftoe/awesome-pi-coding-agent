@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Session metrics, findings, and sink status for headless agent observability.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-log",
     "description": "Session metrics, findings, and sink status for headless agent observability.",
     "keywords": [
@@ -21,11 +21,11 @@
       "po",
       "telemetry"
     ],
-    "version": "0.0.0-alpha.328",
-    "published_at": "2026-12-26T09:30:44.846Z",
-    "npm_downloads_monthly": 32832,
-    "npm_downloads_weekly": 12626,
-    "npm_score_final": 29.897186,
+    "version": "0.0.0-alpha.363",
+    "published_at": "2026-12-30T12:38:34.459Z",
+    "npm_downloads_monthly": 33013,
+    "npm_downloads_weekly": 13196,
+    "npm_score_final": 31.152092,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

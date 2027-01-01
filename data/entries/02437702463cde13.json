@@ -1,0 +1,33 @@
+{
+  "id": "@eggmasonvalue/pi-bitter-memory",
+  "name": "@eggmasonvalue/pi-bitter-memory",
+  "url": "https://www.npmjs.com/package/@eggmasonvalue/pi-bitter-memory",
+  "source": "npm-search",
+  "description": "Bitter-lesson-pilled agent memory for Pi: defer compression until query time via compaction transcript pointers and codemode-deferred JSONL foraging.",
+  "metadata": {
+    "github_url": "https://github.com/eggmasonvalue/pi-bitter-memory",
+    "npm_name": "@eggmasonvalue/pi-bitter-memory",
+    "description": "Bitter-lesson-pilled agent memory for Pi: defer compression until query time via compaction transcript pointers and codemode-deferred JSONL foraging.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "memory",
+      "bitter-lesson",
+      "agent-memory",
+      "transcripts",
+      "jsonl",
+      "codemode",
+      "search"
+    ],
+    "version": "0.1.2",
+    "published_at": "2026-12-30T22:05:25.194Z",
+    "npm_downloads_monthly": 487,
+    "npm_downloads_weekly": 487,
+    "npm_score_final": 18.096893,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "@nat-e/pi-secrets",
+  "name": "@nat-e/pi-secrets",
+  "url": "https://www.npmjs.com/package/@nat-e/pi-secrets",
+  "source": "npm-search",
+  "description": "Pi tools and skill to ask for, load, use and show secrets without pasting them in chat. Works with any CLI vault (1Password, Bitwarden, Vault, AWS, sops, .env) or masked input.",
+  "metadata": {
+    "github_url": "https://github.com/nat-e/pi-extensions",
+    "npm_name": "@nat-e/pi-secrets",
+    "description": "Pi tools and skill to ask for, load, use and show secrets without pasting them in chat. Works with any CLI vault (1Password, Bitwarden, Vault, AWS, sops, .env) or masked input.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "secrets",
+      "credentials",
+      "vault",
+      "1password",
+      "bitwarden",
+      "sops",
+      "age",
+      "dotenv",
+      "env",
+      "redaction"
+    ],
+    "version": "0.2.1",
+    "published_at": "2026-12-23T10:06:18.521Z",
+    "npm_downloads_monthly": 735,
+    "npm_downloads_weekly": 302,
+    "npm_score_final": 18.78158,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

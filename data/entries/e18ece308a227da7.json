@@ -10,7 +10,7 @@
     "description": "Agentic Coding Tools built for Pi & Herdr",
     "stars": 113,
     "forks": 18,
-    "open_issues": 3,
+    "open_issues": 5,
     "topics": [
       "herdr",
       "herdr-mod",
@@ -24,9 +24,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-09-20T23:05:29Z",
-    "pushed_at": "2026-12-29T02:59:05Z",
+    "pushed_at": "2026-12-31T04:16:28Z",
     "updated_at": "2026-12-28T01:51:39Z",
-    "size": 8182,
+    "size": 8287,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

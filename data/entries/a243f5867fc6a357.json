@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Host-neutral network election core and deterministic safety simulator.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-mesh",
     "description": "Host-neutral network election core and deterministic safety simulator.",
     "keywords": [
@@ -17,11 +17,11 @@
       "po",
       "typescript"
     ],
-    "version": "0.0.2-alpha.274",
-    "published_at": "2026-12-26T09:29:15.448Z",
-    "npm_downloads_monthly": 84423,
-    "npm_downloads_weekly": 44572,
-    "npm_score_final": 35.71772,
+    "version": "0.0.2-alpha.309",
+    "published_at": "2026-12-30T12:41:16.165Z",
+    "npm_downloads_monthly": 93921,
+    "npm_downloads_weekly": 46908,
+    "npm_score_final": 34.64298,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

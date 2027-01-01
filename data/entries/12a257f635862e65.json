@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "3D Studio template for the Po web client.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-template-3d",
     "description": "3D Studio template for the Po web client.",
     "keywords": [
@@ -17,11 +17,11 @@
       "template",
       "web"
     ],
-    "version": "0.0.0-alpha.327",
-    "published_at": "2026-12-26T09:29:53.186Z",
-    "npm_downloads_monthly": 16208,
-    "npm_downloads_weekly": 10695,
-    "npm_score_final": 29.006407,
+    "version": "0.0.0-alpha.362",
+    "published_at": "2026-12-30T12:42:52.075Z",
+    "npm_downloads_monthly": 18569,
+    "npm_downloads_weekly": 11226,
+    "npm_score_final": 28.763256,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

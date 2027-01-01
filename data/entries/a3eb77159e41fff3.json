@@ -1,0 +1,33 @@
+{
+  "id": "pi-inline-image-display",
+  "name": "pi-inline-image-display",
+  "url": "https://www.npmjs.com/package/pi-inline-image-display",
+  "source": "npm-search",
+  "description": "Show standalone Markdown image lines pointing at local files as inline images in pi's terminal UI (Kitty graphics protocol).",
+  "metadata": {
+    "github_url": "https://github.com/Tyan66666/pi-inline-image-display",
+    "npm_name": "pi-inline-image-display",
+    "description": "Show standalone Markdown image lines pointing at local files as inline images in pi's terminal UI (Kitty graphics protocol).",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "pi",
+      "terminal",
+      "markdown",
+      "image",
+      "kitty",
+      "ghostty"
+    ],
+    "version": "0.1.0",
+    "published_at": "2026-12-30T10:14:44.195Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

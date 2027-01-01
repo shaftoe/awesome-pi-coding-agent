@@ -1,0 +1,29 @@
+{
+  "id": "pi-spannercg",
+  "name": "pi-spannercg",
+  "url": "https://www.npmjs.com/package/pi-spannercg",
+  "source": "npm-search",
+  "description": "SpannerCG shared code graph integration, MCP bridge, and skills for Pi coding agent (both upstream and Earendil Pi).",
+  "metadata": {
+    "github_url": "https://github.com/j842/pi-spannercg",
+    "npm_name": "pi-spannercg",
+    "description": "SpannerCG shared code graph integration, MCP bridge, and skills for Pi coding agent (both upstream and Earendil Pi).",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "spannercg",
+      "code-graph",
+      "mcp"
+    ],
+    "version": "0.1.1",
+    "published_at": "2026-12-23T09:11:18.845Z",
+    "npm_downloads_monthly": 524,
+    "npm_downloads_weekly": 524,
+    "npm_score_final": 17.94748,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

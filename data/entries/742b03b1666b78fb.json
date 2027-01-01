@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Persona and environment profile switching for Po sessions.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-profile",
     "description": "Persona and environment profile switching for Po sessions.",
     "keywords": [
@@ -20,11 +20,11 @@
       "profile-switching",
       "system-prompt"
     ],
-    "version": "0.0.0-alpha.328",
-    "published_at": "2026-12-26T09:30:53.522Z",
-    "npm_downloads_monthly": 41370,
-    "npm_downloads_weekly": 15690,
-    "npm_score_final": 30.609158,
+    "version": "0.0.0-alpha.363",
+    "published_at": "2026-12-30T12:39:07.757Z",
+    "npm_downloads_monthly": 42011,
+    "npm_downloads_weekly": 16567,
+    "npm_score_final": 31.92521,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

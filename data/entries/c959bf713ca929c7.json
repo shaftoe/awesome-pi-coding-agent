@@ -1,0 +1,27 @@
+{
+  "id": "@compn3rd/pi-web-voice",
+  "name": "@compn3rd/pi-web-voice",
+  "url": "https://www.npmjs.com/package/@compn3rd/pi-web-voice",
+  "source": "npm-search",
+  "description": "Editable Codex dictation for existing Pi Web chats",
+  "metadata": {
+    "github_url": "https://github.com/CompN3rd/pi-web-voice",
+    "npm_name": "@compn3rd/pi-web-voice",
+    "description": "Editable Codex dictation for existing Pi Web chats",
+    "keywords": [
+      "pi-package",
+      "pi-web.dev-plugin",
+      "pi-web-plugin"
+    ],
+    "version": "1.0.2",
+    "published_at": "2026-12-23T12:45:00.158Z",
+    "npm_downloads_monthly": 657,
+    "npm_downloads_weekly": 284,
+    "npm_score_final": 18.892344,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

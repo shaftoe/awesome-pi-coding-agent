@@ -10,7 +10,7 @@
     "description": "A collection of independently switchable themes and layouts for Pi Roam on desktop and mobile.",
     "stars": 0,
     "forks": 0,
-    "open_issues": 4,
+    "open_issues": 1,
     "topics": [
       "dark-mode",
       "pi-roam",
@@ -21,9 +21,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-12-24T18:40:46Z",
-    "pushed_at": "2026-12-27T20:56:32Z",
+    "pushed_at": "2026-12-31T11:16:08Z",
     "updated_at": "2026-12-27T21:56:34Z",
-    "size": 1405,
+    "size": 1337,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-theme language:TypeScript"
   },

@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Typed configuration loading, validation, and host services for composing Po sessions.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-config",
     "description": "Typed configuration loading, validation, and host services for composing Po sessions.",
     "keywords": [
@@ -21,11 +21,11 @@
       "typescript",
       "yaml"
     ],
-    "version": "0.0.0-alpha.328",
-    "published_at": "2026-12-26T09:31:29.090Z",
-    "npm_downloads_monthly": 83100,
-    "npm_downloads_weekly": 28768,
-    "npm_score_final": 34.007645,
+    "version": "0.0.0-alpha.363",
+    "published_at": "2026-12-30T12:39:41.374Z",
+    "npm_downloads_monthly": 83897,
+    "npm_downloads_weekly": 30412,
+    "npm_score_final": 33.505814,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

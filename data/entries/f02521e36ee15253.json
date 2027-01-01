@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Snapshot-bound hashline edit tool for Pi and Po.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-edit",
     "description": "Snapshot-bound hashline edit tool for Pi and Po.",
     "keywords": [
@@ -18,11 +18,11 @@
       "pi-package",
       "po"
     ],
-    "version": "0.0.0-alpha.328",
-    "published_at": "2026-12-26T09:29:03.396Z",
-    "npm_downloads_monthly": 33425,
-    "npm_downloads_weekly": 12282,
-    "npm_score_final": 30.524334,
+    "version": "0.0.0-alpha.363",
+    "published_at": "2026-12-30T12:41:05.150Z",
+    "npm_downloads_monthly": 33664,
+    "npm_downloads_weekly": 12922,
+    "npm_score_final": 32.024273,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

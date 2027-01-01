@@ -10,7 +10,7 @@
     "description": "Pi extension that privately reviews structured questions before asking you, with clickable one-line preview scrolling.",
     "stars": 4,
     "forks": 0,
-    "open_issues": 2,
+    "open_issues": 0,
     "topics": [
       "ask-user",
       "mit",
@@ -24,9 +24,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-11-30T02:48:35Z",
-    "pushed_at": "2026-12-28T15:15:41Z",
+    "pushed_at": "2026-12-30T06:44:20Z",
     "updated_at": "2026-12-23T02:36:46Z",
-    "size": 2730,
+    "size": 2960,
     "license": "AGPL-3.0",
     "discovery_hint": "github-repo:pi-package language:TypeScript"
   },

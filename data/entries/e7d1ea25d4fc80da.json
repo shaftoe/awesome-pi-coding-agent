@@ -8,7 +8,7 @@
     "github_url": "https://github.com/youpele52/bigbud",
     "repo_full_name": "youpele52/bigbud",
     "description": "An open-source AI workspace for knowledge workers. Bring your own AI subscriptions and use the providers, harnesses, and models you choose to research, write, code, manage files, automate tasks, and control your computer and browser—all in one app. Built to respect and adapt to your workflow.",
-    "stars": 51,
+    "stars": 53,
     "forks": 2,
     "open_issues": 0,
     "topics": [
@@ -35,9 +35,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-04-21T14:50:37Z",
-    "pushed_at": "2026-12-28T14:06:59Z",
-    "updated_at": "2026-12-27T05:31:08Z",
-    "size": 170869,
+    "pushed_at": "2026-12-31T11:51:13Z",
+    "updated_at": "2026-12-31T19:26:12Z",
+    "size": 178678,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

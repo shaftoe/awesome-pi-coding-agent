@@ -9,7 +9,7 @@
     "repo_full_name": "HazAT/pi-interactive-subagents",
     "description": "Interactive subagents for pi — spawn, orchestrate, and manage sub-agent sessions in cmux terminals",
     "stars": 743,
-    "forks": 201,
+    "forks": 204,
     "open_issues": 21,
     "topics": [],
     "language": "TypeScript",

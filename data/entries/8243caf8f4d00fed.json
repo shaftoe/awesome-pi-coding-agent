@@ -1,0 +1,36 @@
+{
+  "id": "misakanet",
+  "name": "misakanet",
+  "url": "https://www.npmjs.com/package/misakanet",
+  "source": "npm-search",
+  "description": "MisakaNet failure-memory skill — evidence-rated failure lessons for AI agents. DSH bundle: registers the MCP tools as mcp__misakanet__* (misakanet_search/get_lesson/…), served by the public Streamable HTTP endpoint https://misakanet.org/mcp — live tools f",
+  "metadata": {
+    "github_url": "https://github.com/Ikalus1988/MisakaNet",
+    "npm_name": "misakanet",
+    "description": "MisakaNet failure-memory skill — evidence-rated failure lessons for AI agents. DSH bundle: registers the MCP tools as mcp__misakanet__* (misakanet_search/get_lesson/…), served by the public Streamable HTTP endpoint https://misakanet.org/mcp — live tools f",
+    "keywords": [
+      "misakanet",
+      "dsh",
+      "dsh-plugin",
+      "dsh-plugins",
+      "deepseek-harness",
+      "deepseek-harness-plugin",
+      "cordis",
+      "failure-memory",
+      "mcp",
+      "skill",
+      "lessons",
+      "pi-package"
+    ],
+    "version": "3.72.2",
+    "published_at": "2027-01-01T00:54:15.384Z",
+    "npm_downloads_monthly": 22188,
+    "npm_downloads_weekly": 16067,
+    "npm_score_final": 29.603931,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

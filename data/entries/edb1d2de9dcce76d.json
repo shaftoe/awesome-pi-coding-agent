@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Opinionated, composable agent harness for scoped tools, skills, MCP servers, and developer workflows.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-cli",
     "description": "Opinionated, composable agent harness for scoped tools, skills, MCP servers, and developer workflows.",
     "keywords": [
@@ -18,11 +18,11 @@
       "pi-package",
       "po"
     ],
-    "version": "0.0.0-alpha.329",
-    "published_at": "2026-12-26T09:30:26.401Z",
-    "npm_downloads_monthly": 6869,
-    "npm_downloads_weekly": 6869,
-    "npm_score_final": 26.376253,
+    "version": "0.0.0-alpha.364",
+    "published_at": "2026-12-30T12:48:01.337Z",
+    "npm_downloads_monthly": 9402,
+    "npm_downloads_weekly": 9402,
+    "npm_score_final": 26.874325,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
