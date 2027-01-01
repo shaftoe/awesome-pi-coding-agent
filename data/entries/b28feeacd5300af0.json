@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Supervised shell execution, background process control, and run logs for Pi coding agents.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-runner",
     "description": "Supervised shell execution, background process control, and run logs for Pi coding agents.",
     "keywords": [
@@ -20,11 +20,11 @@
       "process-supervision",
       "shell"
     ],
-    "version": "0.0.0-alpha.327",
-    "published_at": "2026-12-26T09:28:56.011Z",
-    "npm_downloads_monthly": 36223,
-    "npm_downloads_weekly": 13579,
-    "npm_score_final": 30.380648,
+    "version": "0.0.0-alpha.362",
+    "published_at": "2026-12-30T12:42:25.496Z",
+    "npm_downloads_monthly": 36708,
+    "npm_downloads_weekly": 13796,
+    "npm_score_final": 31.990503,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

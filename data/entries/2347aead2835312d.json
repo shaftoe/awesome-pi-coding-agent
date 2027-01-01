@@ -10,7 +10,7 @@
     "description": "Make a pi agent work on one goal indefinitely: work, checkpoint to disk, sleep, wake with an empty context, continue.",
     "stars": 2,
     "forks": 1,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [
       "agent",
       "ai-agent",

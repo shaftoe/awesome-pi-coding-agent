@@ -8,7 +8,7 @@
     "github_url": "https://github.com/doughzee/autoclinephilia",
     "repo_full_name": "doughzee/autoclinephilia",
     "description": "Trans-coded skin for the pi coding agent: boy / girl / beast modes, pastel theme, pixel-art header",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "open_issues": 0,
     "topics": [
@@ -19,10 +19,10 @@
     "archived": false,
     "created_at": "2026-12-30T01:58:03Z",
     "pushed_at": "2026-12-30T01:58:16Z",
-    "updated_at": "2026-12-30T01:58:15Z",
+    "updated_at": "2026-12-30T23:18:10Z",
     "size": 62,
     "license": "MIT",
-    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
   },
   "category": "extension"
 }

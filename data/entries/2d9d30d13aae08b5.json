@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Persistent, dependency-aware task graphs and subagent delegation for Pi coding sessions.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-task",
     "description": "Persistent, dependency-aware task graphs and subagent delegation for Pi coding sessions.",
     "keywords": [
@@ -20,11 +20,11 @@
       "task-graph",
       "task-management"
     ],
-    "version": "0.0.0-alpha.328",
-    "published_at": "2026-12-26T09:29:52.170Z",
-    "npm_downloads_monthly": 33813,
-    "npm_downloads_weekly": 12496,
-    "npm_score_final": 30.270649,
+    "version": "0.0.0-alpha.363",
+    "published_at": "2026-12-30T12:43:46.682Z",
+    "npm_downloads_monthly": 33764,
+    "npm_downloads_weekly": 12838,
+    "npm_score_final": 31.603184,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

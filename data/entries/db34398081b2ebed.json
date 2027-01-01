@@ -1,0 +1,41 @@
+{
+  "id": "pi-hedwigai",
+  "name": "pi-hedwigai",
+  "url": "https://www.npmjs.com/package/pi-hedwigai",
+  "source": "npm-search",
+  "description": "Notes your AI assistants share between sessions, in workbooks you can open and correct, and cited data on companies, markets and people, for pi through the hedwigai MCP.",
+  "metadata": {
+    "github_url": "https://github.com/un-seen/hedwigai-skills",
+    "npm_name": "pi-hedwigai",
+    "description": "Notes your AI assistants share between sessions, in workbooks you can open and correct, and cited data on companies, markets and people, for pi through the hedwigai MCP.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi",
+      "mcp",
+      "notes",
+      "note-taking",
+      "memory",
+      "agent-memory",
+      "handoff",
+      "research",
+      "leads",
+      "seo",
+      "sec",
+      "fda",
+      "trade-data",
+      "workbooks",
+      "hedwigai"
+    ],
+    "version": "0.9.0",
+    "published_at": "2026-12-24T09:04:58.148Z",
+    "npm_downloads_monthly": 556,
+    "npm_downloads_weekly": 556,
+    "npm_score_final": 18.064102,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

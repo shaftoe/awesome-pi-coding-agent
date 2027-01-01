@@ -5,7 +5,6 @@
   "source": "npm-search",
   "description": "Give your coding agent the design details to build, compare and follow changes from a saved Figma .fig: layout, text, variables, assets, reference renders, screenshot comparison and revision diffs. Offline: no Dev Mode seat, login or API quota. Pi, OpenCo",
   "metadata": {
-    "pi_declares_extension": true,
     "github_url": "https://github.com/runkids/figlens",
     "npm_name": "@runkids/figlens",
     "description": "Give your coding agent the design details to build, compare and follow changes from a saved Figma .fig: layout, text, variables, assets, reference renders, screenshot comparison and revision diffs. Offline: no Dev Mode seat, login or API quota. Pi, OpenCo",
@@ -24,14 +23,15 @@
       "omp",
       "pi-package"
     ],
-    "version": "0.14.7",
-    "published_at": "2026-11-25T08:08:37.546Z",
-    "npm_downloads_monthly": 2302,
-    "npm_downloads_weekly": 391,
-    "npm_score_final": 21.713425,
+    "version": "0.15.1",
+    "published_at": "2026-12-31T08:57:30.549Z",
+    "npm_downloads_monthly": 1975,
+    "npm_downloads_weekly": 673,
+    "npm_score_final": 22.121962,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
+    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

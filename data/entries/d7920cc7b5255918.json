@@ -1,0 +1,29 @@
+{
+  "id": "leandrocp-pi-roam-lumis-themes",
+  "name": "leandrocp-pi-roam-lumis-themes",
+  "url": "https://github.com/leandrocp/pi-roam-lumis-themes",
+  "source": "github-search",
+  "description": "A theme switcher for Pi Roam with the 200+ color themes provided by Lumis.",
+  "metadata": {
+    "github_url": "https://github.com/leandrocp/pi-roam-lumis-themes",
+    "repo_full_name": "leandrocp/pi-roam-lumis-themes",
+    "description": "A theme switcher for Pi Roam with the 200+ color themes provided by Lumis.",
+    "stars": 2,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "lumis",
+      "pi-roam-plugin",
+      "themes"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-30T01:55:21Z",
+    "pushed_at": "2026-12-30T10:21:46Z",
+    "updated_at": "2026-12-30T18:50:21Z",
+    "size": 8466,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

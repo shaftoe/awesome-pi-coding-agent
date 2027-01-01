@@ -17,15 +17,15 @@
       "bridge",
       "ai-agents"
     ],
-    "version": "0.3.16",
-    "published_at": "2026-08-31T17:51:51.716Z",
-    "npm_downloads_monthly": 502,
-    "npm_downloads_weekly": 90,
-    "npm_score_final": 17.823036,
+    "version": "0.4.1",
+    "published_at": "2026-12-31T19:55:10.244Z",
+    "npm_downloads_monthly": 513,
+    "npm_downloads_weekly": 115,
+    "npm_score_final": 31.389267,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "discovery_hint": "npm:keywords:pi-package"
+    "discovery_hint": "npm:keywords:pi-agent"
   },
   "category": "extension"
 }

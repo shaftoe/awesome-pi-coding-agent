@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "GitHub Actions-style workflow graphs, artifacts, recovery, and asynchronous runs for Po.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-workflow",
     "description": "GitHub Actions-style workflow graphs, artifacts, recovery, and asynchronous runs for Po.",
     "keywords": [
@@ -20,11 +20,11 @@
       "workflow",
       "workflow-orchestration"
     ],
-    "version": "0.0.0-alpha.328",
-    "published_at": "2026-12-26T09:29:31.284Z",
-    "npm_downloads_monthly": 33542,
-    "npm_downloads_weekly": 12261,
-    "npm_score_final": 29.963085,
+    "version": "0.0.0-alpha.363",
+    "published_at": "2026-12-30T12:43:11.388Z",
+    "npm_downloads_monthly": 33756,
+    "npm_downloads_weekly": 12792,
+    "npm_score_final": 31.223482,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

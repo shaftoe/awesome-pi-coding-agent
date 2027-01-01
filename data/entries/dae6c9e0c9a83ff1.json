@@ -8,9 +8,9 @@
     "github_url": "https://github.com/badlogic/pi-roam-computer-use",
     "repo_full_name": "badlogic/pi-roam-computer-use",
     "description": "Computer use and remote desktop for Pi Roam: agents work in the apps of a Mac or Windows PC in the background, people see and control its screen from a browser or a phone",
-    "stars": 111,
-    "forks": 7,
-    "open_issues": 0,
+    "stars": 139,
+    "forks": 10,
+    "open_issues": 4,
     "topics": [
       "computer-use",
       "macos",
@@ -22,7 +22,7 @@
     "archived": false,
     "created_at": "2026-12-26T04:23:17Z",
     "pushed_at": "2026-12-28T03:00:55Z",
-    "updated_at": "2026-12-29T19:31:10Z",
+    "updated_at": "2026-12-31T22:03:33Z",
     "size": 2857,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

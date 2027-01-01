@@ -1,0 +1,28 @@
+{
+  "id": "@geraldi/piglet",
+  "name": "@geraldi/piglet",
+  "url": "https://www.npmjs.com/package/@geraldi/piglet",
+  "source": "npm-search",
+  "description": "A collection of Pi packages: long-term memory, side questions, a context view, a /doctor command, heads-up warnings, background monitors, a quiet footer and virtual models. Install all together or one by one.",
+  "metadata": {
+    "github_url": "https://github.com/justomat/piglet",
+    "npm_name": "@geraldi/piglet",
+    "description": "A collection of Pi packages: long-term memory, side questions, a context view, a /doctor command, heads-up warnings, background monitors, a quiet footer and virtual models. Install all together or one by one.",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "pi-extension",
+      "collection"
+    ],
+    "version": "0.5.1",
+    "published_at": "2026-12-31T06:45:20.600Z",
+    "npm_downloads_monthly": 1016,
+    "npm_downloads_weekly": 1016,
+    "npm_score_final": 19.620638,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

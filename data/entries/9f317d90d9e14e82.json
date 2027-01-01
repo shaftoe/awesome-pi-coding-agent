@@ -1,0 +1,32 @@
+{
+  "id": "pi-provider-core",
+  "name": "pi-provider-core",
+  "url": "https://www.npmjs.com/package/pi-provider-core",
+  "source": "npm-search",
+  "description": "Shared provider core for pi and pi-roam: the defensive request chain (strict sanitizer, stream guards, overflow classifier, admission, evidence sidecars) and host adapters, consumed by @gtrabanco/pi-nan-provider, pi-qdiv0-unlimited and pi-roam-nan-provide",
+  "metadata": {
+    "github_url": "https://github.com/gtrabanco/pi-provider-core",
+    "npm_name": "pi-provider-core",
+    "description": "Shared provider core for pi and pi-roam: the defensive request chain (strict sanitizer, stream guards, overflow classifier, admission, evidence sidecars) and host adapters, consumed by @gtrabanco/pi-nan-provider, pi-qdiv0-unlimited and pi-roam-nan-provide",
+    "keywords": [
+      "pi",
+      "pi-package",
+      "provider",
+      "ai-provider",
+      "llm",
+      "openai-compatible",
+      "pi-roam",
+      "shared-core"
+    ],
+    "version": "1.12.2",
+    "published_at": "2026-12-30T18:33:30.037Z",
+    "npm_downloads_monthly": 922,
+    "npm_downloads_weekly": 922,
+    "npm_score_final": 19.993734,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

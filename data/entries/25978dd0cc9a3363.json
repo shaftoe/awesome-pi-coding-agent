@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Visual steering workspace for focused document review and bounded authoring",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-author",
     "description": "Visual steering workspace for focused document review and bounded authoring",
     "keywords": [
@@ -19,11 +19,11 @@
       "po",
       "typescript"
     ],
-    "version": "0.0.0-alpha.328",
-    "published_at": "2026-12-26T09:27:48.296Z",
-    "npm_downloads_monthly": 39876,
-    "npm_downloads_weekly": 15155,
-    "npm_score_final": 31.078259,
+    "version": "0.0.0-alpha.363",
+    "published_at": "2026-12-30T12:39:36.313Z",
+    "npm_downloads_monthly": 40212,
+    "npm_downloads_weekly": 15911,
+    "npm_score_final": 32.609158,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

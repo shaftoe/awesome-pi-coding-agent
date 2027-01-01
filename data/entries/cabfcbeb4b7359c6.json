@@ -1,0 +1,28 @@
+{
+  "id": "pi-kanso",
+  "name": "pi-kanso",
+  "url": "https://www.npmjs.com/package/pi-kanso",
+  "source": "npm-search",
+  "description": "A configurable Kanso prompt for Pi with integrated conversation and optional tool display.",
+  "metadata": {
+    "github_url": "https://github.com/Anthodev/pi-kanso",
+    "npm_name": "pi-kanso",
+    "description": "A configurable Kanso prompt for Pi with integrated conversation and optional tool display.",
+    "keywords": [
+      "pi-extension",
+      "pi-package",
+      "pi-theme",
+      "tui"
+    ],
+    "version": "0.3.0",
+    "published_at": "2027-01-01T00:06:54.383Z",
+    "npm_downloads_monthly": 1544,
+    "npm_downloads_weekly": 1544,
+    "npm_score_final": 20.93603,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

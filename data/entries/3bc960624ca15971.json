@@ -1,0 +1,37 @@
+{
+  "id": "pi-edges",
+  "name": "pi-edges",
+  "url": "https://www.npmjs.com/package/pi-edges",
+  "source": "npm-search",
+  "description": "Finds side effects per function and tells the model when an edit adds one.",
+  "metadata": {
+    "github_url": "https://github.com/ryanbas21/pi-edges",
+    "npm_name": "pi-edges",
+    "description": "Finds side effects per function and tells the model when an edit adds one.",
+    "keywords": [
+      "pi-package",
+      "pi-extension",
+      "pi-coding-agent",
+      "ai-agent",
+      "coding-agent",
+      "code-analysis",
+      "static-analysis",
+      "software-architecture",
+      "architecture-analysis",
+      "dependency-analysis",
+      "effect-system",
+      "typescript",
+      "developer-tools"
+    ],
+    "version": "0.5.0",
+    "published_at": "2027-01-01T02:46:54.304Z",
+    "npm_downloads_monthly": 1292,
+    "npm_downloads_weekly": 1292,
+    "npm_score_final": 21.299286,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

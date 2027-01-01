@@ -5,7 +5,7 @@
   "source": "npm-search",
   "description": "Optional Po story preview integration for the style-system package.",
   "metadata": {
-    "github_url": "https://github.com/AgiFlow/po",
+    "github_url": "https://github.com/agimon-ai/po",
     "npm_name": "@agimon-ai/po-style-system",
     "description": "Optional Po story preview integration for the style-system package.",
     "keywords": [
@@ -18,11 +18,11 @@
       "style-system",
       "ui-preview"
     ],
-    "version": "0.0.0-alpha.328",
-    "published_at": "2026-12-26T09:31:22.524Z",
-    "npm_downloads_monthly": 33174,
-    "npm_downloads_weekly": 12301,
-    "npm_score_final": 30.108204,
+    "version": "0.0.0-alpha.363",
+    "published_at": "2026-12-30T12:41:08.669Z",
+    "npm_downloads_monthly": 33419,
+    "npm_downloads_weekly": 12964,
+    "npm_score_final": 31.684649,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,

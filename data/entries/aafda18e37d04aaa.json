@@ -1,0 +1,25 @@
+{
+  "id": "@0byte/pi_agent_screen",
+  "name": "@0byte/pi_agent_screen",
+  "url": "https://www.npmjs.com/package/@0byte/pi_agent_screen",
+  "source": "npm-search",
+  "description": "Pi extension: per-session virtual screen env for bash plus a shot/resolve/stop tool, inert without SCREEN_HELPER",
+  "metadata": {
+    "github_url": null,
+    "npm_name": "@0byte/pi_agent_screen",
+    "description": "Pi extension: per-session virtual screen env for bash plus a shot/resolve/stop tool, inert without SCREEN_HELPER",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-24T16:42:50.420Z",
+    "npm_downloads_monthly": 575,
+    "npm_downloads_weekly": 284,
+    "npm_score_final": 18.17151,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

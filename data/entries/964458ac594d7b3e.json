@@ -1,0 +1,28 @@
+{
+  "id": "arvoreeducacao-oss-arvore-pi-extensions",
+  "name": "arvoreeducacao-oss-arvore-pi-extensions",
+  "url": "https://github.com/arvoreeducacao-oss/arvore-pi-extensions",
+  "source": "github-search",
+  "description": "Monorepo of custom extensions for the Pi coding agent — worktree management, CI monitoring, memory/RAG, TTS/STT, Slack/Linear integrations, and more, used across Árvore's engineering workflows.",
+  "metadata": {
+    "github_url": "https://github.com/arvoreeducacao-oss/arvore-pi-extensions",
+    "repo_full_name": "arvoreeducacao-oss/arvore-pi-extensions",
+    "description": "Monorepo of custom extensions for the Pi coding agent — worktree management, CI monitoring, memory/RAG, TTS/STT, Slack/Linear integrations, and more, used across Árvore's engineering workflows.",
+    "stars": 13,
+    "forks": 1,
+    "open_issues": 4,
+    "topics": [
+      "pi",
+      "pi-extensions"
+    ],
+    "language": "TypeScript",
+    "archived": true,
+    "created_at": "2026-05-08T13:35:41Z",
+    "pushed_at": "2026-12-26T01:33:40Z",
+    "updated_at": "2026-12-31T02:03:06Z",
+    "size": 1736,
+    "license": null,
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "extension"
+}

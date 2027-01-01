@@ -1,0 +1,25 @@
+{
+  "id": "Mayank332k-pi-ice",
+  "name": "Mayank332k-pi-ice",
+  "url": "https://github.com/Mayank332k/pi-ice",
+  "source": "github-search",
+  "description": "Custom TUI, crash-safe code rewind, interactive prompts, web search, API key failover, and themes for Pi",
+  "metadata": {
+    "github_url": "https://github.com/Mayank332k/pi-ice",
+    "repo_full_name": "Mayank332k/pi-ice",
+    "description": "Custom TUI, crash-safe code rewind, interactive prompts, web search, API key failover, and themes for Pi",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-30T11:07:07Z",
+    "pushed_at": "2026-12-30T13:52:17Z",
+    "updated_at": "2026-12-30T11:07:16Z",
+    "size": 94,
+    "license": null,
+    "discovery_hint": "github-repo:pi-theme language:TypeScript"
+  },
+  "category": "theme"
+}

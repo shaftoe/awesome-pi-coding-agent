@@ -78601,5 +78601,199 @@
 			"sourceName": "youtube",
 			"query": "youtube:pi-coding-agent"
 		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=t19GDcWuiUc",
+		"reason": "non-english language (german)",
+		"blacklisted_at": "2027-01-01T03:52:44.076Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://github.com/madanlalit/pi-sarvam",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.168Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ZSZM8lTCVMA",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.215Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-registry",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.263Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://github.com/Dan86de/software-factory",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.289Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@litfamily/litpi",
+		"reason": "non-compatible fork signal: \"oh-my-pi\"",
+		"blacklisted_at": "2027-01-01T03:52:44.316Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/arthurnw/pi-roam-themes",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.406Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-theme language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=lx7HtUCXrH8",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.464Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-provider-deveco",
+		"reason": "non-english language",
+		"blacklisted_at": "2027-01-01T03:52:44.482Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/forktheseguys/i-need-to-pi",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.504Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://github.com/recoilme/pi-voice-ru",
+		"reason": "non-english language",
+		"blacklisted_at": "2027-01-01T03:52:44.575Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-package language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=9MUl4J5zYUY",
+		"reason": "pop culture pi signal: \"magnum p.i\"",
+		"blacklisted_at": "2027-01-01T03:52:44.611Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ACtkIkaBcWY",
+		"reason": "raspberry pi signal: \"raspberry\"",
+		"blacklisted_at": "2027-01-01T03:52:44.661Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/MichelKerkmeester/skilled_harness_spec-driven-agent-loops",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.677Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://docs.earendil.com/pi/latest/quickstart",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.709Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "brave",
+			"query": "brave:pi-package"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agimon-ai/po-home",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-01T03:52:44.739Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=kICUdS8IQPs",
+		"reason": "pi network crypto signal: \"pi network\"",
+		"blacklisted_at": "2027-01-01T03:52:44.836Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=391ZxqZ8V34",
+		"reason": "no positive Pi coding agent signal - about budget gaming gear",
+		"blacklisted_at": "2027-01-01T03:59:41.067Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=it4d6Gb7-Pc",
+		"reason": "no positive Pi coding agent signal - about medical records",
+		"blacklisted_at": "2027-01-01T03:59:42.72Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agntn/socials",
+		"reason": "no positive Pi coding agent signal - about social media aggregation",
+		"blacklisted_at": "2027-01-01T03:59:44.592Z",
+		"source": "manual"
+	},
+	{
+		"url": "https://www.npmjs.com/package/evidence-review",
+		"reason": "no positive Pi coding agent signal - about medical literature review",
+		"blacklisted_at": "2027-01-01T04:01:48.935Z",
+		"source": "manual"
 	}
 ]
