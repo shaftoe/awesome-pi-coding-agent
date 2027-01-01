@@ -1,0 +1,163 @@
+---
+// biome-ignore lint/correctness/noUnusedImports: used in Astro template
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import type { PaginateFunction } from "astro";
+import { categoryCard } from "../../lib/category-cards";
+import { PAGE_SIZE } from "../../lib/category-filter";
+import { getCategories, loadAllEntries } from "../../lib/data";
+
+export function getStaticPaths({ paginate }: { paginate: PaginateFunction }) {
+	return getCategories(loadAllEntries()).flatMap(({ entries, ...meta }) =>
+		paginate(entries.map(categoryCard), {
+			pageSize: PAGE_SIZE,
+			params: { slug: meta.href.slice(1) },
+			props: { meta },
+		}),
+	);
+}
+
+// biome-ignore lint/correctness/noUnusedVariables: used in Astro template
+const { page, meta } = Astro.props;
+---
+
+<StarlightPage frontmatter={{ title: "", toc: false }} hasSidebar={true}>
+  <a href="/" class="back-link">← All categories</a>
+
+  <div class="category-header">
+    <span class="icon">{meta.icon}</span>
+    <h1>{meta.title}</h1>
+    <span class="count">{page.total} entries</span>
+  </div>
+  <p class="category-desc">{meta.description}</p>
+
+  <category-search data-total={page.total} data-src={`${meta.href}/cards.json`}>
+    <div class="search-box">
+      <input type="search" aria-label={`Filter ${meta.title}`} placeholder={`Filter ${page.total} ${meta.title.toLowerCase()}…`} />
+      <span class="search-count" role="status"></span>
+    </div>
+
+    <div class="entry-grid">
+      {page.data.map((card) => (
+        <a href={card.url} target="_blank" rel="noopener noreferrer" class="entry-card">
+          <h3>{card.name}</h3>
+          <p class="desc">{card.desc}</p>
+          <div class="meta">
+            {card.pop && <span>{card.pop}</span>}
+            {card.lang && <span><span class="lang-dot" /> {card.lang}</span>}
+            {card.updated && <span class="updated">{card.updated}</span>}
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <nav class="category-pages" aria-label="Category pages">
+      {page.url.prev && <a href={page.url.prev} rel="prev">← Previous</a>}
+      {page.lastPage > 1 && <span>Page {page.currentPage} of {page.lastPage}</span>}
+      {page.url.next && <a href={page.url.next} rel="next">Next →</a>}
+    </nav>
+  </category-search>
+</StarlightPage>
+
+<script>
+	import type { CategoryCard } from "../../lib/category-cards";
+	import { createCategoryFilter, PAGE_SIZE } from "../../lib/category-filter";
+
+	// Build elements with text nodes so package descriptions never become HTML.
+	function element<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text = '') {
+		const node = document.createElement(tag);
+		if (className) node.className = className;
+		if (text) node.textContent = text;
+		return node;
+	}
+
+	function renderCard(card: CategoryCard) {
+		const link = element('a', 'entry-card');
+		link.href = card.url;
+		link.target = '_blank';
+		link.rel = 'noopener noreferrer';
+		const meta = element('div', 'meta');
+		if (card.pop) meta.append(element('span', '', card.pop));
+		if (card.lang) {
+			const lang = element('span');
+			lang.append(element('span', 'lang-dot'), ' ' + card.lang);
+			meta.append(lang);
+		}
+		if (card.updated) meta.append(element('span', 'updated', card.updated));
+		link.append(element('h3', '', card.name), element('p', 'desc', card.desc), meta);
+		return link;
+	}
+
+	class CategorySearch extends HTMLElement {
+		connectedCallback() {
+			const input = this.querySelector('input')!;
+			const count = this.querySelector('.search-count')!;
+			const grid = this.querySelector('.entry-grid')!;
+			const nav = this.querySelector('nav')!;
+			const originalCards = Array.from(grid.children);
+			const originalNav = Array.from(nav.children);
+			let index: Promise<ReturnType<typeof createCategoryFilter>> | undefined;
+			let timer: number;
+
+			const show = (matches: CategoryCard[], page: number) => {
+				const start = page * PAGE_SIZE;
+				grid.replaceChildren(...matches.slice(start, start + PAGE_SIZE).map(renderCard));
+				nav.replaceChildren();
+				if (matches.length <= PAGE_SIZE) return;
+
+				const button = (label: string, target: number) => {
+					const control = element('button', '', label);
+					control.type = 'button';
+					control.onclick = () => {
+						show(matches, target);
+						input.focus();
+						input.scrollIntoView({ block: 'center' });
+					};
+					return control;
+				};
+				if (page > 0) nav.append(button('← Previous', page - 1));
+				nav.append(`Page ${page + 1} of ${Math.ceil(matches.length / PAGE_SIZE)}`);
+				if (start + PAGE_SIZE < matches.length) nav.append(button('Next →', page + 1));
+			};
+
+			const filter = async () => {
+				const query = input.value.trim();
+				const url = new URL(location.href);
+				if (query) url.searchParams.set('q', query);
+				else url.searchParams.delete('q');
+				history.replaceState(history.state, '', url);
+				if (!query) {
+					grid.replaceChildren(...originalCards);
+					nav.replaceChildren(...originalNav);
+					count.textContent = '';
+					return;
+				}
+
+				count.textContent = 'Searching…';
+				index ??= fetch(this.dataset.src!).then(async response => {
+					if (!response.ok) throw new Error('Failed to load cards');
+					return createCategoryFilter(await response.json());
+				}).catch(error => {
+					index = undefined;
+					throw error;
+				});
+				try {
+					const search = await index;
+					if (query !== input.value.trim()) return;
+					const matches = search(query);
+					count.textContent = `${matches.length} of ${this.dataset.total}`;
+					show(matches, 0);
+				} catch {
+					if (query === input.value.trim()) count.textContent = 'Search could not load. Please try again.';
+				}
+			};
+
+			input.addEventListener('input', () => {
+				clearTimeout(timer);
+				timer = window.setTimeout(filter, 150);
+			});
+			input.value = new URLSearchParams(location.search).get('q') ?? '';
+			if (input.value) filter();
+		}
+	}
+	customElements.define('category-search', CategorySearch);
+</script>
