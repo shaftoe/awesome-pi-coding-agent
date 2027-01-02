@@ -1,14 +1,14 @@
 {
   "id": "BRAVE_betterclaw.io_pi-coding-agent-setup",
-  "name": "Pi Coding Agent: Install, Update, MCP and Extensions (2026)",
+  "name": "Pi Coding Agent: Install, Homebrew, Update, Uninstall, MCP",
   "url": "https://www.betterclaw.io/blog/pi-coding-agent-setup",
   "source": "brave-web-search",
   "description": "Pi is a minimal, MIT-licensed terminal coding agent made by Mario Zechner and Earendil: it gives the model four tools (read, write, edit…",
   "metadata": {
-    "title": "Pi Coding Agent: Install, Update, MCP and Extensions (2026)",
-    "name": "Pi Coding Agent: Install, Update, MCP and Extensions (2026)",
+    "title": "Pi Coding Agent: Install, Homebrew, Update, Uninstall, MCP",
+    "name": "Pi Coding Agent: Install, Homebrew, Update, Uninstall, MCP",
     "description": "Pi is a minimal, MIT-licensed terminal coding agent made by Mario Zechner and Earendil: it gives the model four tools (read, write, edit…",
-    "published_at": "2026-10-26T00:00:00",
+    "published_at": "2026-10-26T03:30:00",
     "source_site": "BetterClaw",
     "source_url": "https://www.betterclaw.io/blog/pi-coding-agent-setup",
     "discovery_hint": "brave:pi-coding-agent"

@@ -78795,5 +78795,171 @@
 		"reason": "no positive Pi coding agent signal - about medical literature review",
 		"blacklisted_at": "2027-01-01T04:01:48.935Z",
 		"source": "manual"
+	},
+	{
+		"url": "https://youtube.com/watch?v=tUm0Gnw5D9I",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:11.414Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=_rFGMW7KPtw",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:11.456Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://github.com/isagi-y0ichi/pi-annotate",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:11.585Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "github",
+			"query": "github-repo:pi-agent language:TypeScript"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=-V74uf4IlxA",
+		"reason": "non-english language",
+		"blacklisted_at": "2027-01-02T03:27:11.656Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=fV947oo8OAo",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:11.713Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=YP_aCqEnL0A",
+		"reason": "non-english language",
+		"blacklisted_at": "2027-01-02T03:27:11.863Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Iy6fjMx5FMk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:11.891Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=-D707qI8BS4",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:12.13Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=u4znp63zaLE",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:12.169Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=RY0rnqzKiqc",
+		"reason": "non-english language",
+		"blacklisted_at": "2027-01-02T03:27:12.216Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/pi-quota-guard",
+		"reason": "non-english language",
+		"blacklisted_at": "2027-01-02T03:27:12.404Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "npm",
+			"query": "npm:keywords:pi-coding-agent"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Azp71xKR2yk",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:12.509Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=ZZohN4d3eHo",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:12.528Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-theme"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=6Rj3esw1SGs",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:12.568Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=Ww8ySm6O_4w",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:12.597Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-package"
+		}
+	},
+	{
+		"url": "https://youtube.com/watch?v=h0be-khj9-k",
+		"reason": "no positive Pi coding agent signal",
+		"blacklisted_at": "2027-01-02T03:27:12.741Z",
+		"source": "filter",
+		"discovery": {
+			"sourceName": "youtube",
+			"query": "youtube:pi-agent"
+		}
+	},
+	{
+		"url": "https://www.npmjs.com/package/@agentmailer/agentmailer",
+		"reason": "Not about Pi coding agent - about email management for AI agents generally, not Pi-specific functionality",
+		"blacklisted_at": "2027-01-02T03:38:46.523Z",
+		"source": "manual"
 	}
 ]

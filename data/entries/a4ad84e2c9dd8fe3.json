@@ -8,7 +8,7 @@
     "github_url": "https://github.com/matthias/pi-roam-connections",
     "repo_full_name": "matthias/pi-roam-connections",
     "description": "Gmail, Google Drive and other services for Pi's agents.",
-    "stars": 40,
+    "stars": 41,
     "forks": 0,
     "open_issues": 0,
     "topics": [
@@ -17,9 +17,9 @@
     "language": "TypeScript",
     "archived": false,
     "created_at": "2026-12-26T23:32:16Z",
-    "pushed_at": "2026-12-31T08:25:21Z",
-    "updated_at": "2027-01-01T01:16:04Z",
-    "size": 4328,
+    "pushed_at": "2027-01-02T01:27:15Z",
+    "updated_at": "2027-01-02T01:13:18Z",
+    "size": 4798,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"
   },

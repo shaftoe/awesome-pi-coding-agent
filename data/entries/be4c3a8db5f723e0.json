@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Penro Loop: The Endless Ascent Inside a Finite Context Window — cache-economic context self-management for LLM agents",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/muzhi-xie/penro-loop",
     "npm_name": "penro-loop",
     "description": "Penro Loop: The Endless Ascent Inside a Finite Context Window — cache-economic context self-management for LLM agents",
@@ -17,13 +18,12 @@
     ],
     "version": "1.2.2",
     "published_at": "2026-12-31T16:38:40.036Z",
-    "npm_downloads_monthly": 896,
-    "npm_downloads_weekly": 512,
-    "npm_score_final": 20.097075,
+    "npm_downloads_monthly": 1280,
+    "npm_downloads_weekly": 717,
+    "npm_score_final": 21.019447,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

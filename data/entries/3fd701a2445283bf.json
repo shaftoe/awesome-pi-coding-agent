@@ -8,7 +8,7 @@
     "github_url": "https://github.com/3x-haust/oh-my-design",
     "repo_full_name": "3x-haust/oh-my-design",
     "description": "Design cognition loop for Codex, Claude Code, and Pi-compatible agents — frame, diverge, see, reframe",
-    "stars": 218,
+    "stars": 219,
     "forks": 17,
     "open_issues": 0,
     "topics": [
@@ -25,7 +25,7 @@
     "archived": false,
     "created_at": "2026-07-10T08:15:57Z",
     "pushed_at": "2026-12-14T04:18:26Z",
-    "updated_at": "2026-12-11T08:11:00Z",
+    "updated_at": "2027-01-01T06:26:50Z",
     "size": 19041,
     "license": "MIT",
     "discovery_hint": "github-repo:pi-agent language:TypeScript"

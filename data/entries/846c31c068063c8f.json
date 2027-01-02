@@ -1,0 +1,25 @@
+{
+  "id": "Vagabondjake-context-fold",
+  "name": "Vagabondjake-context-fold",
+  "url": "https://github.com/Vagabondjake/context-fold",
+  "source": "github-search",
+  "description": "Deterministic, reversible context compaction for the Pi coding agent.",
+  "metadata": {
+    "github_url": "https://github.com/Vagabondjake/context-fold",
+    "repo_full_name": "Vagabondjake/context-fold",
+    "description": "Deterministic, reversible context compaction for the Pi coding agent.",
+    "stars": 10,
+    "forks": 3,
+    "open_issues": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-07-30T02:18:20Z",
+    "pushed_at": "2026-11-19T22:47:31Z",
+    "updated_at": "2026-12-26T16:31:39Z",
+    "size": 1594,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "extension"
+}

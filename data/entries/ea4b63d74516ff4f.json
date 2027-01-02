@@ -1,0 +1,35 @@
+{
+  "id": "pi-galette",
+  "name": "pi-galette",
+  "url": "https://www.npmjs.com/package/pi-galette",
+  "source": "npm-search",
+  "description": "Pi coding agent extension that collapses thinking blocks and tool calls into quiet one-line rows. Click any row to see everything, exactly as Pi drew it.",
+  "metadata": {
+    "github_url": "https://github.com/campfireshuffle/pi-galette",
+    "npm_name": "pi-galette",
+    "description": "Pi coding agent extension that collapses thinking blocks and tool calls into quiet one-line rows. Click any row to see everything, exactly as Pi drew it.",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "pi-extension",
+      "pi-coding-agent",
+      "coding-agent",
+      "thinking-blocks",
+      "tool-calls",
+      "tool-rendering",
+      "collapse",
+      "transcript",
+      "tui"
+    ],
+    "version": "0.1.1",
+    "published_at": "2027-01-01T08:51:15.879Z",
+    "npm_downloads_monthly": 0,
+    "npm_downloads_weekly": 0,
+    "npm_score_final": 0,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-coding-agent"
+  },
+  "category": "extension"
+}

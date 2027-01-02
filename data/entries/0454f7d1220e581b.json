@@ -1,0 +1,25 @@
+{
+  "id": "@ygncode/pi-remote",
+  "name": "@ygncode/pi-remote",
+  "url": "https://www.npmjs.com/package/@ygncode/pi-remote",
+  "source": "npm-search",
+  "description": "Use pi on this computer from any browser, through app.piremotecontrol.com",
+  "metadata": {
+    "github_url": "https://github.com/ygncode/pi-web",
+    "npm_name": "@ygncode/pi-remote",
+    "description": "Use pi on this computer from any browser, through app.piremotecontrol.com",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "0.0.1-beta.64",
+    "published_at": "2027-01-01T11:30:27.145Z",
+    "npm_downloads_monthly": 603,
+    "npm_downloads_weekly": 603,
+    "npm_score_final": 18.57717,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

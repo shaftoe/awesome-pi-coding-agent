@@ -1,14 +1,14 @@
 {
   "id": "BRAVE_lizard.build_pi-coding-agent",
-  "name": "Pi coding agent: setup, models and sandboxes - Lizard.build",
+  "name": "Pi coding agent: setup, models and sandboxes · Lizard",
   "url": "https://lizard.build/blog/pi-coding-agent",
   "source": "brave-web-search",
   "description": "The pi coding agent is a small open-source agent for the terminal, MIT-licensed and free; you pay only for the model.",
   "metadata": {
-    "title": "Pi coding agent: setup, models and sandboxes - Lizard.build",
-    "name": "Pi coding agent: setup, models and sandboxes - Lizard.build",
+    "title": "Pi coding agent: setup, models and sandboxes · Lizard",
+    "name": "Pi coding agent: setup, models and sandboxes · Lizard",
     "description": "The pi coding agent is a small open-source agent for the terminal, MIT-licensed and free; you pay only for the model.",
-    "published_at": "2026-12-26T13:51:21",
+    "published_at": "2027-01-01T16:01:41",
     "source_site": "Lizard",
     "source_url": "https://lizard.build/blog/pi-coding-agent",
     "discovery_hint": "brave:pi-coding-agent"

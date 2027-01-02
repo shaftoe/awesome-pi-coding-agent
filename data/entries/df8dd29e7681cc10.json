@@ -10,7 +10,7 @@
     "description": "A durable process per agent, with memory that survives restarts",
     "stars": 1683,
     "forks": 154,
-    "open_issues": 119,
+    "open_issues": 120,
     "topics": [
       "actor-model",
       "agent-sdk",
