@@ -10,9 +10,9 @@
 	},
 	"dependencies": {
 		"@astrojs/mdx": "^8.2.1",
-		"@astrojs/starlight": "^0.43.3",
-		"astro": "^7.5.3",
-		"minisearch": "^7.2.0",
+		"@astrojs/starlight": "^0.43.4",
+		"astro": "^7.5.8",
+		"minisearch": "^7.3.0",
 		"sharp": "^0.35.6",
 		"temporal-polyfill": "^1.0.9"
 	},
