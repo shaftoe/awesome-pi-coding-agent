@@ -1,0 +1,32 @@
+{
+  "id": "daily-couple-question",
+  "name": "daily-couple-question",
+  "url": "https://www.npmjs.com/package/daily-couple-question",
+  "source": "npm-search",
+  "description": "One reflective open question per calendar day for couples, the same for both partners, plus a days-together counter. Library and MCP server.",
+  "metadata": {
+    "github_url": "https://github.com/duskfortwo/daily-couple-question",
+    "npm_name": "daily-couple-question",
+    "description": "One reflective open question per calendar day for couples, the same for both partners, plus a days-together counter. Library and MCP server.",
+    "keywords": [
+      "couples",
+      "relationship",
+      "conversation-starters",
+      "daily-question",
+      "questions",
+      "mcp",
+      "mcp-server",
+      "pi-package"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-25T09:25:48.795Z",
+    "npm_downloads_monthly": 679,
+    "npm_downloads_weekly": 679,
+    "npm_score_final": 18.721579,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "attachment-style-quiz",
+  "name": "attachment-style-quiz",
+  "url": "https://www.npmjs.com/package/attachment-style-quiz",
+  "source": "npm-search",
+  "description": "A 24-item attachment style quiz with original wording and a scorer for self-reflection. TypeScript library and MCP server.",
+  "metadata": {
+    "github_url": "https://github.com/securelyai/attachment-style-quiz",
+    "npm_name": "attachment-style-quiz",
+    "description": "A 24-item attachment style quiz with original wording and a scorer for self-reflection. TypeScript library and MCP server.",
+    "keywords": [
+      "attachment-style",
+      "attachment-theory",
+      "quiz",
+      "relationships",
+      "self-reflection",
+      "mcp",
+      "mcp-server",
+      "pi-package"
+    ],
+    "version": "0.2.0",
+    "published_at": "2026-12-25T09:25:50.062Z",
+    "npm_downloads_monthly": 688,
+    "npm_downloads_weekly": 688,
+    "npm_score_final": 18.629213,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

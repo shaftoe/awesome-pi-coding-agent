@@ -1,0 +1,34 @@
+{
+  "id": "pi-tgk",
+  "name": "pi-tgk",
+  "url": "https://www.npmjs.com/package/pi-tgk",
+  "source": "npm-search",
+  "description": "Live, interactive charts, web pages, SVGs and images inside the pi terminal, powered by Terminal Graphics Kit (tgk.dev)",
+  "metadata": {
+    "github_url": "https://github.com/SkepticMystic/pi-tgk",
+    "npm_name": "pi-tgk",
+    "description": "Live, interactive charts, web pages, SVGs and images inside the pi terminal, powered by Terminal Graphics Kit (tgk.dev)",
+    "keywords": [
+      "charts",
+      "echarts",
+      "kitty-graphics",
+      "pi",
+      "pi-extension",
+      "pi-package",
+      "terminal-graphics",
+      "tgk",
+      "visualization",
+      "web-preview"
+    ],
+    "version": "0.1.5",
+    "published_at": "2027-01-01T16:20:12.473Z",
+    "npm_downloads_monthly": 1017,
+    "npm_downloads_weekly": 1017,
+    "npm_score_final": 19.65763,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

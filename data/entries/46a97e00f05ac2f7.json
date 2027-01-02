@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Check whether a specification fits the context of a local or hosted LLM. Read lossless Markdown slices for Spec Kit and TLC when needed.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/claytonfraga/spec-slices",
     "npm_name": "@claytonfraga/spec-slices",
     "description": "Check whether a specification fits the context of a local or hosted LLM. Read lossless Markdown slices for Spec Kit and TLC when needed.",
@@ -18,11 +19,10 @@
     "published_at": "2026-12-30T17:39:51.591Z",
     "npm_downloads_monthly": 4097,
     "npm_downloads_weekly": 4097,
-    "npm_score_final": 25.093609,
+    "npm_score_final": 24.799618,
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-package"
   },
   "category": "extension"

@@ -1,0 +1,31 @@
+{
+  "id": "ART1KZ-omp-grok-build",
+  "name": "ART1KZ-omp-grok-build",
+  "url": "https://github.com/ART1KZ/omp-grok-build",
+  "source": "github-search",
+  "description": "Use Grok Build models in the Oh My Pi coding agent, signed in with your own xAI account.",
+  "metadata": {
+    "github_url": "https://github.com/ART1KZ/omp-grok-build",
+    "repo_full_name": "ART1KZ/omp-grok-build",
+    "description": "Use Grok Build models in the Oh My Pi coding agent, signed in with your own xAI account.",
+    "stars": 10,
+    "forks": 4,
+    "open_issues": 1,
+    "topics": [
+      "extension",
+      "grok",
+      "oh-my-pi",
+      "omp",
+      "xai"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-07-10T13:26:29Z",
+    "pushed_at": "2026-07-17T21:11:27Z",
+    "updated_at": "2027-01-01T20:34:33Z",
+    "size": 110,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-agent language:TypeScript"
+  },
+  "category": "misc"
+}

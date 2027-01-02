@@ -9,8 +9,8 @@
     "repo_full_name": "T3-Venture-Labs-Limited/pi-roam-plugins",
     "description": "Plugins for Pi Roam: studio, generative UI, automations, inbox, journal, memory, Langfuse, OpenSpec, secrets and Omarchy theme",
     "stars": 46,
-    "forks": 0,
-    "open_issues": 0,
+    "forks": 1,
+    "open_issues": 3,
     "topics": [
       "ai-agents",
       "omarchy",

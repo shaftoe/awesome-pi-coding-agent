@@ -9,8 +9,8 @@
     "repo_full_name": "twKrash/pi-session-inspector",
     "description": "See where your Pi tokens and cost went: local session analytics for models, tools, subagents, skills, integrations, and history.",
     "stars": 6,
-    "forks": 0,
-    "open_issues": 0,
+    "forks": 1,
+    "open_issues": 1,
     "topics": [
       "ai-agents",
       "coding-agent",

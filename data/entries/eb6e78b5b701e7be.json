@@ -1,0 +1,25 @@
+{
+  "id": "bitter-pi",
+  "name": "bitter-pi",
+  "url": "https://www.npmjs.com/package/bitter-pi",
+  "source": "npm-search",
+  "description": "Independent Pi extensions for subagents, background jobs, browser and desktop access, searchable history and context management. No additional npm packages required at runtime.",
+  "metadata": {
+    "github_url": "https://github.com/zenworr/bitter-pi",
+    "npm_name": "bitter-pi",
+    "description": "Independent Pi extensions for subagents, background jobs, browser and desktop access, searchable history and context management. No additional npm packages required at runtime.",
+    "keywords": [
+      "pi-package"
+    ],
+    "version": "4.2.1",
+    "published_at": "2027-01-01T20:15:31.954Z",
+    "npm_downloads_monthly": 544,
+    "npm_downloads_weekly": 544,
+    "npm_score_final": 18.243456,
+    "npm_score_popularity": 1,
+    "npm_score_quality": 1,
+    "npm_score_maintenance": 1,
+    "discovery_hint": "npm:keywords:pi-package"
+  },
+  "category": "extension"
+}

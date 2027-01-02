@@ -5,6 +5,7 @@
   "source": "npm-search",
   "description": "Find and preview local Markdown guides in Pi, then use autocomplete to insert file or folder paths into prompts.",
   "metadata": {
+    "pi_declares_extension": true,
     "github_url": "https://github.com/gitNetw0rk/pi-guides",
     "npm_name": "@jsnetw0rk/guides",
     "description": "Find and preview local Markdown guides in Pi, then use autocomplete to insert file or folder paths into prompts.",
@@ -28,7 +29,6 @@
     "npm_score_popularity": 1,
     "npm_score_quality": 1,
     "npm_score_maintenance": 1,
-    "pi_declares_extension": true,
     "discovery_hint": "npm:keywords:pi-coding-agent"
   },
   "category": "extension"

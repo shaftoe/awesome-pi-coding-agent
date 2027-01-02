@@ -1,0 +1,17 @@
+{
+  "id": "BRAVE_iobroker.com_pi-agent",
+  "name": "Pi Agent | ioBroker",
+  "url": "https://www.iobroker.com/adapters/pi-agent",
+  "source": "brave-web-search",
+  "description": "A language model agent for ioBroker that survives restarts and crashes.",
+  "metadata": {
+    "title": "Pi Agent | ioBroker",
+    "name": "Pi Agent | ioBroker",
+    "description": "A language model agent for ioBroker that survives restarts and crashes.",
+    "published_at": "2026-12-25T07:38:02",
+    "source_site": "Iobroker",
+    "source_url": "https://www.iobroker.com/adapters/pi-agent",
+    "discovery_hint": "brave:pi-agent"
+  },
+  "category": "article"
+}

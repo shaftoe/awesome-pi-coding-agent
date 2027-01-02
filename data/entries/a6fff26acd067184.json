@@ -1,0 +1,40 @@
+{
+  "id": "campfireshuffle-pi-siesta",
+  "name": "campfireshuffle-pi-siesta",
+  "url": "https://github.com/campfireshuffle/pi-siesta",
+  "source": "github-search",
+  "description": "Idle compaction for Pi, done right. Summarizes from the prompt cache just before it expires, and only when it's likely to save you money.",
+  "metadata": {
+    "github_url": "https://github.com/campfireshuffle/pi-siesta",
+    "repo_full_name": "campfireshuffle/pi-siesta",
+    "description": "Idle compaction for Pi, done right. Summarizes from the prompt cache just before it expires, and only when it's likely to save you money.",
+    "stars": 3,
+    "forks": 1,
+    "open_issues": 5,
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "coding-agent",
+      "compaction",
+      "context-compression",
+      "llm",
+      "pi",
+      "pi-agent",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "prompt-caching",
+      "token-optimization"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-30T11:20:11Z",
+    "pushed_at": "2027-01-01T21:39:56Z",
+    "updated_at": "2027-01-02T00:39:18Z",
+    "size": 102,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}

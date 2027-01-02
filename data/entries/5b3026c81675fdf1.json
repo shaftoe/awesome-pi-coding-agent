@@ -1,0 +1,31 @@
+{
+  "id": "seiichi-yoshimune-pi-web-fetch-rendered",
+  "name": "seiichi-yoshimune-pi-web-fetch-rendered",
+  "url": "https://github.com/seiichi-yoshimune/pi-web-fetch-rendered",
+  "source": "github-search",
+  "description": "Full Local Web Search Setup (SearXNG + rpiv-web-tools) Zero-dependency Pi extension for local headless-browser web fetching",
+  "metadata": {
+    "github_url": "https://github.com/seiichi-yoshimune/pi-web-fetch-rendered",
+    "repo_full_name": "seiichi-yoshimune/pi-web-fetch-rendered",
+    "description": "Full Local Web Search Setup (SearXNG + rpiv-web-tools) Zero-dependency Pi extension for local headless-browser web fetching",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [
+      "headless-browser",
+      "pi-extension",
+      "pi-package",
+      "searxng",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2026-12-12T16:34:57Z",
+    "pushed_at": "2026-12-30T14:05:08Z",
+    "updated_at": "2027-01-01T14:37:22Z",
+    "size": 18,
+    "license": "MIT",
+    "discovery_hint": "github-repo:pi-package language:TypeScript"
+  },
+  "category": "extension"
+}
