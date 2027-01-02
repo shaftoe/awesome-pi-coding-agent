@@ -4,7 +4,7 @@ import { PAGE_SIZE } from "./category-filter";
 export function paginateResults<T>(
 	matches: T[],
 	nav: HTMLElement,
-	input: HTMLInputElement,
+	results: HTMLElement,
 	render: (page: T[]) => void,
 ) {
 	function button(label: string, target: number) {
@@ -13,8 +13,10 @@ export function paginateResults<T>(
 		control.textContent = label;
 		control.onclick = () => {
 			show(target);
-			input.focus({ preventScroll: true });
-			input.scrollIntoView({ block: "center" });
+			// The pager is rebuilt by show(), so move focus to the new results
+			// and align their top rather than jumping back to the search input.
+			results.focus({ preventScroll: true });
+			results.scrollIntoView({ block: "start", inline: "nearest" });
 		};
 		return control;
 	}

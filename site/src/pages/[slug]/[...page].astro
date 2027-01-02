@@ -50,7 +50,7 @@ const { page, meta, prev, next } = Astro.props;
       <span class="search-count" role="status"></span>
     </div>
 
-    <div class="entry-grid">
+    <div class="entry-grid" tabindex="-1">
       {page.data.map((card) => (
         <a href={card.url} target="_blank" rel="noopener noreferrer" class="entry-card">
           <h3>{card.name}</h3>
@@ -76,6 +76,8 @@ const { page, meta, prev, next } = Astro.props;
 	import type { CategoryCard } from "../../lib/category-cards";
 	import { createCategoryFilter } from "../../lib/category-filter";
 	import { paginateResults } from "../../lib/pagination";
+
+	type SearchIndex = ReturnType<typeof createCategoryFilter>;
 
 	// Build elements with text nodes so package descriptions never become HTML.
 	function element<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text = '') {
@@ -110,7 +112,7 @@ const { page, meta, prev, next } = Astro.props;
 			const nav = this.querySelector('nav')!;
 			const originalCards = Array.from(grid.children);
 			const originalNav = Array.from(nav.children);
-			let index: Promise<ReturnType<typeof createCategoryFilter>> | undefined;
+			let index: Promise<SearchIndex> | undefined;
 			let timer: number;
 
 			const filter = async () => {
@@ -139,7 +141,7 @@ const { page, meta, prev, next } = Astro.props;
 					if (query !== input.value.trim()) return;
 					const matches = search(query);
 					count.textContent = `${matches.length} of ${this.dataset.total}`;
-					paginateResults(matches, nav, input, (page) => grid.replaceChildren(...page.map(renderCard)));
+					paginateResults(matches, nav, grid, (page) => grid.replaceChildren(...page.map(renderCard)));
 				} catch {
 					if (query === input.value.trim()) count.textContent = 'Search could not load. Please try again.';
 				}
