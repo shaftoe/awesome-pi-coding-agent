@@ -45,7 +45,8 @@ const lastUpdated = typeof BUILD_DATE === "string" ? BUILD_DATE : "";
   </div>
 </global-search-bar>
 
-<div class="global-search-results entry-grid" style="display:none"></div>
+<div class="global-search-results entry-grid" tabindex="-1" style="display:none"></div>
+<nav class="category-pages global-search-pages" aria-label="Search result pages"></nav>
 <div class="global-search-empty" style="display:none">
   <p>No results found.</p>
 </div>
@@ -64,6 +65,7 @@ const lastUpdated = typeof BUILD_DATE === "string" ? BUILD_DATE : "";
 </div>
 
 <script>
+	import { paginateResults } from "../lib/pagination";
 	import { createHighlighter, createSearchHandler, preloadSearch, type SearchEntry } from "../lib/search";
 	const CATEGORY_ICONS: Record<string, string> = {
 		extension: '🔌', theme: '🎨', video: '🎬', article: '📰', misc: '📦',
@@ -101,9 +103,16 @@ const lastUpdated = typeof BUILD_DATE === "string" ? BUILD_DATE : "";
 			const resultsContainer = document.querySelector<HTMLElement>('.global-search-results');
 			const emptyEl = document.querySelector<HTMLElement>('.global-search-empty');
 			const countEl = this.querySelector<HTMLElement>('.search-count');
-			if (!resultsContainer || !emptyEl || !countEl) return;
+			const nav = document.querySelector<HTMLElement>('.global-search-pages');
+			if (!resultsContainer || !emptyEl || !countEl || !nav) return;
+
+			const clearResults = () => {
+				resultsContainer.replaceChildren();
+				nav.replaceChildren();
+			};
 
 			const showStatus = (message: string) => {
+				clearResults();
 				emptyEl.textContent = message;
 				emptyEl.style.display = '';
 				resultsContainer.style.display = 'none';
@@ -124,10 +133,11 @@ const lastUpdated = typeof BUILD_DATE === "string" ? BUILD_DATE : "";
 				showResults(query, { entries, total }) {
 					if (!query) {
 						countEl.textContent = '';
+						clearResults();
 						showCategoryGrid();
 						return;
 					}
-					renderResults(resultsContainer, entries, query);
+					paginateResults(entries, nav, resultsContainer, (page) => renderResults(resultsContainer, page, query));
 					emptyEl.textContent = 'No results found.';
 					emptyEl.style.display = total === 0 ? '' : 'none';
 					resultsContainer.style.display = total === 0 ? 'none' : '';

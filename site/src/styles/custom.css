@@ -33,6 +33,32 @@
 
 /* ─── Entry cards grid ─────────────────────────────────────────────────────── */
 
+category-search {
+	display: block;
+}
+
+.category-pages {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 1rem;
+	margin-block: 1.5rem;
+	flex-wrap: wrap;
+}
+
+.category-pages:empty {
+	display: none;
+}
+
+.category-pages button {
+	color: var(--sl-color-text-accent);
+	cursor: pointer;
+	font: inherit;
+	background: none;
+	border: none;
+	text-decoration: underline;
+}
+
 .entry-grid {
 	display: grid;
 	grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));

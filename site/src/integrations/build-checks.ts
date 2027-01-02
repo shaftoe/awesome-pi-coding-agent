@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { AstroIntegration } from "astro";
+import { PAGE_SIZE } from "../lib/category-filter";
 
 /**
  * Post-build smoke tests — asserts the generated site contains
@@ -51,8 +52,43 @@ export function buildChecks(): AstroIntegration {
 					errors.push("extensions/index.html not found in build output");
 				} else {
 					const extHtml = readFileSync(extPath, "utf-8");
-					if (!extHtml.includes("entry-card")) {
-						errors.push("extensions/index.html: no entry cards found");
+					const count = extHtml.match(/class="entry-card"/g)?.length ?? 0;
+					if (!count || count > PAGE_SIZE) {
+						errors.push(`extensions/index.html: expected 1–${PAGE_SIZE} cards, got ${count}`);
+					}
+					const cardsPath = join(distDir, "extensions", "cards.json");
+					if (!existsSync(cardsPath)) {
+						errors.push("extensions/cards.json not found in build output");
+					} else {
+						const cards = JSON.parse(readFileSync(cardsPath, "utf-8"));
+						if (!extHtml.includes(`${cards.length} entries`)) {
+							errors.push("Extensions count does not match the category search data");
+						}
+						if (cards.length > PAGE_SIZE) {
+							const secondPage = join(distDir, "extensions", "2", "index.html");
+							if (!existsSync(secondPage)) {
+								errors.push("Second extensions page not found in build output");
+							} else {
+								// The Starlight category footer must survive numbered routes too.
+								const footer =
+									readFileSync(secondPage, "utf-8").match(
+										/<footer\b[^>]*>[\s\S]*?<\/footer>/,
+									)?.[0] ?? "";
+								const links = footer.match(/<a\b[^>]*>/g) ?? [];
+								for (const [rel, href] of [
+									["prev", "/"],
+									["next", "/themes"],
+								]) {
+									if (
+										!links.some(
+											(link) => link.includes(`href="${href}"`) && link.includes(`rel="${rel}"`),
+										)
+									) {
+										errors.push(`extensions/2/index.html: missing footer ${rel} link to ${href}`);
+									}
+								}
+							}
+						}
 					}
 				}
 
