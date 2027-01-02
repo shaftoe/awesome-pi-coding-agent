@@ -64,11 +64,30 @@ export function buildChecks(): AstroIntegration {
 						if (!extHtml.includes(`${cards.length} entries`)) {
 							errors.push("Extensions count does not match the category search data");
 						}
-						if (
-							cards.length > PAGE_SIZE &&
-							!existsSync(join(distDir, "extensions", "2", "index.html"))
-						) {
-							errors.push("Second extensions page not found in build output");
+						if (cards.length > PAGE_SIZE) {
+							const secondPage = join(distDir, "extensions", "2", "index.html");
+							if (!existsSync(secondPage)) {
+								errors.push("Second extensions page not found in build output");
+							} else {
+								// The Starlight category footer must survive numbered routes too.
+								const footer =
+									readFileSync(secondPage, "utf-8").match(
+										/<footer\b[^>]*>[\s\S]*?<\/footer>/,
+									)?.[0] ?? "";
+								const links = footer.match(/<a\b[^>]*>/g) ?? [];
+								for (const [rel, href] of [
+									["prev", "/"],
+									["next", "/themes"],
+								]) {
+									if (
+										!links.some(
+											(link) => link.includes(`href="${href}"`) && link.includes(`rel="${rel}"`),
+										)
+									) {
+										errors.push(`extensions/2/index.html: missing footer ${rel} link to ${href}`);
+									}
+								}
+							}
 						}
 					}
 				}

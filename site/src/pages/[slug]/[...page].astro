@@ -4,23 +4,37 @@ import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
 import type { PaginateFunction } from "astro";
 import { categoryCard } from "../../lib/category-cards";
 import { PAGE_SIZE } from "../../lib/category-filter";
-import { getCategories, loadAllEntries } from "../../lib/data";
+import { CATEGORY_META, CATEGORY_ORDER, getCategories, loadAllEntries } from "../../lib/data";
 
 export function getStaticPaths({ paginate }: { paginate: PaginateFunction }) {
-	return getCategories(loadAllEntries()).flatMap(({ entries, ...meta }) =>
-		paginate(entries.map(categoryCard), {
+	const categoryLinks = [
+		{ link: "/", label: "Home" },
+		...CATEGORY_ORDER.map((category) => {
+			const { href, icon, title } = CATEGORY_META[category];
+			return { link: href, label: `${icon} ${title}` };
+		}),
+	];
+	return getCategories(loadAllEntries()).flatMap(({ entries, ...meta }) => {
+		// Numbered routes are not sidebar entries, so Starlight cannot infer
+		// the category footer links. Supply the same links on every page.
+		const categoryIndex = categoryLinks.findIndex(({ link }) => link === meta.href);
+		return paginate(entries.map(categoryCard), {
 			pageSize: PAGE_SIZE,
 			params: { slug: meta.href.slice(1) },
-			props: { meta },
-		}),
-	);
+			props: {
+				meta,
+				prev: categoryLinks[categoryIndex - 1] ?? false,
+				next: categoryLinks[categoryIndex + 1] ?? false,
+			},
+		});
+	});
 }
 
 // biome-ignore lint/correctness/noUnusedVariables: used in Astro template
-const { page, meta } = Astro.props;
+const { page, meta, prev, next } = Astro.props;
 ---
 
-<StarlightPage frontmatter={{ title: "", toc: false }} hasSidebar={true}>
+<StarlightPage frontmatter={{ title: "", toc: false, prev, next }} hasSidebar={true}>
   <a href="/" class="back-link">← All categories</a>
 
   <div class="category-header">
